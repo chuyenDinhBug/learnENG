@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  buildCambridgePrompt,
   filterPendingWords,
   flattenSenses,
   isMissingContent,
@@ -59,5 +60,37 @@ describe('cambridge enrichment filter', () => {
     ]);
     expect(flattened.vi).toBe('1. từ bỏ; 2. bỏ dở');
     expect(flattened.examples).toEqual([{ en: 'a', vi: 'a1' }]);
+  });
+});
+
+describe('buildCambridgePrompt', () => {
+  it('embeds id, lemma, pos, cefr and cambridge url for every word', () => {
+    const prompt = buildCambridgePrompt([
+      { id: 'oxford-3000.0067', lemma: 'abandon', pos: 'verb', cefr: 'B2', cambridgeUrl: 'https://dictionary.cambridge.org/dictionary/english/abandon' },
+    ]);
+    expect(prompt).toContain('oxford-3000.0067');
+    expect(prompt).toContain('"lemma": "abandon"');
+    expect(prompt).toContain('"pos": "verb"');
+    expect(prompt).toContain('"cefr": "B2"');
+    expect(prompt).toContain('https://dictionary.cambridge.org/dictionary/english/abandon');
+  });
+
+  it('instructs a single valid JSON array output', () => {
+    const prompt = buildCambridgePrompt([]);
+    expect(prompt).toContain('JSON array');
+    expect(prompt).toContain('not-found');
+    expect(prompt).toContain('cefr');
+  });
+
+  it('includes every lemma of the batch', () => {
+    const words = ['abandon', 'accept', 'access'].map((lemma, index) => ({
+      id: `oxford-3000.0${index}`,
+      lemma,
+      pos: 'noun',
+      cefr: 'A2',
+      cambridgeUrl: `https://dictionary.cambridge.org/dictionary/english/${lemma}`,
+    }));
+    const prompt = buildCambridgePrompt(words);
+    for (const word of words) expect(prompt).toContain(word.lemma);
   });
 });
