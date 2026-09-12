@@ -50,7 +50,9 @@ export function CambridgeEnrichmentPanel({ candidates, allWords, onRefresh }: Pr
   const copyPrompt = async () => {
     if (!prompt) return;
     try {
-      await navigator.clipboard?.writeText(prompt);
+      const writeText = navigator.clipboard?.writeText;
+      if (!writeText) throw new Error('Clipboard unavailable');
+      await writeText(prompt);
       setReport({ ok: true, message: 'Đã sao chép prompt vào clipboard.' });
     } catch {
       setReport({ ok: false, message: 'Không thể truy cập clipboard; hãy tự bôi đen và copy.' });
@@ -174,6 +176,7 @@ export function CambridgeEnrichmentPanel({ candidates, allWords, onRefresh }: Pr
               ))}
             </ul>
           )}
+          {report.ok && report.imported === undefined && report.message && <p>{report.message}</p>}
           {!report.ok && <p>{report.message}</p>}
         </div>
       )}

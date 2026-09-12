@@ -1,6 +1,6 @@
 import { cleanup, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { afterEach, describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { CambridgeEnrichmentPanel } from '../../src/features/enrichments/CambridgeEnrichmentPanel';
 import { MISSING_VI_PLACEHOLDER } from '../../src/domain/cambridgeEnrichment';
 
@@ -19,6 +19,7 @@ const word = (id: string, lemma: string, overrides: Record<string, unknown> = {}
 
 afterEach(() => {
   cleanup();
+  vi.unstubAllGlobals();
 });
 
 describe('CambridgeEnrichmentPanel', () => {
@@ -54,5 +55,23 @@ describe('CambridgeEnrichmentPanel', () => {
     await userEvent.paste('{broken json');
     await userEvent.click(screen.getByRole('button', { name: 'Import' }));
     expect(await screen.findByText('JSON không hợp lệ')).toBeInTheDocument();
+  });
+
+  it('confirms when the prompt has been copied to the clipboard', async () => {
+    vi.stubGlobal('navigator', {
+      ...globalThis.navigator,
+      clipboard: { writeText: vi.fn().mockResolvedValue(undefined) },
+    });
+    const words = [word('oxford-3000.0067', 'abandon')];
+    render(
+      <CambridgeEnrichmentPanel
+        candidates={words}
+        allWords={words}
+        onRefresh={async () => undefined}
+      />,
+    );
+    await userEvent.click(screen.getByRole('button', { name: 'Tạo prompt' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Copy prompt' }));
+    expect(await screen.findByText('Đã sao chép prompt vào clipboard.')).toBeInTheDocument();
   });
 });
