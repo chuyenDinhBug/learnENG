@@ -1,0 +1,833 @@
+import { useEffect, useMemo, useState } from "react";
+import {
+  db,
+  ensureSeed,
+  LISTENING_DECK_ID,
+  OXFORD_DECK_ID,
+  type DeckMembership,
+  type Review,
+  type Word,
+} from "./repositories/db";
+import { type Rating } from "./domain/scheduler";
+import { dictionaryAudioUrl } from "./domain/dictionaryAudio";
+import { exampleHeading, meaningDescription } from "./domain/wordPresentation";
+import { reviewStatus } from "./domain/reviewProgress";
+import { wordLabel } from "./domain/wordLabel";
+import { advanceSession, createReviewSession, skipSessionCard, type ReviewSession } from "./domain/reviewSession";
+import { recordReview, saveVisual } from "./features/review/reviewRepository";
+import { nextExampleIndex, previousExampleIndex } from "./domain/exampleCarousel";
+import { isSafeMediaUrl } from "./features/review/resourceUrls";
+import { isSupportedMediaFile, readMediaFile } from "./domain/mediaAttachment";
+import { searchWebImages, type ImageResult } from "./features/review/imageSearch";
+import { type DictationLesson } from './domain/dictation';
+import { DictationLibrary } from './features/dictation/DictationLibrary';
+import { DictationTrainer } from './features/dictation/DictationTrainer';
+import { AiSettingsPanel } from './features/ai/AiSettingsPanel';
+import { CambridgeEnrichmentPanel } from './features/enrichments/CambridgeEnrichmentPanel';
+import {
+  loadActiveDictationLesson,
+  loadCurrentScreen,
+  saveActiveDictationLesson,
+  saveCurrentScreen,
+  type StudyScreen,
+} from './domain/navigationPersistence';
+
+type Screen = StudyScreen;
+type Detail = "visual" | null;
+const ratings: Array<{
+  id: Rating;
+  label: string;
+  interval: string;
+  color: string;
+}> = [
+  { id: "again", label: "Lại", interval: "< 1 phút", color: "danger" },
+  { id: "hard", label: "Khó", interval: "10 phút", color: "warning" },
+  { id: "good", label: "Được", interval: "1 ngày", color: "teal" },
+  { id: "easy", label: "Dễ", interval: "4 ngày", color: "success" },
+];
+
+export function App() {
+  const [screen, setScreen] = useState<Screen>(loadCurrentScreen);
+  const [session, setSession] = useState<ReviewSession | null>(null);
+  const [dark, setDark] = useState(false);
+  const [word, setWord] = useState<Word | null>(null);
+  const [words, setWords] = useState<Word[]>([]);
+  const [reviews, setReviews] = useState<Review[]>([]);
+  const [deckMemberships, setDeckMemberships] = useState<DeckMembership[]>([]);
+  const [revealed, setRevealed] = useState(false);
+  const [detail, setDetail] = useState<Detail>(null);
+  const [query, setQuery] = useState("");
+  const [level, setLevel] = useState("All");
+  const [dictationLesson, setDictationLesson] = useState<DictationLesson | null>(loadActiveDictationLesson);
+
+  useEffect(() => saveCurrentScreen(screen), [screen]);
+  useEffect(() => saveActiveDictationLesson(dictationLesson), [dictationLesson]);
+
+  useEffect(() => {
+    void ensureSeed().then(async () => {
+      const catalogue = await db.words.orderBy("lemma").toArray();
+      setWords(catalogue);
+      setReviews(await db.reviews.toArray());
+      setDeckMemberships(await db.deckMemberships.toArray());
+      setWord((await db.words.get("snowball-n")) ?? catalogue[0] ?? null);
+    });
+  }, []);
+
+
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (!session) return;
+      if (event.key === "Escape") {
+        setDetail(null);
+        setSession(null);
+      }
+      if (event.key === " ") {
+        event.preventDefault();
+        setRevealed((value) => !value);
+      }
+      if ((event.key === 'ArrowLeft' || event.key === 'ArrowRight') && !(event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement)) {
+        event.preventDefault();
+        window.dispatchEvent(new Event(event.key === 'ArrowLeft' ? 'flashcard-example-previous' : 'flashcard-example-next'));
+      }
+      const chosen = ratings[Number(event.key) - 1];
+      if (revealed && chosen) void rate(chosen.id);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
+
+  function speak(lang: "en-GB" | "en-US") {
+    if (!word) return;
+    const speakWithBrowser = () => {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(word.lemma);
+      utterance.lang = lang;
+      window.speechSynthesis.speak(utterance);
+    };
+    const audioUrl = (lang === "en-GB" ? word.ukAudio : word.usAudio) || dictionaryAudioUrl(word.lemma, lang);
+    if (!audioUrl) return speakWithBrowser();
+    const audio = new Audio(audioUrl);
+    audio.addEventListener("error", speakWithBrowser, { once: true });
+    void audio.play().catch(speakWithBrowser);
+  }
+
+  async function rate(rating: Rating) {
+    if (!word) return;
+    await recordReview(word.id, rating);
+    setReviews(await db.reviews.toArray());
+    setRevealed(false);
+    setDetail(null);
+    if (!session) return;
+    const nextSession = advanceSession(session, word.id, rating);
+    setSession(nextSession);
+    const nextId = nextSession.queue[0];
+    if (!nextId) return;
+    const next = await db.words.get(nextId);
+    if (next) setWord(next);
+  }
+
+  async function advance() {
+    if (!word || !session) return;
+    const nextSession = skipSessionCard(session, word.id);
+    setSession(nextSession);
+    const nextId = nextSession.queue[0];
+    if (!nextId) return;
+    const next = await db.words.get(nextId);
+    if (next) setWord(next);
+  }
+
+  const openWord = (selected: Word) => {
+    setSession(createReviewSession([selected.id], 'browse'));
+    setWord(selected);
+    setRevealed(false);
+    setDetail(null);
+  };
+  const openReviewSession = () => {
+    const ids = reviews
+      .filter((review) => reviewStatus(review) === 'due')
+      .sort((a, b) => a.dueAt - b.dueAt)
+      .map((review) => review.wordId);
+    const first = words.find((item) => item.id === ids[0]);
+    if (!first) return;
+    setWord(first);
+    setRevealed(false);
+    setDetail(null);
+    setSession(createReviewSession(ids, 'review'));
+  };
+  const openNewSession = async (cefr?: string, allowedWordIds?: string[]) => {
+    const studied = new Set(reviews.filter((review) => review.reps > 0).map((review) => review.wordId));
+    const allowed = allowedWordIds ? new Set(allowedWordIds) : null;
+    const chosen = words.filter((item) => !studied.has(item.id) && (!cefr || item.cefr === cefr) && (!allowed || allowed.has(item.id))).slice(0, 10);
+    if (!chosen[0]) return;
+    setSession(createReviewSession(chosen.map((item) => item.id), 'learn'));
+    setWord(chosen[0]);
+    setRevealed(false);
+    setDetail(null);
+  };
+  const refreshWords = async () => {
+    setWords(await db.words.orderBy("lemma").toArray());
+  };
+  const availableReviews = reviews.filter((review) => reviewStatus(review) === 'due');
+  const nextReview = reviews.filter((review) => review.reps > 0 && review.dueAt > Date.now()).sort((a, b) => a.dueAt - b.dueAt)[0];
+  if (session && word)
+    return (
+      <FlashcardSession
+        word={word}
+        dark={dark}
+        setDark={setDark}
+        revealed={revealed}
+        setRevealed={setRevealed}
+        session={session}
+        currentReview={reviews.find((item) => item.wordId === word.id)}
+        rate={rate}
+        speak={speak}
+        detail={detail}
+        setDetail={setDetail}
+        saveVisual={async (url, alt) => {
+          await saveVisual(word.id, { url, alt });
+          const updated = await db.words.get(word.id);
+          if (updated) {
+            setWord(updated);
+            setWords((items) => items.map((item) => item.id === updated.id ? updated : item));
+          }
+        }}
+        skip={() => void advance()}
+        exit={() => setSession(null)}
+      />
+    );
+
+  if (dictationLesson)
+    return (
+      <DictationTrainer
+        lesson={dictationLesson}
+        onExit={() => setDictationLesson(null)}
+        onVocabularyChanged={() => {
+          void Promise.all([db.words.orderBy("lemma").toArray(), db.deckMemberships.toArray()]).then(
+            ([catalogue, memberships]) => {
+              setWords(catalogue);
+              setDeckMemberships(memberships);
+            },
+          );
+        }}
+        onStudyWord={(selected) => {
+          setWords((items) =>
+            items.some((item) => item.id === selected.id)
+              ? items
+              : [...items, selected].sort((left, right) => left.lemma.localeCompare(right.lemma)),
+          );
+          setDictationLesson(null);
+          setScreen("catalogue");
+          openWord(selected);
+        }}
+      />
+    );
+
+  const title =
+    screen === "catalogue"
+      ? "Kho từ Oxford 3000"
+      : screen === "home"
+        ? "Học hôm nay"
+        : screen === "reading"
+          ? "Học theo ngữ cảnh"
+          : screen === "listening"
+            ? "Luyện nghe"
+            : "Cài đặt";
+  return (
+    <main className={dark ? "study-app dark" : "study-app"}>
+      <aside className="rail">
+        <b className="logo">E</b>
+        {(
+          ["home", "catalogue", "reading", "listening", "settings"] as Screen[]
+        ).map((item) => (
+          <button
+            className={screen === item ? "rail-item active" : "rail-item"}
+            key={item}
+            onClick={() => setScreen(item)}
+          >
+            <span>
+              {item === "home"
+                ? "▣"
+                : item === "catalogue"
+                  ? "▤"
+                  : item === "reading"
+                    ? "▧"
+                    : item === "listening"
+                      ? "◖"
+                      : "⚙"}
+            </span>
+            {item === "home"
+              ? "Học"
+              : item === "catalogue"
+                ? "Kho từ"
+                : item === "reading"
+                  ? "Đọc"
+                  : item === "listening"
+                    ? "Nghe"
+                    : "Cài đặt"}
+          </button>
+        ))}
+      </aside>
+      <section className="main-view">
+        <header className="app-head">
+          <div>
+            <h1>{title}</h1>
+            <p>
+              {screen === "catalogue"
+                ? `${words.length.toLocaleString("vi-VN")} mục từ · danh sách tích hợp`
+                : "Study Zone cá nhân của bạn"}
+            </p>
+          </div>
+          <button
+            className="icon-button"
+            onClick={() => setDark((value) => !value)}
+          >
+            ◐
+          </button>
+        </header>
+        {screen === "catalogue" && (
+          <Catalogue
+            words={words}
+            query={query}
+            setQuery={setQuery}
+            level={level}
+            setLevel={setLevel}
+            select={openWord}
+            reviews={reviews}
+            reviewNow={openReviewSession}
+            learnNew={openNewSession}
+            deckMemberships={deckMemberships}
+            onRefreshWords={refreshWords}
+          />
+        )}
+        {screen === "home" && (
+          <section className="home-grid">
+            <article className="card start-card">
+              <span className="eyebrow">ÔN NGAY</span>
+              <h2>{availableReviews.length ? `${availableReviews.length} từ sẵn sàng ôn` : "Chưa có từ cần ôn"}</h2>
+              <p>{nextReview ? `Từ tiếp theo đến hạn lúc ${new Date(nextReview.dueAt).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}.` : "Học một nhóm từ mới để bắt đầu lịch ôn FSRS."}</p>
+              <button
+                className="solid-button"
+                onClick={openReviewSession}
+                disabled={!availableReviews.length}
+              >
+                Ôn ngay →
+              </button>
+            </article>
+            <article className="card mini-card">
+              <span className="eyebrow">TIẾN ĐỘ</span>
+              <b>7 ngày</b>
+              <p>Chuỗi học hiện tại</p>
+            </article>
+          </section>
+        )}
+        {screen === "reading" && (
+          <article className="card reading-card">
+            <span className="pill pill-brand">A2 · BÀI ĐỌC NGẮN</span>
+            <h2>Một buổi sáng mùa đông</h2>
+            <p>
+              Mùa đông, chúng tôi đã có một{" "}
+              <button onClick={() => word && openWord(word)}>snowball</button>{" "}
+              fight trong công viên.
+            </p>
+          </article>
+        )}
+        {screen === "listening" && (
+          <DictationLibrary
+            start={(lesson) => {
+              setScreen("listening");
+              setDictationLesson(lesson);
+            }}
+          />
+        )}
+        {screen === "settings" && (
+          <div className="settings-page">
+            <AiSettingsPanel />
+            <article className="card settings-card">
+              <h2>Dữ liệu trên thiết bị</h2>
+              <p>Tiến độ và cấu hình được lưu cục bộ trong trình duyệt.</p>
+            </article>
+          </div>
+        )}
+      </section>
+    </main>
+  );
+}
+
+function FlashcardSession({
+  word,
+  dark,
+  setDark,
+  revealed,
+  setRevealed,
+  session,
+  currentReview,
+  rate,
+  speak,
+  detail,
+  setDetail,
+  saveVisual,
+  skip,
+  exit,
+}: {
+  word: Word;
+  dark: boolean;
+  setDark: (value: boolean) => void;
+  revealed: boolean;
+  setRevealed: (value: boolean) => void;
+  session: ReviewSession;
+  currentReview?: Review;
+  rate: (rating: Rating) => Promise<void>;
+  speak: (lang: "en-GB" | "en-US") => void;
+  detail: Detail;
+  setDetail: (detail: Detail) => void;
+  saveVisual: (url: string, alt: string) => Promise<void>;
+  skip: () => void;
+  exit: () => void;
+}) {
+  if (!session.queue.length) {
+    return <SessionSummary session={session} exit={exit} />;
+  }
+  const current = session.completed + 1;
+  const progress = session.total ? Math.round((session.completed / session.total) * 100) : 0;
+  return (
+    <main className={dark ? "study-app dark" : "study-app"}>
+      <div className="session">
+        <div className="session-bar">
+          <button
+            className="icon-button"
+            onClick={exit}
+            aria-label="Thoát phiên"
+          >
+            ×
+          </button>
+          <div>
+            <b>Ôn thẻ · Oxford 3000</b>
+            <span>{session.mode === 'learn' ? 'Học từ mới' : session.mode === 'review' ? 'Ôn đến hạn' : 'Xem thẻ'} · Phiên tập trung</span>
+          </div>
+          <div className="session-progress">
+            <button className="skip-card" onClick={skip}>
+              Bỏ qua →
+            </button>
+            <span>{current} / {session.total}</span>
+            <i>
+              <b style={{ width: `${progress}%` }} />
+            </i>
+            <button className="icon-button" onClick={() => setDark(!dark)}>
+              ◐
+            </button>
+          </div>
+        </div>
+        <div className="session-body">
+          <div className="session-main">
+            <article
+              className={revealed ? "flashcard is-flipped" : "flashcard"}
+            >
+              <div className="card-head">
+                <span className="pill pill-brand">
+                  {word.cefr} · {word.pos}
+                </span>
+                <span className="muted">Oxford 3000</span>
+              </div>
+          <h1 className="word-title">{wordLabel(word.lemma, word.pos)}</h1>
+              <div className="pronunciation">
+                <span>
+                  <small>UK</small>
+                  <b>{word.uk}</b>
+                  <button onClick={() => speak("en-GB")} aria-label="Nghe UK" title="Nghe UK">🔊</button>
+                </span>
+                <span>
+                  <small>US</small>
+                  <b>{word.us}</b>
+                  <button onClick={() => speak("en-US")} aria-label="Nghe US" title="Nghe US">🔊</button>
+                </span>
+              </div>
+              <div className="image-slot">
+                {word.visualUrl ? <img src={word.visualUrl} alt={word.visualAlt || `Minh hoạ cho ${word.lemma}`} /> : <div><span>▧</span><b>Minh hoạ cho “{word.lemma}”</b><small>Thêm ảnh hoặc GIF để tạo gợi ý thị giác</small></div>}
+              </div>
+              <div className="card-back">
+                <div className="definition">
+                  <span className="eyebrow">NGHĨA</span>
+                  <h2>{word.vi === "Chưa có nghĩa tiếng Việt" ? "Chưa có nghĩa Việt đã duyệt" : word.vi}</h2>
+                  <p>{meaningDescription(word)}</p>
+                  {word.context && <small className="usage-context">Ngữ cảnh hay gặp: {word.context}</small>}
+                </div>
+                <ExampleCarousel word={word} />
+                <div className="card-actions">
+                  <span className="coming-soon" title="Đang chờ nguồn subtitle/video phù hợp">▶ Video dùng thực tế · Coming soon</span>
+                  <button
+                    onClick={() =>
+                      setDetail(detail === "visual" ? null : "visual")
+                    }
+                  >
+                    + Thêm ảnh/GIF
+                  </button>
+                </div>
+              </div>
+              <button
+                className="flip-button"
+                onClick={() => setRevealed(!revealed)}
+              >
+                {revealed ? "Ẩn nghĩa" : "Hiện nghĩa"}
+              </button>
+            </article>
+            {detail && <InlineDetail detail={detail} word={word} saveVisual={saveVisual} />}
+            {revealed && (
+              <>
+                <div className="rating-grid">
+                  {ratings.map((rating, index) => (
+                    <button
+                      className={`rating ${rating.color}`}
+                      key={rating.id}
+                      onClick={() => void rate(rating.id)}
+                    >
+                      <b>{rating.label}</b>
+                      <span>{rating.interval}</span>
+                      <kbd>{index + 1}</kbd>
+                    </button>
+                  ))}
+                </div>
+                <div className="key-hint">
+                  <kbd>1</kbd>
+                  <kbd>2</kbd>
+                  <kbd>3</kbd>
+                  <kbd>4</kbd> để đánh giá · <kbd>Space</kbd> lật thẻ
+                </div>
+              </>
+            )}
+          </div>
+          <SessionStats session={session} review={currentReview} />
+        </div>
+      </div>
+    </main>
+  );
+}
+
+type Example = { context: string; sentence: string; vi: string };
+const reviewedExamples: Record<string, Example[]> = {
+  "snowball-n": [
+    { context: "Trò chơi ngoài trời", sentence: "We had a snowball fight in the park.", vi: "Chúng tôi đã ném tuyết ở công viên." },
+    { context: "Mùa đông", sentence: "The children rolled a snowball down the hill.", vi: "Bọn trẻ lăn một quả cầu tuyết xuống đồi." },
+    { context: "Tin tức", sentence: "The small protest quickly snowballed into a larger movement.", vi: "Cuộc biểu tình nhỏ nhanh chóng lan rộng thành một phong trào lớn hơn." },
+    { context: "Công việc", sentence: "If we wait, this minor problem could snowball.", vi: "Nếu chờ đợi, vấn đề nhỏ này có thể trở nên nghiêm trọng nhanh chóng." },
+    { context: "Kế hoạch", sentence: "Her idea snowballed after friends started sharing it online.", vi: "Ý tưởng của cô ấy phát triển nhanh sau khi bạn bè bắt đầu chia sẻ nó trên mạng." },
+  ],
+};
+
+function ExampleCarousel({ word }: { word: Word }) {
+  const examples = reviewedExamples[word.id] ?? (word.examples?.map(example => ({ context: exampleHeading(word), sentence: example.en, vi: example.vi })) ?? (word.example && word.example !== "Nội dung học đang được bổ sung." ? [{ context: exampleHeading(word), sentence: word.example, vi: word.exampleVi || "Chưa có bản dịch Việt đã duyệt." }] : []));
+  const [index, setIndex] = useState(0);
+  useEffect(() => setIndex(0), [word.id]);
+  useEffect(() => {
+    const next = () => setIndex(value => nextExampleIndex(value, examples.length));
+    const previous = () => setIndex(value => previousExampleIndex(value, examples.length));
+    window.addEventListener('flashcard-example-next', next);
+    window.addEventListener('flashcard-example-previous', previous);
+    return () => { window.removeEventListener('flashcard-example-next', next); window.removeEventListener('flashcard-example-previous', previous); };
+  }, [examples.length]);
+  if (!examples.length) return <section className="example-box example-empty"><span className="eyebrow">VÍ DỤ</span><p>Chưa có ví dụ đã duyệt cho từ này.</p><i>Nội dung đang được bổ sung; app không tự tạo ví dụ để tránh học sai ngữ cảnh.</i></section>;
+  const example = examples[index];
+  return <section className="example-box example-carousel"><header><span className="eyebrow">{example.context}</span><div><button onClick={() => setIndex(value => previousExampleIndex(value, examples.length))} aria-label="Ví dụ trước">‹</button><b>{index + 1} / {examples.length}</b><button onClick={() => setIndex(value => nextExampleIndex(value, examples.length))} aria-label="Ví dụ tiếp">›</button></div></header><p>“{example.sentence}”</p><i>{example.vi}</i><footer><div>{examples.map((item, dot) => <button key={item.sentence} className={dot === index ? "active" : ""} onClick={() => setIndex(dot)} aria-label={`Mở ví dụ ${dot + 1}`} />)}</div><span className="pill">← → đổi ví dụ</span></footer></section>;
+}
+
+function InlineDetail({
+  detail,
+  word,
+  saveVisual,
+}: {
+  detail: Exclude<Detail, null>;
+  word: Word;
+  saveVisual: (url: string, alt: string) => Promise<void>;
+}) {
+  const [url, setUrl] = useState(word.visualUrl ?? '');
+  const [alt, setAlt] = useState(word.visualAlt ?? `Minh hoạ cho ${word.lemma}`);
+  const [error, setError] = useState('');
+  const [imageQuery, setImageQuery] = useState(word.lemma);
+  const [imageResults, setImageResults] = useState<ImageResult[]>([]);
+  const [searching, setSearching] = useState(false);
+  useEffect(() => { setUrl(word.visualUrl ?? ''); setAlt(word.visualAlt ?? `Minh hoạ cho ${word.lemma}`); setImageQuery(word.lemma); setImageResults([]); setError(''); }, [word.id, word.visualUrl, word.visualAlt, word.lemma]);
+  return (
+    <section className="inline-detail">
+      <span className="eyebrow">MINH HOẠ TRỰC QUAN</span>
+      <p>Dán URL HTTPS trực tiếp tới ảnh hoặc GIF; app chỉ lưu liên kết trên thiết bị này.</p>
+      <div className="visual-form"><div className="web-image-search"><input value={imageQuery} onChange={(event) => setImageQuery(event.target.value)} placeholder="Tìm ảnh trên web" aria-label="Tìm ảnh trên web" /><button className="quiet-small" disabled={searching || !imageQuery.trim()} onClick={() => { setSearching(true); setError(''); void searchWebImages(imageQuery).then(setImageResults).catch((reason: Error) => setError(reason.message)).finally(() => setSearching(false)); }}>{searching ? 'Đang tìm…' : 'Tìm web'}</button></div>{imageResults.length > 0 && <div className="image-results">{imageResults.map((result) => <button key={result.url} className="image-result" onClick={() => { setUrl(result.url); setAlt(result.title); void saveVisual(result.url, result.title).then(() => setError('Đã gắn ảnh từ web vào thẻ.')); }}><img src={result.url} alt="" /><span>{result.title}</span></button>)}</div>}<input value={url} onChange={(event) => setUrl(event.target.value)} placeholder="Hoặc dán URL ảnh/GIF" aria-label="URL ảnh hoặc GIF" /><label className="browse-media">Browse ảnh/GIF từ máy<input type="file" accept="image/*" onChange={(event) => { const file = event.target.files?.[0]; if (!file) return; if (!isSupportedMediaFile(file)) { setError('Chỉ nhận tệp ảnh hoặc GIF.'); return; } void readMediaFile(file).then((dataUrl) => { setUrl(dataUrl); setError('Đã chọn ảnh; bấm Lưu minh hoạ để gắn vào thẻ.'); }).catch((reason: Error) => setError(reason.message)); }} /></label><input value={alt} onChange={(event) => setAlt(event.target.value)} placeholder="Mô tả ảnh" aria-label="Mô tả ảnh" /><button className="quiet-small" onClick={() => { if (!url.startsWith('data:image/') && !isSafeMediaUrl(url)) { setError('Dùng Browse ảnh/GIF hoặc URL HTTPS trực tiếp tới ảnh JPG, PNG, WebP, AVIF hoặc GIF.'); return; } void saveVisual(url, alt).then(() => setError('Đã lưu minh hoạ.')); }}>Lưu minh hoạ</button></div>
+      {error && <small>{error}</small>}
+    </section>
+  );
+}
+
+function SessionStats({ session, review }: { session: ReviewSession; review?: Review }) {
+  const rated = session.completed + session.again;
+  const elapsedSeconds = Math.max(0, Math.round((Date.now() - session.startedAt) / 1000));
+  const pace = rated ? `${Math.max(1, Math.round(elapsedSeconds / rated))} s / thẻ` : '—';
+  return (
+    <aside className="session-aside">
+      <section className="stat-card">
+        <span className="eyebrow">PHIÊN NÀY</span>
+        <dl>
+          <div>
+            <dt>
+              <i className="dot success" />
+              Đã chấm
+            </dt>
+            <dd>{session.completed}</dd>
+          </div>
+          <div>
+            <dt>
+              <i className="dot danger" />
+              Lại
+            </dt>
+            <dd>{session.again}</dd>
+          </div>
+          <div>
+            <dt>Còn lại</dt>
+            <dd>{session.remaining}</dd>
+          </div>
+          <div>
+            <dt>Tốc độ</dt>
+            <dd>{pace}</dd>
+          </div>
+        </dl>
+      </section>
+      <section className="stat-card">
+        <span className="eyebrow">THẺ NÀY</span>
+        <dl>
+          <div>
+            <dt>Đã gặp</dt>
+            <dd>{review?.reps ?? 0} lần</dd>
+          </div>
+          <div>
+            <dt>Độ ổn định</dt>
+            <dd>{review?.fsrs?.stability ? `${review.fsrs.stability.toFixed(1)} ngày` : '—'}</dd>
+          </div>
+          <div>
+            <dt>Độ khó</dt>
+            <dd>{review?.fsrs?.difficulty ? `${review.fsrs.difficulty.toFixed(1)} / 10` : '—'}</dd>
+          </div>
+        </dl>
+        <div className="thin-bar">
+          <i />
+        </div>
+      </section>
+      <section className="streak-note">
+        ♨{" "}
+        <span>
+          Còn {session.remaining} thẻ trong phiên này.
+        </span>
+      </section>
+    </aside>
+  );
+}
+
+function SessionSummary({ session, exit }: { session: ReviewSession; exit: () => void }) {
+  const elapsed = Math.max(1, Math.round((Date.now() - session.startedAt) / 60_000));
+  return (
+    <main className="study-app">
+      <section className="session-summary card">
+        <span className="eyebrow">HOÀN THÀNH PHIÊN</span>
+        <h1>Đã xử lý {session.completed} thẻ</h1>
+        <p>{session.again} lần chọn Lại · {session.skipped} thẻ bỏ qua · {elapsed} phút.</p>
+        <button className="solid-button" onClick={exit}>Về kho từ</button>
+      </section>
+    </main>
+  );
+}
+
+function Catalogue({
+  words,
+  query,
+  setQuery,
+  level,
+  setLevel,
+  select,
+  reviews,
+  reviewNow,
+  learnNew,
+  deckMemberships,
+  onRefreshWords,
+}: {
+  words: Word[];
+  query: string;
+  setQuery: (value: string) => void;
+  level: string;
+  setLevel: (value: string) => void;
+  select: (word: Word) => void;
+  reviews: Review[];
+  reviewNow: () => void;
+  learnNew: (cefr?: string, allowedWordIds?: string[]) => Promise<void>;
+  deckMemberships: DeckMembership[];
+  onRefreshWords: () => Promise<void>,
+}) {
+  const [page, setPage] = useState(0);
+  const [status, setStatus] = useState("all");
+  const [deckId, setDeckId] = useState(OXFORD_DECK_ID);
+  const size = 40;
+  const now = Date.now();
+  const deckWordIds = useMemo(
+    () => new Set(deckMemberships.filter((membership) => membership.deckId === deckId).map((membership) => membership.wordId)),
+    [deckId, deckMemberships],
+  );
+  const deckWords = useMemo(
+    () => words.filter((word) => deckWordIds.has(word.id)),
+    [deckWordIds, words],
+  );
+  const levelCandidates = useMemo(
+    () => deckWords.filter((word) => level === "All" || word.cefr === level),
+    [deckWords, level],
+  );
+  const reviewByWord = new Map(reviews.map((review) => [review.wordId, review]));
+  const statusFor = (word: Word) => {
+    return reviewStatus(reviewByWord.get(word.id), now);
+  };
+  const found = useMemo(
+    () =>
+      deckWords.filter(
+        (word) =>
+          (level === "All" || word.cefr === level) &&
+          (status === "all" || statusFor(word) === status) &&
+          `${word.lemma} ${word.pos}`
+            .toLowerCase()
+            .includes(query.trim().toLowerCase()),
+      ),
+    [deckWords, query, level, status, reviews],
+  );
+  useEffect(() => setPage(0), [query, level, status, deckId]);
+  const pages = Math.max(1, Math.ceil(found.length / size));
+  const visible = found.slice(page * size, (page + 1) * size);
+  const due = reviews.filter((review) => reviewStatus(review, now) === 'due').length;
+  const newCount = deckWords.filter((word) => statusFor(word) === 'new' && (level === "All" || word.cefr === level)).length;
+  const nextReview = reviews.filter((review) => review.reps > 0 && review.dueAt > now).sort((a, b) => a.dueAt - b.dueAt)[0];
+  return (
+    <>
+      <section className="deck-switcher" aria-label="Bộ từ">
+        <button
+          className={deckId === OXFORD_DECK_ID ? "active" : ""}
+          onClick={() => { setDeckId(OXFORD_DECK_ID); setLevel("All"); }}
+        >
+          <span>Oxford 3000</span>
+          <b>{deckMemberships.filter((membership) => membership.deckId === OXFORD_DECK_ID).length.toLocaleString("vi-VN")}</b>
+        </button>
+        <button
+          className={deckId === LISTENING_DECK_ID ? "active" : ""}
+          onClick={() => { setDeckId(LISTENING_DECK_ID); setLevel("All"); }}
+        >
+          <span>Từ từ bài nghe</span>
+          <b>{deckMemberships.filter((membership) => membership.deckId === LISTENING_DECK_ID).length.toLocaleString("vi-VN")}</b>
+        </button>
+      </section>
+      <section className="catalogue-hero">
+        <div className="catalogue-count">
+          <span className="ring-number">
+            {deckWords.length.toLocaleString("vi-VN")}
+          </span>
+          <div>
+            <b>{deckId === OXFORD_DECK_ID ? "mục từ Oxford 3000" : "từ đã lưu từ bài nghe"}</b>
+            <p>{deckId === OXFORD_DECK_ID ? "Danh mục chính thức · A1 đến B2 · lưu trên thiết bị" : "Bộ cá nhân · dùng chung dữ liệu từ với Oxford khi trùng"}</p>
+          </div>
+        </div>
+      </section>
+      <section className="study-inboxes">
+        <article className="study-inbox due-inbox">
+          <span className="eyebrow">ÔN NGAY</span>
+          <h2>{due ? `${due} từ sẵn sàng` : "Không có từ đến hạn"}</h2>
+          <p>{nextReview ? `Từ tiếp theo: ${new Date(nextReview.dueAt).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}.` : "Khi một từ đến hạn, nó sẽ xuất hiện ở đây."}</p>
+          <button className="solid-button" disabled={!due} onClick={reviewNow}>Ôn ngay →</button>
+        </article>
+        <article className="study-inbox new-inbox">
+          <span className="eyebrow">HỌC MỚI</span>
+          <h2>{newCount.toLocaleString('vi-VN')} từ chưa học</h2>
+          <p>{level === "All" ? "Chọn một nhóm 10 từ để bắt đầu lịch FSRS." : `Bắt đầu với 10 từ ${level} tiếp theo.`}</p>
+          <button className="outline-button" disabled={!newCount} onClick={() => void learnNew(level === "All" ? undefined : level, deckWords.map((word) => word.id))}>Học 10 từ →</button>
+        </article>
+      </section>
+      <section className="cefr-overview card">
+        <header><span className="eyebrow">TIẾN ĐỘ THEO CẤP ĐỘ</span><span>Chọn cấp độ để học mới hoặc tra cứu</span></header>
+        <div>
+          {["A1", "A2", "B1", "B2"].map((cefr) => {
+            const group = deckWords.filter((word) => word.cefr === cefr);
+            const summary = group.reduce((acc, word) => ({ ...acc, [statusFor(word)]: acc[statusFor(word)] + 1 }), { new: 0, learning: 0, due: 0, scheduled: 0 });
+            return <button className={level === cefr ? "cefr-summary active" : "cefr-summary"} key={cefr} onClick={() => setLevel(cefr)}><b>{cefr}</b><span>{summary.new} chưa học</span><small>{summary.learning + summary.scheduled} đang học · {summary.due} ôn ngay</small></button>;
+          })}
+        </div>
+      </section>
+      <section className="catalogue-tools">
+        <label className="search-field">
+          <span>⌕</span>
+          <input
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            placeholder="Tìm từ hoặc loại từ…"
+          />
+        </label>
+        <div className="level-filters">
+          {["All", "A1", "A2", "B1", "B2"].map((item) => (
+            <button
+              className={level === item ? "active" : ""}
+              key={item}
+              onClick={() => setLevel(item)}
+            >
+              {item === "All" ? "Tất cả" : item}
+              <span>
+                {item === "All"
+                  ? deckWords.length
+                  : deckWords.filter((word) => word.cefr === item).length}
+              </span>
+            </button>
+          ))}
+        </div>
+        <div className="status-filters" aria-label="Trạng thái học">
+          {[['all', 'Tất cả'], ['new', 'Chưa học'], ['learning', 'Đang học'], ['due', 'Ôn ngay'], ['scheduled', 'Đã lên lịch']].map(([id, label]) => <button className={status === id ? "active" : ""} key={id} onClick={() => setStatus(id)}>{label}</button>)}
+        </div>
+      </section>
+      <CambridgeEnrichmentPanel
+        candidates={levelCandidates}
+        allWords={words}
+        onRefresh={onRefreshWords}
+      />
+      <section className="catalogue-list card">
+        <div className="catalogue-list-head">
+          <span>{found.length.toLocaleString("vi-VN")} kết quả</span>
+          <span>Nhấn một từ để mở thẻ học</span>
+        </div>
+        {visible.map((item, index) => (
+          <button
+            className="word-row"
+            key={item.id}
+            onClick={() => select(item)}
+          >
+            <span className="row-index">
+              {String(page * size + index + 1).padStart(4, "0")}
+            </span>
+            <b>{item.lemma}</b>
+            <span className="word-pos">{item.pos}</span>
+            <span className={`level-tag ${item.cefr.toLowerCase()}`}>
+              {item.cefr}
+            </span>
+            <span className="review-status">{{ new: "Chưa học", learning: "Đang học", due: "Ôn ngay", scheduled: "Đã lên lịch" }[statusFor(item)]}</span>
+            <span className="row-arrow">→</span>
+          </button>
+        ))}
+        {!visible.length && (
+          <div className="empty-catalogue">Không tìm thấy từ phù hợp.</div>
+        )}
+        <footer className="catalogue-pagination">
+          <button
+            disabled={page === 0}
+            onClick={() => setPage((value) => value - 1)}
+          >
+            ← Trước
+          </button>
+          <span>
+            Trang {page + 1} / {pages}
+          </span>
+          <button
+            disabled={page + 1 >= pages}
+            onClick={() => setPage((value) => value + 1)}
+          >
+            Sau →
+          </button>
+        </footer>
+      </section>
+    </>
+  );
+}
