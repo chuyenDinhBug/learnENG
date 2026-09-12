@@ -103,7 +103,7 @@ Panel xử lý JSON dán vào theo luồng:
 1. **Parse**: `JSON.parse`; nếu thất bại → báo lỗi rõ, không ghi gì.
 2. **Validate từng record**:
    - Record hợp lệ: có `id` tồn tại trong `db.words`, có `senses[]` non-empty, mỗi sense có `vi` non-empty string; `examples` là mảng (có thể rỗng) các phần tử `{en, vi}` đều non-empty string.
-   - Record `status === 'not-found'` → không lỗi, đếm riêng.
+   - Record `status === 'not-found'` → không lỗi, đếm riêng (ưu tiên hơn `senses` — nếu record có cả `status` và `senses` thì coi là not-found).
    - Record không hợp lệ (id không tồn tại, thiếu `senses`/`vi`, sai kiểu, `examples` sai) → bỏ qua, ghi lại lý do ngắn cho từng record.
    - JSON có id trùng lặp → dùng record cuối.
 3. **Ghi đè** (chỉ với record hợp lệ), update `db.words`:
@@ -117,7 +117,7 @@ Panel xử lý JSON dán vào theo luồng:
 
 ## 7. Cấu trúc UI (panel)
 
-Panel **"Bổ sung nghĩa Cambridge"** nằm trên trang Kho từ, nhận `deckId`, `level`, `words`, và callback refresh:
+Panel **"Bổ sung nghĩa Cambridge"** nằm trên trang Kho từ. `Catalogue` đã sở hữu `deckId`/`level` và tính `deckWords`; panel chỉ nhận **danh sách từ ứng viên** (`candidates` = `deckWords` đã lọc theo `level`) và callback `onImported` để refresh:
 
 - Phần thông tin: số từ chưa đủ dữ liệu trong bộ lọc hiện tại (+ nút "Quét lại").
 - Input `batch size` (mặc định 100, min 1, max 300) + nút **"Tạo prompt"**.
@@ -162,7 +162,7 @@ Component test cho panel (tuỳ chọn, nếu có thời gian): tạo prompt →
 - `src/domain/cambridgeEnrichment.ts` (mới): filter + buildPrompt + parseImport + flatten.
 - `src/features/enrichments/CambridgeEnrichmentPanel.tsx` (mới).
 - `src/repositories/db.ts`: thêm type `Sense`, field `senses` vào `Word`.
-- `src/App.tsx`: truyền `deckId`/`level`/`words` + callback refresh vào `Catalogue`.
+- `src/App.tsx`: thêm `refreshWords` (re-query `db.words` → `setWords`) và truyền xuống `Catalogue` → panel.
 - `src/styles.css`: style panel.
 - `src/test/cambridgeEnrichment.test.ts` (mới): unit tests.
 
