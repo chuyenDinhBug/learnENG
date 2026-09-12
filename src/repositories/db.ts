@@ -1,0 +1,70 @@
+import Dexie, { type EntityTable } from 'dexie';
+import type { CambridgeSense } from '../domain/cambridgeEnrichment';
+import { mergeLearningContent, type GeneratedLearning } from '../domain/contentMerge';
+import type { FsrsMemory } from '../domain/scheduler';
+export type Word = { id: string; lemma: string; cefr: string; pos: string; vi: string; definition?: string; uk: string; us: string; ukAudio?: string; usAudio?: string; example: string; exampleVi: string; usage?: string; context?: string; examples?: Array<{ en: string; vi: string }>; senses?: CambridgeSense[]; source?: string; visualUrl?: string; visualAlt?: string };
+export type Review = { id: string; wordId: string; dueAt: number; reps: number; lapses: number; intervalDays: number; fsrs?: FsrsMemory };
+export type ReviewLog = { id?: number; wordId: string; rating: string; reviewedAt: number; dueAt: number };
+export type Setting = { key: string; value: unknown };
+export type Deck = { id: string; name: string; kind: 'builtin' | 'personal'; createdAt: number };
+export type DeckMembership = { id: string; deckId: string; wordId: string; addedAt: number; lessonId?: string; segmentId?: string };
+class StudyDb extends Dexie {
+  words!: EntityTable<Word,'id'>;
+  reviews!: EntityTable<Review,'id'>;
+  reviewLogs!: EntityTable<ReviewLog,'id'>;
+  settings!: EntityTable<Setting,'key'>;
+  decks!: EntityTable<Deck,'id'>;
+  deckMemberships!: EntityTable<DeckMembership,'id'>;
+  constructor(){
+    super('vocab-study');
+    this.version(1).stores({words:'id,lemma',reviews:'id,wordId,dueAt'});
+    this.version(2).stores({words:'id,lemma,cefr',reviews:'id,wordId,dueAt',reviewLogs:'++id,wordId,reviewedAt',settings:'key'});
+    this.version(3).stores({words:'id,lemma,cefr',reviews:'id,wordId,dueAt',reviewLogs:'++id,wordId,reviewedAt',settings:'key',decks:'id,kind',deckMemberships:'id,deckId,wordId,[deckId+wordId]'});
+  }
+}
+export const db = new StudyDb();
+export const OXFORD_DECK_ID = 'oxford-3000';
+export const LISTENING_DECK_ID = 'listening-saved';
+type OxfordRecord = { id: string; lemma: string; cefr: string; pos: string };
+export async function ensureSeed(){
+  if(await db.words.count() < 3002) {
+    const response = await fetch('/data/oxford-3000.json');
+    const catalogue = response.ok ? await response.json() as OxfordRecord[] : [];
+    const imported = catalogue.map(item => ({ id:item.id, lemma:item.lemma, cefr:item.cefr, pos:item.pos, vi:'Chưa có nghĩa tiếng Việt', uk:'—', us:'—', example:'Nội dung học đang được bổ sung.', exampleVi:'', source:'Oxford 3000' }));
+    await db.words.bulkPut(imported);
+  }
+  const legacyReview = await db.reviews.get('snowball-n');
+  if (legacyReview && !(await db.reviews.get('oxford-snowball'))) await db.reviews.put({ ...legacyReview, id: 'oxford-snowball', wordId: 'oxford-snowball' });
+  await db.words.delete('snowball-n');
+  await db.reviews.delete('snowball-n');
+  try {
+    const response = await fetch('/data/learning-content.json');
+    if (response.ok) {
+      const content = await response.json() as Array<{ id: string; status: string; definition?: string; example?: string; uk?: { ipa?: string; audio?: string }; us?: { ipa?: string; audio?: string }; oxfordAudio?: { uk?: string; us?: string }; aiLearning?: GeneratedLearning }>;
+      const updates = content.filter(item => item.uk?.ipa || item.us?.ipa || item.definition || item.aiLearning || item.oxfordAudio?.uk || item.oxfordAudio?.us);
+      await db.transaction('rw', db.words, async () => { for (const item of updates) { const word = await db.words.get(item.id); if (word) { const merged = mergeLearningContent(word, item.aiLearning); await db.words.put({ ...merged, uk: item.uk?.ipa || merged.uk, us: item.us?.ipa || merged.us, ukAudio: item.oxfordAudio?.uk || item.uk?.audio || merged.ukAudio, usAudio: item.oxfordAudio?.us || item.us?.audio || merged.usAudio, definition: item.definition || merged.definition, example: item.example || merged.example, usage: item.aiLearning?.usage || merged.usage, context: item.aiLearning?.context || merged.context, examples: item.aiLearning?.examples || merged.examples }); } } });
+    }
+  } catch { /* Pronunciation enrichment is optional and may be offline. */ }
+  try {
+    const response = await fetch('/data/ai-learning-content.json');
+    if (response.ok) {
+      const generated = await response.json() as Array<{ id: string; aiLearning: GeneratedLearning }>;
+      await db.transaction('rw', db.words, async () => { for (const item of generated) { const word = await db.words.get(item.id); if (word) { const merged = mergeLearningContent(word, item.aiLearning); await db.words.put({ ...merged, usage: item.aiLearning.usage || merged.usage, context: item.aiLearning.context || merged.context, examples: item.aiLearning.examples || merged.examples }); } } });
+    }
+  } catch { /* AI learning enrichment is optional and may be offline. */ }
+  const now = Date.now();
+  await db.decks.bulkPut([
+    { id: OXFORD_DECK_ID, name: 'Oxford 3000', kind: 'builtin', createdAt: 0 },
+    { id: LISTENING_DECK_ID, name: 'Từ từ bài nghe', kind: 'personal', createdAt: now },
+  ]);
+  const oxfordWords = await db.words.filter((word) => word.source === 'Oxford 3000' || word.id.startsWith('oxford-')).primaryKeys();
+  const existingOxfordMemberships = new Set(
+    (await db.deckMemberships.where('deckId').equals(OXFORD_DECK_ID).toArray()).map((membership) => membership.wordId),
+  );
+  const missingOxfordMemberships = oxfordWords
+    .filter((wordId) => !existingOxfordMemberships.has(wordId))
+    .map((wordId) => ({ id: `${OXFORD_DECK_ID}:${wordId}`, deckId: OXFORD_DECK_ID, wordId, addedAt: 0 }));
+  if (missingOxfordMemberships.length) await db.deckMemberships.bulkPut(missingOxfordMemberships);
+  const abandonedQueuedReviews = await db.reviews.filter(review => review.reps === 0 && !review.fsrs).primaryKeys();
+  if (abandonedQueuedReviews.length) await db.reviews.bulkDelete(abandonedQueuedReviews);
+}
