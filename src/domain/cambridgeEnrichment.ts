@@ -57,3 +57,79 @@ export function buildCambridgePrompt(words: CambridgeWordInput[]): string {
     'Chỉ trả về mảng JSON theo cấu trúc: [ { "id": "...", "lemma": "...", "senses": [ { "id": 1, "cefr": "B2", "senseEn": "...", "vi": "...", "examples": [ { "en": "...", "vi": "..." } ] } ] } ]',
   ].join('\n');
 }
+
+export type CambridgeImportRecord = { id: string; lemma?: string; status?: 'not-found'; senses?: CambridgeSense[] };
+
+export type CambridgeEnrichedWord<T extends WordLike> = T & {
+  vi: string;
+  senses: CambridgeSense[];
+  examples: Array<{ en: string; vi: string }>;
+  example: string;
+  exampleVi: string;
+};
+
+export type CambridgeImportResult<T extends WordLike> = {
+  imported: number;
+  notFound: number;
+  skippedInvalid: Array<{ id: string; reason: string }>;
+  updated: CambridgeEnrichedWord<T>[];
+};
+
+export function parseCambridgeImport(json: string): CambridgeImportRecord[] {
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(json);
+  } catch {
+    throw new Error('JSON không hợp lệ');
+  }
+  if (!Array.isArray(parsed)) throw new Error('JSON phải là một mảng');
+  return parsed.filter((record): record is CambridgeImportRecord => Boolean(record) && typeof record === 'object' && typeof (record as CambridgeImportRecord).id === 'string');
+}
+
+function validSense(sense: unknown): sense is CambridgeSense {
+  if (!sense || typeof sense !== 'object') return false;
+  const candidate = sense as Partial<CambridgeSense>;
+  if (typeof candidate.vi !== 'string' || !candidate.vi.trim()) return false;
+  if (!Array.isArray(candidate.examples)) return false;
+  return candidate.examples.every(example => Boolean(example && typeof example === 'object' && typeof example.en === 'string' && example.en.trim() && typeof example.vi === 'string' && example.vi.trim()));
+}
+
+export function importCambridgeRecords<T extends WordLike>(
+  records: CambridgeImportRecord[],
+  existing: ReadonlyMap<string, T>,
+): CambridgeImportResult<T> {
+  const lastById = new Map<string, CambridgeImportRecord>();
+  for (const record of records) lastById.set(record.id, record);
+  const result: CambridgeImportResult<T> = { imported: 0, notFound: 0, skippedInvalid: [], updated: [] };
+  for (const record of lastById.values()) {
+    if (record.status === 'not-found') {
+      result.notFound += 1;
+      continue;
+    }
+    const word = existing.get(record.id);
+    if (!word) {
+      result.skippedInvalid.push({ id: record.id, reason: 'id không tồn tại' });
+      continue;
+    }
+    if (!record.senses || record.senses.length === 0) {
+      result.skippedInvalid.push({ id: record.id, reason: 'thiếu senses' });
+      continue;
+    }
+    if (!record.senses.every(validSense)) {
+      result.skippedInvalid.push({ id: record.id, reason: 'sense không hợp lệ (thiếu vi hoặc examples sai)' });
+      continue;
+    }
+    const { vi, examples } = flattenSenses(record.senses);
+    const first = examples[0];
+    result.updated.push({
+      ...word,
+      vi,
+      senses: record.senses,
+      examples,
+      example: first?.en ?? word.example ?? '',
+      exampleVi: first?.vi ?? word.exampleVi ?? '',
+    });
+  }
+  result.imported = result.updated.length;
+  return result;
+}
