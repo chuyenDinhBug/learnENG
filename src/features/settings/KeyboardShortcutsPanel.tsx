@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import {
   KEYBINDING_ACTIONS,
+  blockedBindingReason,
   defaultKeyBindings,
   displayBinding,
   findConflict,
@@ -37,6 +38,13 @@ export function KeyboardShortcutsPanel({
       if (!binding) return;
       event.preventDefault();
       event.stopPropagation();
+      const action = KEYBINDING_ACTIONS.find((entry) => entry.id === recording);
+      const blockReason = action ? blockedBindingReason(binding, action.group) : null;
+      if (blockReason) {
+        setError(blockReason);
+        setRecording(null);
+        return;
+      }
       const conflict = findConflict(
         { ...bindings, [recording]: binding },
         recording,

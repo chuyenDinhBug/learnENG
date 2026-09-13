@@ -237,3 +237,20 @@ export function findConflict(
     )?.id ?? null
   );
 }
+
+const LONE_LETTER_BLOCKED_REASON =
+  "Màn hình luyện nghe có ô gõ chữ nên không thể dùng một chữ cái làm phím tắt. Hãy thêm tổ hợp (Ctrl, ⌘, Shift, Alt).";
+
+export function blockedBindingReason(
+  binding: string,
+  group: ActionGroup,
+): string | null {
+  if (group !== "dictation") return null;
+  const normalized = normalizeBinding(binding);
+  if (!normalized) return null;
+  const parts = normalized.split("+");
+  if (parts.length === 1 && /^[a-z]$/.test(parts[0])) {
+    return LONE_LETTER_BLOCKED_REASON;
+  }
+  return null;
+}

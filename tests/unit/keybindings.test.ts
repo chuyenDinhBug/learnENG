@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   KEYBINDING_ACTIONS,
+  blockedBindingReason,
   defaultKeyBindings,
   displayBinding,
   findConflict,
@@ -119,5 +120,28 @@ describe("findConflict", () => {
   });
   it("returns null when the action is unknown", () => {
     expect(findConflict(bindings, "ghost.action", "x")).toBeNull();
+  });
+});
+
+describe("blockedBindingReason", () => {
+  it("blocks a lone letter in the dictation group", () => {
+    expect(blockedBindingReason("x", "dictation")).toContain("chữ cái");
+    expect(blockedBindingReason("X", "dictation")).toContain("chữ cái");
+  });
+  it("allows a letter with a modifier in the dictation group", () => {
+    expect(blockedBindingReason("Alt+q", "dictation")).toBeNull();
+    expect(blockedBindingReason("Meta+r", "dictation")).toBeNull();
+  });
+  it("allows lone letters and digits outside the dictation group", () => {
+    expect(blockedBindingReason("x", "review")).toBeNull();
+    expect(blockedBindingReason("1", "review")).toBeNull();
+  });
+  it("allows non-letter lone keys in the dictation group", () => {
+    expect(blockedBindingReason("Enter", "dictation")).toBeNull();
+    expect(blockedBindingReason("Space", "dictation")).toBeNull();
+    expect(blockedBindingReason("1", "dictation")).toBeNull();
+  });
+  it("returns null for invalid bindings", () => {
+    expect(blockedBindingReason("not-a-key", "dictation")).toBeNull();
   });
 });
