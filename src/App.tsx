@@ -10,12 +10,13 @@ import {
 } from "./repositories/db";
 import { type Rating } from "./domain/scheduler";
 import { dictionaryAudioUrl } from "./domain/dictionaryAudio";
-import { exampleHeading, meaningDescription } from "./domain/wordPresentation";
+import { meaningDescription } from "./domain/wordPresentation";
+import { senseLines } from "./domain/cambridgeEnrichment";
 import { reviewStatus } from "./domain/reviewProgress";
 import { wordLabel } from "./domain/wordLabel";
 import { advanceSession, createReviewSession, skipSessionCard, type ReviewSession } from "./domain/reviewSession";
 import { recordReview, saveVisual } from "./features/review/reviewRepository";
-import { nextExampleIndex, previousExampleIndex } from "./domain/exampleCarousel";
+import { buildCarouselExamples, nextExampleIndex, previousExampleIndex } from "./domain/exampleCarousel";
 import { isSafeMediaUrl } from "./features/review/resourceUrls";
 import { isSupportedMediaFile, readMediaFile } from "./domain/mediaAttachment";
 import { searchWebImages, type ImageResult } from "./features/review/imageSearch";
@@ -448,7 +449,13 @@ function FlashcardSession({
               <div className="card-back">
                 <div className="definition">
                   <span className="eyebrow">NGHĨA</span>
-                  <h2>{word.vi === "Chưa có nghĩa tiếng Việt" ? "Chưa có nghĩa Việt đã duyệt" : word.vi}</h2>
+                  <h2>
+                    {word.vi === "Chưa có nghĩa tiếng Việt"
+                      ? "Chưa có nghĩa Việt đã duyệt"
+                      : senseLines(word.senses, word.vi).map(line => (
+                          <span className="sense-line" key={line}>{line}</span>
+                        ))}
+                  </h2>
                   <p>{meaningDescription(word)}</p>
                   {word.context && <small className="usage-context">Ngữ cảnh hay gặp: {word.context}</small>}
                 </div>
@@ -515,7 +522,7 @@ const reviewedExamples: Record<string, Example[]> = {
 };
 
 function ExampleCarousel({ word }: { word: Word }) {
-  const examples = reviewedExamples[word.id] ?? (word.examples?.map(example => ({ context: exampleHeading(word), sentence: example.en, vi: example.vi })) ?? (word.example && word.example !== "Nội dung học đang được bổ sung." ? [{ context: exampleHeading(word), sentence: word.example, vi: word.exampleVi || "Chưa có bản dịch Việt đã duyệt." }] : []));
+  const examples = reviewedExamples[word.id] ?? buildCarouselExamples(word);
   const [index, setIndex] = useState(0);
   useEffect(() => setIndex(0), [word.id]);
   useEffect(() => {
