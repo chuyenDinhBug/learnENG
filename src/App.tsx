@@ -32,6 +32,9 @@ import {
   saveCurrentScreen,
   type StudyScreen,
 } from './domain/navigationPersistence';
+import { matchesBinding } from './domain/keybindings';
+import { loadKeyBindings, saveKeyBindings } from './repositories/keybindingRepository';
+import { KeyboardShortcutsPanel } from './features/settings/KeyboardShortcutsPanel';
 
 type Screen = StudyScreen;
 type Detail = "visual" | null;
@@ -60,6 +63,7 @@ export function App() {
   const [query, setQuery] = useState("");
   const [level, setLevel] = useState("All");
   const [dictationLesson, setDictationLesson] = useState<DictationLesson | null>(loadActiveDictationLesson);
+  const [keyBindings, setKeyBindings] = useState<Record<string, string>>(loadKeyBindings);
 
   useEffect(() => saveCurrentScreen(screen), [screen]);
   useEffect(() => saveActiveDictationLesson(dictationLesson), [dictationLesson]);
@@ -78,20 +82,34 @@ export function App() {
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (!session) return;
-      if (event.key === "Escape") {
+      if (matchesBinding(keyBindings["review.exit"], event)) {
         setDetail(null);
         setSession(null);
       }
-      if (event.key === " ") {
+      if (matchesBinding(keyBindings["review.reveal"], event)) {
         event.preventDefault();
         setRevealed((value) => !value);
       }
-      if ((event.key === 'ArrowLeft' || event.key === 'ArrowRight') && !(event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement)) {
+      if (
+        (matchesBinding(keyBindings["review.examplePrevious"], event) ||
+          matchesBinding(keyBindings["review.exampleNext"], event)) &&
+        !(event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement)
+      ) {
         event.preventDefault();
-        window.dispatchEvent(new Event(event.key === 'ArrowLeft' ? 'flashcard-example-previous' : 'flashcard-example-next'));
+        window.dispatchEvent(
+          new Event(
+            matchesBinding(keyBindings["review.examplePrevious"], event)
+              ? 'flashcard-example-previous'
+              : 'flashcard-example-next',
+          ),
+        );
       }
-      const chosen = ratings[Number(event.key) - 1];
-      if (revealed && chosen) void rate(chosen.id);
+      for (let i = 0; i < ratings.length; i += 1) {
+        if (revealed && matchesBinding(keyBindings[`review.rate${i + 1}`], event)) {
+          void rate(ratings[i].id);
+          break;
+        }
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -203,6 +221,7 @@ export function App() {
       <DictationTrainer
         lesson={dictationLesson}
         onExit={() => setDictationLesson(null)}
+        keyBindings={keyBindings}
         onVocabularyChanged={() => {
           void Promise.all([db.words.orderBy("lemma").toArray(), db.deckMemberships.toArray()]).then(
             ([catalogue, memberships]) => {
@@ -343,6 +362,13 @@ export function App() {
         )}
         {screen === "settings" && (
           <div className="settings-page">
+            <KeyboardShortcutsPanel
+              bindings={keyBindings}
+              onChange={(next) => {
+                setKeyBindings(next);
+                saveKeyBindings(next);
+              }}
+            />
             <AiSettingsPanel />
             <article className="card settings-card">
               <h2>Dữ liệu trên thiết bị</h2>
