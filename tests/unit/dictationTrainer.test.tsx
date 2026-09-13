@@ -1010,4 +1010,61 @@ describe("DictationTrainer", () => {
       .filter((payload) => payload.event === "command");
     expect(commands.some((command) => command.func === "playVideo")).toBe(true);
   });
+
+  it("ignores the replay shortcut once the lesson is finished", () => {
+    render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
+    const player = screen.getByTitle("Đoạn 1 của TED starter");
+    const postMessage = vi.spyOn(player.contentWindow!, "postMessage");
+
+    fireEvent.click(screen.getByRole("button", { name: "Tự do" }));
+    fireEvent.change(screen.getByLabelText("Câu bạn nghe được"), {
+      target: { value: "Welcome to TED." },
+    });
+    fireEvent.click(screen.getByRole("button", { name: /Kiểm tra/ }));
+    fireEvent.click(screen.getAllByRole("button", { name: /Câu tiếp theo/ })[0]);
+    fireEvent.change(screen.getByLabelText("Câu bạn nghe được"), {
+      target: { value: "Thank you for listening." },
+    });
+    fireEvent.click(screen.getByRole("button", { name: /Kiểm tra/ }));
+    fireEvent.click(screen.getAllByRole("button", { name: /Câu tiếp theo/ })[0]);
+    expect(screen.getByText("Đã xong bài nghe")).toBeInTheDocument();
+
+    postMessage.mockClear();
+    const event = new KeyboardEvent("keydown", { key: "r", metaKey: true });
+    fireEvent(document, event);
+
+    expect(event.defaultPrevented).toBe(false);
+    expect(postMessage).not.toHaveBeenCalled();
+  });
+
+  it("does not check or advance a complete answer with Shift+Enter", () => {
+    render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
+    fireEvent.click(screen.getByRole("button", { name: "Tự do" }));
+    const input = screen.getByLabelText("Câu bạn nghe được");
+    fireEvent.change(input, { target: { value: "Welcome to TED." } });
+
+    fireEvent.keyDown(input, { key: "Enter", shiftKey: true });
+
+    expect(screen.queryByText("Chính xác!")).toBeNull();
+    expect(screen.getByText("1 / 2")).toBeInTheDocument();
+    expect(input).toHaveValue("Welcome to TED.");
+  });
+
+  it("shows the configured dictation.proceed binding in the keyboard hint", () => {
+    const { container } = render(
+      <DictationTrainer
+        lesson={lesson}
+        onExit={() => undefined}
+        keyBindings={{
+          ...defaultKeyBindings(),
+          "dictation.proceed": "Meta+Shift+p",
+        }}
+      />,
+    );
+
+    const kbds = container.querySelectorAll(".keyboard-hint kbd");
+    expect(kbds).toHaveLength(2);
+    expect(kbds[0]).toHaveTextContent("⌘ ⇧ P");
+    expect(kbds[1]).toHaveTextContent("⌘ R");
+  });
 });
