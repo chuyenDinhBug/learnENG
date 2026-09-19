@@ -17,11 +17,11 @@ function createHandler(overrides: Record<string, unknown> = {}) {
   let handler: Middleware | undefined;
   const runner = overrides.runner ?? (async () => undefined);
   const loader = overrides.loader ?? (async () => ({ catalogue: [], records: new Map(), catalogueTotal: 0 }));
-  const promptBuilder = overrides.promptBuilder ?? (() => 'PROMPT');
+  const promptBuilder = overrides.promptBuilder;
   const plugin = cambridgeCrawlPlugin({
     loader,
     runner: async (args: { action: string; state: unknown }) => { await runner(args); },
-    promptBuilder: async (records: unknown, opts: unknown) => promptBuilder(records, opts),
+    promptBuilder: promptBuilder === undefined ? undefined : async (records: unknown, opts: unknown) => promptBuilder(records, opts),
   });
   plugin.configureServer({ middlewares: { use: (p: string, middleware: Middleware) => { registeredPath = p; handler = middleware; } } });
   expect(registeredPath).toMatch(/^\/api\/cambridge-crawl/);
@@ -80,5 +80,33 @@ describe('Cambridge crawl Vite plugin', () => {
   it('rejects methods other than GET for status', async () => {
     const handler = createHandler();
     await expect(invoke(handler, { method: 'PUT', url: '/api/cambridge-crawl/status' })).resolves.toMatchObject({ status: 405 });
+  });
+
+  it('serves the GD2 prompt without crashing on legacy cambridge records lacking lemma', async () => {
+    const handler = createHandler({
+      loader: async () => ({
+        catalogue: [
+          { id: 'a', lemma: 'abandon', cefr: 'B2' },
+          { id: 'legacy', lemma: 'ability', cefr: 'B1' },
+        ],
+        records: new Map([
+          ['a', { id: 'a', lemma: 'abandon', cefr: 'B2', cambridge: { url: 'u', ipa: null, entries: [{ id: 1, pos: 'verb', def: 'to leave', cefr: 'B2', examples: [] }] } }],
+          ['legacy', { id: 'legacy', status: 'cambridge-ready', cambridge: { url: 'u', ipa: null } }],
+        ]),
+        catalogueTotal: 2,
+      }),
+    });
+    const result = await invoke(handler, { method: 'GET', url: '/api/cambridge-crawl/prompt' });
+    expect(result.status).toBe(200);
+    expect(result.body.prompt).toContain('abandon');
+  });
+
+  it('refuses resume while the job is still stopping client-side', async () => {
+    const handler = createHandler({ runner: () => new Promise(() => undefined) });
+    await invoke(handler, { method: 'POST', url: '/api/cambridge-crawl/start', body: '{}' });
+    const stop = await invoke(handler, { method: 'POST', url: '/api/cambridge-crawl/stop' });
+    expect(stop.body.phase).toBe('stopping');
+    const resume = await invoke(handler, { method: 'POST', url: '/api/cambridge-crawl/resume' });
+    expect(resume.status).toBe(409);
   });
 });

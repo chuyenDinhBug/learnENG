@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { buildCrawlQueue } from './cambridge-crawl-queue.mjs';
-import { readJobState, writeJobState, startOf, pushLog } from './cambridge-crawl-state.mjs';
+import { readJobState, writeJobState, startOf } from './cambridge-crawl-state.mjs';
 import { buildGd2Prompt } from './cambridge-gd2-prompt.mjs';
 import { writeLearningContent, writeCrawlManifest } from './learning-content-writer.mjs';
 
@@ -154,6 +154,7 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder } = {}) {
         }
         if (route === '/resume' && method === 'POST') {
           if (phase === 'running') { sendJson(response, 409, { error: 'Job đang chạy.' }); return; }
+          if (phase === 'stopping' && jobPromise) { sendJson(response, 409, { error: 'Job đang dừng hẳn, đợi vài giây.' }); return; }
           if (phase === 'paused' && jobPromise) {
             // Job nền còn sống: chỉ bật lại phase, loop tự tiếp tục.
             if (state) { state.phase = 'running'; await writeJobState(state, STATE_FILE); }

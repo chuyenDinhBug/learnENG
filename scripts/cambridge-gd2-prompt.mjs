@@ -2,8 +2,8 @@ const LEVEL_RANK = { B2: 0, B1: 1, A2: 2, A1: 3 };
 
 export function sortByLevelThenLemma(records) {
   return records
-    .filter((record) => record.cambridge)
-    .sort((a, b) => LEVEL_RANK[a.cefr] - LEVEL_RANK[b.cefr] || a.lemma.localeCompare(b.lemma));
+    .filter((record) => record.cambridge && typeof record.lemma === 'string')
+    .sort((a, b) => (LEVEL_RANK[a.cefr] ?? 4) - (LEVEL_RANK[b.cefr] ?? 4) || a.lemma.localeCompare(b.lemma));
 }
 
 export function buildGd2Prompt(records, { minLevel = null } = {}) {

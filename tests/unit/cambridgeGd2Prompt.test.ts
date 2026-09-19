@@ -26,4 +26,11 @@ describe('GD2 prompt', () => {
     expect(prompt).toContain('"senses"');
     expect(prompt).toContain('"vi"');
   });
+
+  it('excludes legacy cambridge records that lack a lemma', () => {
+    const sorted = sortByLevelThenLemma([{ id: 'legacy', status: 'cambridge-ready', cambridge: { url: 'u', ipa: null } }]);
+    expect(sorted).toEqual([]);
+    const prompt = buildGd2Prompt([{ id: 'legacy', cambridge: { url: 'u' } }]);
+    expect(prompt).not.toContain('legacy');
+  });
 });
