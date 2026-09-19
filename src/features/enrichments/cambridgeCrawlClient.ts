@@ -8,8 +8,10 @@ export class CrawlClientError extends Error {
   }
 }
 
+export type CrawlPhase = 'idle' | 'running' | 'paused' | 'stopping' | 'finished';
+
 export type CrawlStatus = {
-  phase: 'idle' | 'running' | 'paused' | 'stopping' | 'finished';
+  phase: CrawlPhase;
   options: { minLevel?: string | null; limit?: number; concurrency?: number; delayMs?: number };
   counters: { done: number; failed: number };
   log: Array<{ lemma: string; cefr: string; ok: boolean; error?: string }>;
@@ -18,21 +20,35 @@ export type CrawlStatus = {
   pendingByLevel: Record<string, number>;
 };
 
-export type CrawlStartOptions = {
+export type CrawlOptions = {
   minLevel?: string | null;
   limit?: number;
   concurrency?: number;
   delayMs?: number;
 };
 
-function isCrawlStatus(body: unknown): body is CrawlStatus {
+export type CrawlAction = 'start' | 'pause' | 'resume' | 'stop';
+
+export type CrawlStartOptions = CrawlOptions;
+
+export function isCrawlStatus(body: unknown): body is CrawlStatus {
   if (!body || typeof body !== 'object') return false;
   const candidate = body as Partial<CrawlStatus>;
-  return ['idle', 'running', 'paused', 'stopping', 'finished'].includes(candidate.phase ?? '')
+  const logOk = Array.isArray(candidate.log) && candidate.log.every(
+    (entry): boolean => entry
+      && typeof entry.lemma === 'string'
+      && typeof entry.cefr === 'string'
+      && typeof entry.ok === 'boolean'
+      && (entry.error === undefined || typeof entry.error === 'string'),
+  );
+  return (['idle', 'running', 'paused', 'stopping', 'finished'] as CrawlPhase[]).includes((candidate.phase ?? '') as CrawlPhase)
     && typeof candidate.counters?.done === 'number'
     && typeof candidate.counters?.failed === 'number'
-    && Array.isArray(candidate.log)
-    && typeof candidate.queue === 'number';
+    && logOk
+    && typeof candidate.queue === 'number'
+    && typeof candidate.catalogueTotal === 'number'
+    && candidate.pendingByLevel !== undefined
+    && typeof candidate.pendingByLevel === 'object';
 }
 
 async function request(path: string, init?: RequestInit): Promise<CrawlStatus> {
