@@ -71,7 +71,7 @@ async function defaultCrawlBatch(items, concurrency) {
         if (/security verification|Just a moment|Verify you are human/i.test(body)) await ctx.page.waitForTimeout(2500);
         else await ctx.page.waitForTimeout(1500);
       }
-      extracted = await ctx.page.evaluate(PAGE_EXTRACTOR).catch(() => null);
+      extracted = await ctx.page.evaluate(`(${PAGE_EXTRACTOR})()`).catch(() => null);
       results.set(lemma, { item: { lemma }, ok: Boolean(extracted), extracted, error: extracted ? undefined : `empty entry for ${lemma}` });
     },
     failedRequestHandler: async ({ request, error }) => {
@@ -113,6 +113,10 @@ export async function runCrawlJob({
       }
     }
     state.counters = { ...counters };
+    // Nối phase external từ file (plugin /pause, /stop có thể ghi bất cứ lúc nào
+    // giữa/cuối batch). Tránh ghi đè phase 'paused'/'stopping' vừa được yêu cầu.
+    const external = await readJobState(stateFile);
+    if (external.phase === 'paused' || external.phase === 'stopping') state.phase = external.phase;
     if (persist) await persist({ records, state, catalogueTotal });
     else {
       await writeJobState(state, stateFile);
@@ -120,6 +124,8 @@ export async function runCrawlJob({
     }
     state.phase = state.phase === 'stopping' ? 'idle' : index + concurrency >= queue.length ? 'finished' : 'running';
     if (delayMs > 0 && state.phase === 'running') await sleep(delayMs);
+    const external2 = await readJobState(stateFile);
+    if (external2.phase === 'paused' || external2.phase === 'stopping') state.phase = external2.phase;
     await writeJobState(state, stateFile);
   }
 

@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { runCrawlJob, shapeGd1 } from '../../scripts/cambridge-crawl-job.mjs';
+import { readJobState, writeJobState } from '../../scripts/cambridge-crawl-state.mjs';
 
 vi.mock('crawlee', () => ({ PlaywrightCrawler: vi.fn() }));
 vi.mock('playwright', () => ({ firefox: {} }));
@@ -30,6 +31,13 @@ describe('shapeGd1', () => {
     const record = shapeGd1({ lemma: 'x', url: 'u' }, { ...extracted, ipa: [] });
     expect(record.ipa).toBeNull();
   });
+
+  it('folds empty senses into empty entries, null ipa and empty examples', () => {
+    const record = shapeGd1({ lemma: 'x', url: 'u' }, { ipa: [] , senses: [] });
+    expect(record.entries).toEqual([]);
+    expect(record.ipa).toBeNull();
+    expect(record.examples).toEqual([]);
+  });
 });
 
 describe('runCrawlJob orchestration', () => {
@@ -51,18 +59,49 @@ describe('runCrawlJob orchestration', () => {
   });
 
   it('honors a stop flag by breaking the loop', async () => {
+    const stateFile = `/tmp/crawl-stop-${Date.now()}.json`;
     let calls = 0;
-    const crawlBatch = async () => { calls += 1; return []; };
+    const crawlBatch = async (items: Array<{ lemma: string }>) => {
+      calls += 1;
+      await writeJobState({ ...(await readJobState(stateFile)), phase: 'stopping' }, stateFile);
+      return items.map((item) => ({ item, ok: false, error: 'x' }));
+    };
     const state = await runCrawlJob({
       queue: [
         { id: 'a', lemma: 'a', cefr: 'B2', url: 'u' },
         { id: 'b', lemma: 'b', cefr: 'B1', url: 'u' },
         { id: 'c', lemma: 'c', cefr: 'A2', url: 'u' },
       ],
-      records: new Map(), fileUrl: '/tmp/lc.json', stateFile: `/tmp/state2-${Date.now()}.json`, catalogueTotal: 3, concurrency: 1, delayMs: 0, crawlBatch,
+      records: new Map(), fileUrl: '/tmp/lc.json', stateFile, catalogueTotal: 3, concurrency: 1, delayMs: 0, crawlBatch,
       persist: async () => { await sleep(5); },
     });
+    expect(state.phase).toBe('idle');
+    expect(calls).toBe(1);
+  });
+
+  it('waits while paused and resumes when unpaused', async () => {
+    const stateFile = `/tmp/crawl-pause-${Date.now()}.json`;
+    const started = Date.now();
+    let pauseWritten = false;
+    const crawlBatch = async (items: Array<{ lemma: string }>) => {
+      if (!pauseWritten) {
+        pauseWritten = true;
+        await writeJobState({ ...(await readJobState(stateFile)), phase: 'paused' }, stateFile);
+        setTimeout(async () => {
+          await writeJobState({ ...(await readJobState(stateFile)), phase: 'running' }, stateFile);
+        }, 450);
+      }
+      return items.map((item) => ({ item, ok: true, extracted: { pos: 'verb', ipa: [], senses: [] } }));
+    };
+    const state = await runCrawlJob({
+      queue: [
+        { id: 'a', lemma: 'a', cefr: 'B2', url: 'u' },
+        { id: 'b', lemma: 'b', cefr: 'B1', url: 'u' },
+      ],
+      records: new Map(), fileUrl: '/tmp/lc.json', stateFile, catalogueTotal: 2, concurrency: 1, delayMs: 0, crawlBatch,
+      persist: async () => undefined,
+    });
     expect(state.phase).toBe('finished');
-    expect(calls).toBeGreaterThan(0);
+    expect(Date.now() - started).toBeGreaterThan(400);
   });
 });
