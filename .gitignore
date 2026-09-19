@@ -4,5 +4,6 @@ coverage/
 .env*
 .DS_Store
 .cambridge-crawl/
+/storage/
 playwright-report/
 test-results/
