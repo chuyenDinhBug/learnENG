@@ -110,4 +110,12 @@ describe('Cambridge crawl Vite plugin', () => {
     const resume = await invoke(handler, { method: 'POST', url: '/api/cambridge-crawl/resume' });
     expect(resume.status).toBe(409);
   });
+
+  it('aborts the in-flight runner signal when stopped', async () => {
+    let capturedSignal: AbortSignal | undefined;
+    const handler = createHandler({ runner: async (args: { signal?: AbortSignal }) => { capturedSignal = args.signal; } });
+    await invoke(handler, { method: 'POST', url: '/api/cambridge-crawl/start', body: '{}' });
+    await invoke(handler, { method: 'POST', url: '/api/cambridge-crawl/stop' });
+    expect(capturedSignal?.aborted).toBe(true);
+  });
 });

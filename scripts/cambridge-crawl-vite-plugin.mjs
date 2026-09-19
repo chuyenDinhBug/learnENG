@@ -40,6 +40,7 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder, stateFileP
   let counters = { done: 0, failed: 0 };
   let log = [];
   let jobPromise = null;
+  let jobAbort = null;
   let queuePending = 0;
   let catalogueTotal = 0;
   let pendingByLevel = { B2: 0, B1: 0, A2: 0, A1: 0 };
@@ -84,10 +85,11 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder, stateFileP
       log = currentState.log;
       await writeJobState(currentState, stateFilePath);
     };
+    jobAbort = new AbortController();
     jobPromise = (async () => {
       try {
         const finalState = await (runner ?? defaultRunner)({
-          action: 'start', queue, records, options, state, persist, catalogueTotal,
+          action: 'start', queue, records, options, state, signal: jobAbort.signal, persist, catalogueTotal,
         });
         // Fakes in unit tests may resolve without a state object; only adopt a
         // real terminal phase (runCrawlJob returns { phase: 'finished'|'idle'|… }).
@@ -100,11 +102,11 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder, stateFileP
     })();
   };
 
-  const defaultRunner = async ({ queue, records, options, state: initial, persist, catalogueTotal }) => {
+  const defaultRunner = async ({ queue, records, options, state: initial, persist, catalogueTotal, signal }) => {
     const { runCrawlJob } = await import('./cambridge-crawl-job.mjs');
     return runCrawlJob({
       queue, records, fileUrl: CONTENT_FILE, stateFile: stateFilePath, catalogueTotal,
-      concurrency: options.concurrency, delayMs: options.delayMs, persist,
+      concurrency: options.concurrency, delayMs: options.delayMs, persist, signal,
     });
   };
 
@@ -149,6 +151,8 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder, stateFileP
           if (phase !== 'running' && phase !== 'paused') { sendJson(response, 409, { error: 'Không có job hoạt động.' }); return; }
           if (state) { state.phase = 'stopping'; await writeJobState(state, stateFilePath); }
           phase = 'stopping';
+          // Hủy batch đang chạy để job trả về idle ngay, không chờ crawl xong.
+          jobAbort?.abort();
           sendJson(response, 200, buildStatusPayload());
           return;
         }

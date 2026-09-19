@@ -126,4 +126,28 @@ describe('runCrawlJob orchestration', () => {
     expect(records.get('a')).toMatchObject({ id: 'a', lemma: 'accept', cefr: 'B2', status: 'cambridge-ready' });
     expect(records.get('b')).toMatchObject({ id: 'b', lemma: 'ability', cefr: 'B1', status: 'cambridge-error' });
   });
+
+  it('breaks out of the loop promptly when its abort signal fires', async () => {
+    const stateFile = `/tmp/crawl-abort-${Date.now()}.json`;
+    const controller = new AbortController();
+    let calls = 0;
+    const crawlBatch = async (items: Array<{ lemma: string }>, concurrency: number, signal?: AbortSignal) => {
+      calls += 1;
+      controller.abort();
+      signal?.addEventListener('abort', () => undefined, { once: true });
+      return items.map((item) => ({ item, ok: false, error: 'x' }));
+    };
+    const state = await runCrawlJob({
+      queue: [
+        { id: 'a', lemma: 'a', cefr: 'B2', url: 'u' },
+        { id: 'b', lemma: 'b', cefr: 'B1', url: 'u' },
+        { id: 'c', lemma: 'c', cefr: 'A2', url: 'u' },
+      ],
+      records: new Map(), fileUrl: '/tmp/lc.json', stateFile, catalogueTotal: 3, concurrency: 1, delayMs: 0, crawlBatch,
+      persist: async () => undefined,
+      signal: controller.signal,
+    });
+    expect(calls).toBe(1);
+    expect(state.phase).toBe('idle');
+  });
 });

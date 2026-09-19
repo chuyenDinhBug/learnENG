@@ -45,7 +45,7 @@ export function shapeGd1(item, extracted) {
   };
 }
 
-async function defaultCrawlBatch(items, concurrency) {
+export async function defaultCrawlBatch(items, concurrency, signal) {
   if (!items.length) return [];
   const results = new Map(items.map((item) => [item.lemma, { item, ok: false, error: 'no result' }]));
   const crawler = new PlaywrightCrawler({
@@ -78,28 +78,42 @@ async function defaultCrawlBatch(items, concurrency) {
       results.set(request.label, { item: { lemma: request.label }, ok: false, error: String(error).slice(0, 200) });
     },
   });
-  await crawler.run(items.map((item) => ({ url: item.url, label: item.lemma }))).catch(() => undefined);
+  const run = crawler.run(items.map((item) => ({ url: item.url, label: item.lemma }))).catch(() => undefined);
+  if (signal) {
+    // Stop ấn giữa batch: trả ngay kết quả đã có (có thể rỗng), crawler dọn dẹp tự do.
+    await Promise.race([
+      run,
+      new Promise((resolve) => signal.addEventListener('abort', resolve, { once: true })),
+    ]);
+  } else {
+    await run;
+  }
   return [...results.values()];
 }
 
 export async function runCrawlJob({
   queue, records, fileUrl, stateFile, catalogueTotal,
   concurrency = 2, delayMs = 800,
-  crawlBatch = defaultCrawlBatch, persist,
+  crawlBatch = defaultCrawlBatch, persist, signal,
 }) {
   let state = startOf(await readJobState(stateFile));
+  let aborted = false;
   const counters = { done: 0, failed: 0 };
   await writeJobState(state, stateFile);
 
   for (let index = 0; index < queue.length; index += concurrency) {
     state = await readJobState(stateFile);
+    if (signal?.aborted) { aborted = true; break; }
     while (state.phase === 'paused') {
+      if (signal?.aborted) { aborted = true; break; }
       await sleep(300);
       state = await readJobState(stateFile);
     }
+    if (aborted) break;
     if (state.phase === 'stopping') break;
     const batch = queue.slice(index, index + concurrency);
-    const results = await crawlBatch(batch, concurrency);
+    const results = await crawlBatch(batch, concurrency, signal);
+    if (signal?.aborted) { aborted = true; break; }
     for (const result of results) {
       const word = queue.find((item) => item.lemma === result.item.lemma) ?? result.item;
       if (result.ok) {
@@ -129,7 +143,7 @@ export async function runCrawlJob({
     await writeJobState(state, stateFile);
   }
 
-  state.phase = state.phase === 'stopping' ? 'idle' : state.phase === 'paused' ? 'paused' : 'finished';
+  state.phase = (state.phase === 'stopping' || aborted) ? 'idle' : state.phase === 'paused' ? 'paused' : 'finished';
   state.finishedAt = new Date().toISOString();
   await writeJobState(state, stateFile);
   return state;
