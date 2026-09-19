@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { runCrawlJob, shapeGd1 } from '../../scripts/cambridge-crawl-job.mjs';
+import { runCrawlJob, shapeGd1, PAGE_EXTRACTOR } from '../../scripts/cambridge-crawl-job.mjs';
 import { readJobState, writeJobState } from '../../scripts/cambridge-crawl-state.mjs';
 
 vi.mock('crawlee', () => ({ PlaywrightCrawler: vi.fn() }));
@@ -37,6 +37,89 @@ describe('shapeGd1', () => {
     expect(record.entries).toEqual([]);
     expect(record.ipa).toBeNull();
     expect(record.examples).toEqual([]);
+  });
+
+  it('labels each entry with its own part of speech for multi-POS pages', () => {
+    const record = shapeGd1({ lemma: 'search', url: 'u' }, {
+      pos: 'noun',
+      ipa: ['sɜːtʃ', 'sɝːtʃ'],
+      senses: [
+        { pos: 'noun', def: 'an attempt to find somebody/something', cefr: 'B1', examples: ['a house search'] },
+        { pos: 'verb', def: 'to try to find information by looking', cefr: 'B2', examples: ['They searched everywhere.'] },
+      ],
+    });
+    expect(record.entries).toHaveLength(2);
+    expect(record.entries[0]).toMatchObject({ id: 1, pos: 'noun', def: 'an attempt to find somebody/something', cefr: 'B1' });
+    expect(record.entries[1]).toMatchObject({ id: 2, pos: 'verb', def: 'to try to find information by looking', cefr: 'B2' });
+    expect(record.entries.map((entry) => entry.pos)).toEqual(['noun', 'verb']);
+  });
+
+  it('falls back to the page pos for senses without their own pos', () => {
+    const record = shapeGd1({ lemma: 'x', url: 'u' }, { pos: 'verb', ipa: [], senses: [{ def: 'legacy sense', examples: [] }] });
+    expect(record.entries[0].pos).toBe('verb');
+  });
+
+  it('dedupes identical UK/US twin senses within the same part of speech', () => {
+    const record = shapeGd1({ lemma: 'plant', url: 'u' }, {
+      pos: 'verb',
+      ipa: ['plɑːnt', 'plænt'],
+      senses: [
+        { pos: 'verb', def: 'to put something or someone in a position secretly, especially in order to deceive someone:', cefr: 'B2', examples: ['be planted on She insisted the drugs had been planted on her.'] },
+        { pos: 'verb', def: 'to put something or someone in a position secretly, especially in order to deceive someone:', cefr: null, examples: [] },
+        { pos: 'verb', def: 'to put a plant into the ground so that it will grow:', cefr: 'B1', examples: ['We planted trees.'] },
+        { pos: 'noun', def: 'to put a plant into the ground so that it will grow:', cefr: 'B1', examples: ['We planted trees.'] },
+      ],
+    });
+    expect(record.entries).toHaveLength(3);
+    expect(record.entries[0]).toMatchObject({ id: 1, pos: 'verb', def: 'to put something or someone in a position secretly, especially in order to deceive someone:', cefr: 'B2' });
+    expect(record.entries[1]).toMatchObject({ id: 2, pos: 'verb', cefr: 'B1' });
+    expect(record.entries[2]).toMatchObject({ id: 3, pos: 'noun', cefr: 'B1' });
+  });
+
+  it('extracts sense rows from every entry-body block with its own pos', () => {
+    const node = (text: string | null) => ({ innerText: text ?? '' });
+    const EXAMPLES = [{ innerText: 'ex1' }, { innerText: 'ex2' }];
+    const prGroup = (pos: string | null, defs: Array<{ def: string; cefr: string | null }>) => ({
+      querySelector: (sel: string) => (sel === '.pos' ? (pos ? node(pos) : null) : null),
+    });
+    const makeBlock = (headerPos: string, groups: Array<{ prPos: string | null; defs: Array<{ def: string; cefr: string | null }> }>) => {
+      const blocks = groups.flatMap((group) => group.defs.map((d) => {
+        const pr = prGroup(group.prPos, []);
+        const block = {
+          querySelector: (sel: string) => (sel === '.def' ? node(d.def) : null),
+          querySelectorAll: (sel: string) => (sel === '.examp' ? EXAMPLES : sel === '.ddef-info, .epp-xref' ? [node(d.cefr)] : []),
+          closest: () => pr,
+        };
+        return block;
+      }));
+      return {
+        querySelector: (sel: string) => (sel === '.pos-header .pos' ? node(headerPos) : null),
+        querySelectorAll: (sel: string) => (sel === '.ddef_block' ? blocks : []),
+      };
+    };
+    const blocks = [
+      makeBlock('noun', [
+        { prPos: 'noun', defs: [{ def: 'a living thing that grows in earth', cefr: 'A1' }] },
+        { prPos: 'verb', defs: [{ def: 'to put a plant into the ground', cefr: 'B1' }] },
+      ]),
+      makeBlock('verb', [{ prPos: null, defs: [{ def: 'a factory where goods are made', cefr: 'B2' }] }]),
+    ];
+    const fakeDocument = {
+      querySelectorAll: (sel: string) => (sel === '.entry-body' ? blocks : sel === '.pron .ipa' ? [] : []),
+      querySelector: (sel: string) => (sel === '.headword' ? node('plant') : null),
+    };
+    const fn = new (Function as unknown as { constructor: new (body: string) => (...args: unknown[]) => unknown }).constructor(`return (${PAGE_EXTRACTOR});`)() as () => { pos: string; senses: Array<{ pos: string; def: string; cefr: string }> };
+    (globalThis as Record<string, unknown>).document = fakeDocument;
+    try {
+      const result = fn();
+      expect(result).not.toBeNull();
+      expect(result?.senses).toHaveLength(3);
+      expect(result?.senses[0]).toMatchObject({ pos: 'noun', def: 'a living thing that grows in earth', cefr: 'A1' });
+      expect(result?.senses[1]).toMatchObject({ pos: 'verb', def: 'to put a plant into the ground', cefr: 'B1' });
+      expect(result?.senses[2]).toMatchObject({ pos: 'verb', def: 'a factory where goods are made', cefr: 'B2' });
+    } finally {
+      delete (globalThis as Record<string, unknown>).document;
+    }
   });
 });
 

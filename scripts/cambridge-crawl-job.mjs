@@ -10,31 +10,50 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const normIpa = (value = '') => (value.trim() ? `/${value.trim()}/` : null);
 
 export const PAGE_EXTRACTOR = `() => {
-  const entry = document.querySelector('.entry-body');
-  if (!entry) return null;
   const LEVEL = /^(A1|A2|B1|B2|C1|C2)$/;
-  const senses = [...entry.querySelectorAll('.ddef_block')].map((block) => ({
-    def: block.querySelector('.def')?.innerText?.trim() ?? '',
-    cefr: [...block.querySelectorAll('.ddef-info, .epp-xref')].map((el) => el.innerText.trim()).find((text) => LEVEL.test(text)) ?? null,
-    examples: [...block.querySelectorAll('.examp')].slice(0, 3).map((el) => el.innerText.replace(/\\s+/g, ' ').trim()),
-  })).filter((sense) => sense.def);
+  const senses = [];
+  for (const entry of document.querySelectorAll('.entry-body')) {
+    const headerPos = entry.querySelector('.pos-header .pos')?.innerText?.trim() ?? '';
+    for (const block of entry.querySelectorAll('.ddef_block')) {
+      const def = block.querySelector('.def')?.innerText?.trim() ?? '';
+      if (!def) continue;
+      // POS theo từng sense (body có thể gộp noun+verb); fallback về POS của block.
+      const prEl = block.closest('.pr');
+      const pos = prEl?.querySelector('.pos')?.innerText?.trim() || headerPos;
+      senses.push({
+        pos,
+        def,
+        cefr: [...block.querySelectorAll('.ddef-info, .epp-xref')].map((el) => el.innerText.trim()).find((text) => LEVEL.test(text)) ?? null,
+        examples: [...block.querySelectorAll('.examp')].slice(0, 3).map((el) => el.innerText.replace(/\\s+/g, ' ').trim()),
+      });
+    }
+  }
+  if (!senses.length) return null;
   return {
-    headword: entry.querySelector('.headword')?.innerText?.trim() ?? '',
-    pos: entry.querySelector('.pos')?.innerText?.trim() ?? '',
-    ipa: [...entry.querySelectorAll('.pron .ipa')].slice(0, 2).map((el) => el.innerText.trim()),
+    headword: document.querySelector('.headword')?.innerText?.trim() ?? '',
+    pos: senses[0].pos,
+    ipa: [...document.querySelectorAll('.pron .ipa')].slice(0, 2).map((el) => el.innerText.trim()),
     senses,
   };
 }`;
 
 export function shapeGd1(item, extracted) {
   const senses = Array.isArray(extracted?.senses) ? extracted.senses : [];
-  const entries = senses.map((sense, index) => ({
-    id: index + 1,
-    pos: extracted.pos ?? '',
-    def: sense.def,
-    cefr: sense.cefr ?? null,
-    examples: sense.examples ?? [],
-  }));
+  const seen = new Set();
+  const entries = [];
+  for (const sense of senses) {
+    const def = sense.def ?? '';
+    const key = `${sense.pos ?? ''}|${def.trim().toLowerCase().replace(/:$/, '')}`;
+    if (seen.has(key)) continue; // lọc cặp UK/US trùng 100% trong cùng từ loại
+    seen.add(key);
+    entries.push({
+      id: entries.length + 1,
+      pos: sense.pos ?? extracted.pos ?? '',
+      def,
+      cefr: sense.cefr ?? null,
+      examples: sense.examples ?? [],
+    });
+  }
   const examples = senses.flatMap((sense) => sense.examples ?? []).slice(0, 5);
   return {
     url: item.url,
