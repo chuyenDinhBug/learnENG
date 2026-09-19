@@ -84,6 +84,9 @@ vi.mock("../../src/features/ai/AiSettingsPanel", () => ({
 vi.mock("../../src/features/enrichments/CambridgeEnrichmentPanel", () => ({
   CambridgeEnrichmentPanel: () => null,
 }));
+vi.mock("../../src/features/enrichments/CambridgeCrawlPanel", () => ({
+  CambridgeCrawlPanel: () => null,
+}));
 
 const press = (init: {
   key: string;

@@ -25,6 +25,7 @@ import { DictationLibrary } from './features/dictation/DictationLibrary';
 import { DictationTrainer } from './features/dictation/DictationTrainer';
 import { AiSettingsPanel } from './features/ai/AiSettingsPanel';
 import { CambridgeEnrichmentPanel } from './features/enrichments/CambridgeEnrichmentPanel';
+import { CambridgeCrawlPanel } from './features/enrichments/CambridgeCrawlPanel';
 import {
   loadActiveDictationLesson,
   loadCurrentScreen,
@@ -812,6 +813,7 @@ function Catalogue({
           {[['all', 'Tất cả'], ['new', 'Chưa học'], ['learning', 'Đang học'], ['due', 'Ôn ngay'], ['scheduled', 'Đã lên lịch']].map(([id, label]) => <button className={status === id ? "active" : ""} key={id} onClick={() => setStatus(id)}>{label}</button>)}
         </div>
       </section>
+      <CambridgeCrawlPanel onRefresh={onRefreshWords} />
       <CambridgeEnrichmentPanel
         candidates={levelCandidates}
         allWords={words}
