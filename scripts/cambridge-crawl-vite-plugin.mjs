@@ -34,7 +34,7 @@ function validateStartOptions(body) {
   return options;
 }
 
-export function cambridgeCrawlPlugin({ loader, runner, promptBuilder } = {}) {
+export function cambridgeCrawlPlugin({ loader, runner, promptBuilder, stateFilePath = STATE_FILE } = {}) {
   let state = null;
   let phase = 'idle';
   let counters = { done: 0, failed: 0 };
@@ -72,17 +72,17 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder } = {}) {
     queuePending = queue.length;
     pendingByLevel = { B2: 0, B1: 0, A2: 0, A1: 0 };
     queue.forEach((item) => { if (item.cefr in pendingByLevel) pendingByLevel[item.cefr] += 1; });
-    state = startOf({ ...(await readJobState(STATE_FILE)), options, log: [], counters: { done: 0, failed: 0 } });
+    state = startOf({ ...(await readJobState(stateFilePath)), options, log: [], counters: { done: 0, failed: 0 } });
     counters = { done: 0, failed: 0 };
     log = [];
-    await writeJobState(state, STATE_FILE);
+    await writeJobState(state, stateFilePath);
     phase = 'running';
     const persist = async ({ records: current, state: currentState, catalogueTotal: total }) => {
       await writeLearningContent(current, CONTENT_FILE);
       await writeCrawlManifest(current, total, MANIFEST_FILE);
       counters = { ...currentState.counters };
       log = currentState.log;
-      await writeJobState(currentState, STATE_FILE);
+      await writeJobState(currentState, stateFilePath);
     };
     jobPromise = (async () => {
       try {
@@ -94,7 +94,7 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder } = {}) {
         if (finalState && typeof finalState.phase === 'string') phase = finalState.phase;
       } catch (error) {
         phase = 'idle';
-        if (state) { state.phase = 'idle'; state.finishedAt = new Date().toISOString(); await writeJobState(state, STATE_FILE).catch(() => undefined); }
+        if (state) { state.phase = 'idle'; state.finishedAt = new Date().toISOString(); await writeJobState(state, stateFilePath).catch(() => undefined); }
         log = [...log, { lemma: '#job', cefr: '', ok: false, error: String(error).slice(0, 200) }].slice(-40);
       }
     })();
@@ -103,7 +103,7 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder } = {}) {
   const defaultRunner = async ({ queue, records, options, state: initial, persist, catalogueTotal }) => {
     const { runCrawlJob } = await import('./cambridge-crawl-job.mjs');
     return runCrawlJob({
-      queue, records, fileUrl: CONTENT_FILE, stateFile: STATE_FILE, catalogueTotal,
+      queue, records, fileUrl: CONTENT_FILE, stateFile: stateFilePath, catalogueTotal,
       concurrency: options.concurrency, delayMs: options.delayMs, persist,
     });
   };
@@ -140,14 +140,14 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder } = {}) {
         }
         if (route === '/pause' && method === 'POST') {
           if (phase !== 'running') { sendJson(response, 409, { error: 'Không có job đang chạy.' }); return; }
-          if (state) { state.phase = 'paused'; await writeJobState(state, STATE_FILE); }
+          if (state) { state.phase = 'paused'; await writeJobState(state, stateFilePath); }
           phase = 'paused';
           sendJson(response, 200, buildStatusPayload());
           return;
         }
         if (route === '/stop' && method === 'POST') {
           if (phase !== 'running' && phase !== 'paused') { sendJson(response, 409, { error: 'Không có job hoạt động.' }); return; }
-          if (state) { state.phase = 'stopping'; await writeJobState(state, STATE_FILE); }
+          if (state) { state.phase = 'stopping'; await writeJobState(state, stateFilePath); }
           phase = 'stopping';
           sendJson(response, 200, buildStatusPayload());
           return;
@@ -157,14 +157,14 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder } = {}) {
           if (phase === 'stopping' && jobPromise) { sendJson(response, 409, { error: 'Job đang dừng hẳn, đợi vài giây.' }); return; }
           if (phase === 'paused' && jobPromise) {
             // Job nền còn sống: chỉ bật lại phase, loop tự tiếp tục.
-            if (state) { state.phase = 'running'; await writeJobState(state, STATE_FILE); }
+            if (state) { state.phase = 'running'; await writeJobState(state, stateFilePath); }
             phase = 'running';
             sendJson(response, 200, buildStatusPayload());
             return;
           }
           // Restart dev-server giữa chừng: không có job nền → spawn mới với options đã lưu.
           try {
-            const last = await readJobState(STATE_FILE);
+            const last = await readJobState(stateFilePath);
             const options = validateStartOptions({ ...last.options, limit: last.options.limit });
             await spawn(options);
             sendJson(response, 200, buildStatusPayload());

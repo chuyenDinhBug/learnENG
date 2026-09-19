@@ -104,4 +104,26 @@ describe('runCrawlJob orchestration', () => {
     expect(state.phase).toBe('finished');
     expect(Date.now() - started).toBeGreaterThan(400);
   });
+
+  it('persists lemma and cefr onto records for ok and failed items', async () => {
+    const stateFile = `/tmp/crawl-persist-${Date.now()}.json`;
+    const records = new Map();
+    const crawlBatch = async (items: Array<{ lemma: string; cefr: string }>) => items.map((item, i) => ({
+      item,
+      ok: i % 2 === 0,
+      extracted: { pos: 'verb', ipa: [], senses: [{ def: 'd', cefr: item.cefr, examples: [] }] },
+      error: 'x',
+    }));
+    const state = await runCrawlJob({
+      queue: [
+        { id: 'a', lemma: 'accept', cefr: 'B2', url: 'u1' },
+        { id: 'b', lemma: 'ability', cefr: 'B1', url: 'u2' },
+      ],
+      records, fileUrl: '/tmp/lc.json', stateFile, catalogueTotal: 2, concurrency: 2, delayMs: 0, crawlBatch,
+      persist: async () => undefined,
+    });
+    expect(state.phase).toBe('finished');
+    expect(records.get('a')).toMatchObject({ id: 'a', lemma: 'accept', cefr: 'B2', status: 'cambridge-ready' });
+    expect(records.get('b')).toMatchObject({ id: 'b', lemma: 'ability', cefr: 'B1', status: 'cambridge-error' });
+  });
 });

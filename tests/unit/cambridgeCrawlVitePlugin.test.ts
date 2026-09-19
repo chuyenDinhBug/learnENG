@@ -22,6 +22,7 @@ function createHandler(overrides: Record<string, unknown> = {}) {
     loader,
     runner: async (args: { action: string; state: unknown }) => { await runner(args); },
     promptBuilder: promptBuilder === undefined ? undefined : async (records: unknown, opts: unknown) => promptBuilder(records, opts),
+    stateFilePath: `/tmp/crawl-vite-test-${Date.now()}-${Math.random().toString(36).slice(2)}.json`,
   });
   plugin.configureServer({ middlewares: { use: (p: string, middleware: Middleware) => { registeredPath = p; handler = middleware; } } });
   expect(registeredPath).toMatch(/^\/api\/cambridge-crawl/);

@@ -103,11 +103,11 @@ export async function runCrawlJob({
     for (const result of results) {
       const word = queue.find((item) => item.lemma === result.item.lemma) ?? result.item;
       if (result.ok) {
-        records.set(word.id, { ...records.get(word.id), id: word.id, status: 'cambridge-ready', cambridge: shapeGd1({ lemma: word.lemma, url: word.url }, result.extracted) });
+        records.set(word.id, { ...records.get(word.id), id: word.id, lemma: word.lemma, cefr: word.cefr, status: 'cambridge-ready', cambridge: shapeGd1({ lemma: word.lemma, url: word.url }, result.extracted) });
         counters.done += 1;
         pushLog(state, { lemma: word.lemma, cefr: word.cefr, ok: true });
       } else {
-        records.set(word.id, { ...records.get(word.id), id: word.id, status: 'cambridge-error', error: result.error });
+        records.set(word.id, { ...records.get(word.id), id: word.id, lemma: word.lemma, cefr: word.cefr, status: 'cambridge-error', error: result.error });
         counters.failed += 1;
         pushLog(state, { lemma: word.lemma, cefr: word.cefr, ok: false, error: result.error });
       }
