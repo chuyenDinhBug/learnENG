@@ -1,0 +1,130 @@
+import { mkdir } from 'node:fs/promises';
+import path from 'node:path';
+import { PlaywrightCrawler } from 'crawlee';
+import { firefox } from 'playwright';
+import { launchOptions } from 'camoufox-js';
+import { readJobState, writeJobState, startOf, pushLog } from './cambridge-crawl-state.mjs';
+
+const LEVEL = /^(A1|A2|B1|B2|C1|C2)$/;
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const normIpa = (value = '') => (value.trim() ? `/${value.trim()}/` : null);
+
+export const PAGE_EXTRACTOR = `() => {
+  const entry = document.querySelector('.entry-body');
+  if (!entry) return null;
+  const LEVEL = /^(A1|A2|B1|B2|C1|C2)$/;
+  const senses = [...entry.querySelectorAll('.ddef_block')].map((block) => ({
+    def: block.querySelector('.def')?.innerText?.trim() ?? '',
+    cefr: [...block.querySelectorAll('.ddef-info, .epp-xref')].map((el) => el.innerText.trim()).find((text) => LEVEL.test(text)) ?? null,
+    examples: [...block.querySelectorAll('.examp')].slice(0, 3).map((el) => el.innerText.replace(/\\s+/g, ' ').trim()),
+  })).filter((sense) => sense.def);
+  return {
+    headword: entry.querySelector('.headword')?.innerText?.trim() ?? '',
+    pos: entry.querySelector('.pos')?.innerText?.trim() ?? '',
+    ipa: [...entry.querySelectorAll('.pron .ipa')].slice(0, 2).map((el) => el.innerText.trim()),
+    senses,
+  };
+}`;
+
+export function shapeGd1(item, extracted) {
+  const senses = Array.isArray(extracted?.senses) ? extracted.senses : [];
+  const entries = senses.map((sense, index) => ({
+    id: index + 1,
+    pos: extracted.pos ?? '',
+    def: sense.def,
+    cefr: sense.cefr ?? null,
+    examples: sense.examples ?? [],
+  }));
+  const examples = senses.flatMap((sense) => sense.examples ?? []).slice(0, 5);
+  return {
+    url: item.url,
+    ipa: extracted?.ipa?.length >= 2 ? { uk: normIpa(extracted.ipa[0]), us: normIpa(extracted.ipa[1]) } : null,
+    entries,
+    examples,
+    fetchedAt: new Date().toISOString(),
+  };
+}
+
+async function defaultCrawlBatch(items, concurrency) {
+  if (!items.length) return [];
+  const results = new Map(items.map((item) => [item.lemma, { item, ok: false, error: 'no result' }]));
+  const crawler = new PlaywrightCrawler({
+    maxConcurrency: concurrency,
+    maxRequestsPerCrawl: items.length,
+    maxRequestRetries: 3,
+    navigationTimeoutSecs: 50,
+    requestHandlerTimeoutSecs: 90,
+    retryOnBlocked: false,
+    sessionPoolOptions: { blockedStatusCodes: [] },
+    browserPoolOptions: { useFingerprints: false },
+    launchContext: {
+      launcher: firefox,
+      launchOptions: await launchOptions({ headless: true, os: 'macos', screen: { width: 1440, height: 900 }, humanize: true }),
+    },
+    requestHandler: async (ctx) => {
+      const lemma = ctx.request.label;
+      await ctx.handleCloudflareChallenge();
+      let extracted = null;
+      for (let attempt = 0; attempt < 12; attempt += 1) {
+        if ((await ctx.page.locator('.entry-body').count()) > 0) break;
+        const body = await ctx.page.evaluate(() => (document.body?.innerText ?? '').slice(0, 400));
+        if (/security verification|Just a moment|Verify you are human/i.test(body)) await ctx.page.waitForTimeout(2500);
+        else await ctx.page.waitForTimeout(1500);
+      }
+      extracted = await ctx.page.evaluate(PAGE_EXTRACTOR).catch(() => null);
+      results.set(lemma, { item: { lemma }, ok: Boolean(extracted), extracted, error: extracted ? undefined : `empty entry for ${lemma}` });
+    },
+    failedRequestHandler: async ({ request, error }) => {
+      results.set(request.label, { item: { lemma: request.label }, ok: false, error: String(error).slice(0, 200) });
+    },
+  });
+  await crawler.run(items.map((item) => ({ url: item.url, label: item.lemma }))).catch(() => undefined);
+  return [...results.values()];
+}
+
+export async function runCrawlJob({
+  queue, records, fileUrl, stateFile, catalogueTotal,
+  concurrency = 2, delayMs = 800,
+  crawlBatch = defaultCrawlBatch, persist,
+}) {
+  let state = startOf(await readJobState(stateFile));
+  const counters = { done: 0, failed: 0 };
+  await writeJobState(state, stateFile);
+
+  for (let index = 0; index < queue.length; index += concurrency) {
+    state = await readJobState(stateFile);
+    while (state.phase === 'paused') {
+      await sleep(300);
+      state = await readJobState(stateFile);
+    }
+    if (state.phase === 'stopping') break;
+    const batch = queue.slice(index, index + concurrency);
+    const results = await crawlBatch(batch, concurrency);
+    for (const result of results) {
+      const word = queue.find((item) => item.lemma === result.item.lemma) ?? result.item;
+      if (result.ok) {
+        records.set(word.id, { ...records.get(word.id), id: word.id, status: 'cambridge-ready', cambridge: shapeGd1({ lemma: word.lemma, url: word.url }, result.extracted) });
+        counters.done += 1;
+        pushLog(state, { lemma: word.lemma, cefr: word.cefr, ok: true });
+      } else {
+        records.set(word.id, { ...records.get(word.id), id: word.id, status: 'cambridge-error', error: result.error });
+        counters.failed += 1;
+        pushLog(state, { lemma: word.lemma, cefr: word.cefr, ok: false, error: result.error });
+      }
+    }
+    state.counters = { ...counters };
+    if (persist) await persist({ records, state, catalogueTotal });
+    else {
+      await writeJobState(state, stateFile);
+      await (await import('./learning-content-writer.mjs')).writeLearningContent(records, fileUrl);
+    }
+    state.phase = state.phase === 'stopping' ? 'idle' : index + concurrency >= queue.length ? 'finished' : 'running';
+    if (delayMs > 0 && state.phase === 'running') await sleep(delayMs);
+    await writeJobState(state, stateFile);
+  }
+
+  state.phase = state.phase === 'stopping' ? 'idle' : state.phase === 'paused' ? 'paused' : 'finished';
+  state.finishedAt = new Date().toISOString();
+  await writeJobState(state, stateFile);
+  return state;
+}

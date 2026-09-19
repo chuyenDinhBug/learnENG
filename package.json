@@ -1,0 +1,45 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "vitest run",
+    "check:youtube-import": "yt-dlp --version",
+    "build:dictation-library": "node scripts/build-dictation-library.mjs /tmp/vocab-dictation-vtt public/data/dictation/ted-lessons.json",
+    "enrich:pronunciation": "node scripts/enrich-pronunciations.mjs",
+    "enrich:content": "node scripts/enrich-learning-content.mjs",
+    "enrich:oxford-audio": "node scripts/enrich-oxford-audio.mjs",
+    "firecrawl:check": "node scripts/firecrawl-cambridge.mjs",
+    "firecrawl:cambridge": "node scripts/crawl-cambridge-batch.mjs"
+  },
+  "dependencies": {
+    "dexie": "^4.4.5",
+    "jsonrepair": "^3.15.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.3",
+    "ts-fsrs": "^5.4.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.62.1",
+    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.6",
+    "@types/node": "^26.4.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.5",
+    "@vitejs/plugin-react": "^6.1.1",
+    "camoufox-js": "^0.12.0",
+    "crawlee": "^3.18.1",
+    "eslint": "^10.9.1",
+    "jsdom": "^30.0.1",
+    "playwright": "^1.62.1",
+    "prettier": "^3.9.6",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.68.0",
+    "vite": "^8.2.2",
+    "vite-plugin-pwa": "^1.3.0",
+    "vitest": "^4.1.11"
+  }
+}
