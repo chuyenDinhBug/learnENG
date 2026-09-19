@@ -80,4 +80,14 @@ it('generates and shows the GD2 prompt', async () => {
     expect(await screen.findByText(/đang dừng hẳn/)).toBeTruthy();
     await waitFor(() => expect(screen.getByRole('button', { name: /Bắt đầu crawl/i })).toBeTruthy(), { timeout: 6000 });
   });
+
+  it('keeps option inputs editable while stopping so the next crawl can be preconfigured', async () => {
+    mocks.status.mockResolvedValue({ ...idleStatus, phase: 'stopping' });
+    render(<CambridgeCrawlPanel />);
+    expect(await screen.findByText(/đang dừng hẳn/)).toBeTruthy();
+    expect((screen.getByLabelText(/Giới hạn từ/i) as HTMLInputElement).disabled).toBe(false);
+    expect((screen.getByLabelText(/Browser song song/i) as HTMLInputElement).disabled).toBe(false);
+    expect((screen.getByLabelText(/Delay/i) as HTMLInputElement).disabled).toBe(false);
+    expect(screen.queryByRole('button', { name: /Bắt đầu crawl/i })).toBeNull();
+  });
 });

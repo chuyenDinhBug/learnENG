@@ -20,6 +20,7 @@ export function CambridgeCrawlPanel({ onRefresh }: Props) {
   const timer = useRef<number | null>(null);
 
   const running = status?.phase === 'running' || status?.phase === 'stopping';
+  const active = status?.phase === 'running';
 
   const refresh = useCallback(async (signal?: AbortSignal) => {
     try {
@@ -104,7 +105,7 @@ export function CambridgeCrawlPanel({ onRefresh }: Props) {
       </p>
       <div className="level-filters">
         {(['B2', 'B1', 'A2', 'A1'] as const).map((level) => (
-          <button className={minLevel === level ? 'active' : ''} disabled={running} key={level} onClick={() => setMinLevel(minLevel === level ? '' : level)}>
+          <button className={minLevel === level ? 'active' : ''} disabled={active} key={level} onClick={() => setMinLevel(minLevel === level ? '' : level)}>
             {level}
             <span>{pending[level] ?? 0}</span>
           </button>
@@ -113,15 +114,15 @@ export function CambridgeCrawlPanel({ onRefresh }: Props) {
       <div className="enrichment-row">
         <label className="ai-field">
           <span>Giới hạn từ (trống = hết)</span>
-          <input type="number" min={1} disabled={running} value={limit} onChange={(event) => setLimit(event.target.value)} />
+          <input type="number" min={1} disabled={active} value={limit} onChange={(event) => setLimit(event.target.value)} />
         </label>
         <label className="ai-field">
           <span>Browser song song (1–3)</span>
-          <input type="number" min={1} max={3} disabled={running} value={concurrency} onChange={(event) => setConcurrency(event.target.value)} />
+          <input type="number" min={1} max={3} disabled={active} value={concurrency} onChange={(event) => setConcurrency(event.target.value)} />
         </label>
         <label className="ai-field">
           <span>Delay (ms)</span>
-          <input type="number" min={250} max={3000} step={50} disabled={running} value={delayMs} onChange={(event) => setDelayMs(event.target.value)} />
+          <input type="number" min={250} max={3000} step={50} disabled={active} value={delayMs} onChange={(event) => setDelayMs(event.target.value)} />
         </label>
       </div>
       <div className="ai-actions">
