@@ -148,10 +148,17 @@ export function CambridgeCrawlPanel({ onRefresh }: Props) {
             <span>{progressTotal.toLocaleString('vi-VN')} từ đã xong · {progressPct}%</span>
           </div>
         )}
+        {status && status.phase === 'stopping' && (
+          <div className="crawl-progress" role="progressbar" aria-valuenow={progressPct}>
+            <div className="crawl-progress-fill" style={{ width: `${progressPct}%` }} />
+            <span>Đang dừng hẳn… ({progressTotal.toLocaleString('vi-VN')} từ đã xong)</span>
+          </div>
+        )}
         {status && (status.phase !== 'idle') && (
           <p>
             Đã crawl <b>{status.counters.done}</b> · lỗi <b>{status.counters.failed}</b>
             {status.phase === 'paused' ? ' · đang tạm dừng' : ''}
+            {status.phase === 'stopping' ? ' · đang dừng hẳn' : ''}
             {status.phase === 'finished' ? ' · hoàn tất' : ''}
           </p>
         )}

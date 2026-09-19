@@ -49,11 +49,35 @@ describe('CambridgeCrawlPanel', () => {
     expect(screen.getByRole('button', { name: /Dừng hẳn/i })).toBeTruthy();
   });
 
-  it('generates and shows the GD2 prompt', async () => {
+it('generates and shows the GD2 prompt', async () => {
     mocks.status.mockResolvedValue(idleStatus);
     mocks.prompt.mockResolvedValue('GD2 PROMPT TEXT');
     render(<CambridgeCrawlPanel />);
     fireEvent.click(await screen.findByRole('button', { name: /Tạo prompt dịch/i }));
     expect(await screen.findByText('GD2 PROMPT TEXT')).toBeTruthy();
+  });
+
+  it('shows a stopping notice and no dead controls after requesting a full stop', async () => {
+    mocks.status.mockResolvedValue({ ...idleStatus, phase: 'running' });
+    mocks.stop.mockResolvedValue({ ...idleStatus, phase: 'stopping' });
+    render(<CambridgeCrawlPanel />);
+    fireEvent.click(await screen.findByRole('button', { name: /Dừng hẳn/i }));
+    expect(mocks.stop).toHaveBeenCalled();
+    expect(await screen.findByText(/đang dừng hẳn/)).toBeTruthy();
+    expect(screen.queryByRole('button', { name: /Bắt đầu crawl/i })).toBeNull();
+    expect(screen.queryByRole('button', { name: /Tạm dừng/i })).toBeNull();
+    expect(screen.getByRole('button', { name: /Tạo prompt dịch/i })).toBeTruthy();
+  });
+
+  it('brings the start button back once the job settles back to idle', async () => {
+    mocks.status
+      .mockResolvedValueOnce({ ...idleStatus, phase: 'running' })
+      .mockResolvedValueOnce({ ...idleStatus, phase: 'stopping' })
+      .mockResolvedValue(idleStatus);
+    mocks.stop.mockResolvedValue({ ...idleStatus, phase: 'stopping' });
+    render(<CambridgeCrawlPanel />);
+    fireEvent.click(await screen.findByRole('button', { name: /Dừng hẳn/i }));
+    expect(await screen.findByText(/đang dừng hẳn/)).toBeTruthy();
+    await waitFor(() => expect(screen.getByRole('button', { name: /Bắt đầu crawl/i })).toBeTruthy(), { timeout: 6000 });
   });
 });
