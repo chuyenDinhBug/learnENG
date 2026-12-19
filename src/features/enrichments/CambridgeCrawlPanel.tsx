@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
-  startCrawl, pauseCrawl, resumeCrawl, stopCrawl, fetchCrawlStatus, fetchGd2Prompt,
+  startCrawl, pauseCrawl, resumeCrawl, stopCrawl, fetchCrawlStatus,
   type CrawlStatus, type CrawlStartOptions,
 } from './cambridgeCrawlClient';
 
@@ -12,9 +12,8 @@ export function CambridgeCrawlPanel({ onRefresh }: Props) {
   const [status, setStatus] = useState<CrawlStatus | null>(null);
   const [minLevel, setMinLevel] = useState('');
   const [limit, setLimit] = useState('');
-  const [concurrency, setConcurrency] = useState('2');
+  const [concurrency, setConcurrency] = useState('5');
   const [delayMs, setDelayMs] = useState('800');
-  const [prompt, setPrompt] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const timer = useRef<number | null>(null);
@@ -69,21 +68,9 @@ export function CambridgeCrawlPanel({ onRefresh }: Props) {
     if (minLevel) options.minLevel = minLevel;
     const parsedLimit = Number(limit);
     if (limit && Number.isFinite(parsedLimit) && parsedLimit > 0) options.limit = parsedLimit;
-    options.concurrency = Math.max(1, Math.min(3, Math.floor(Number(concurrency) || 2)));
+    options.concurrency = Math.max(1, Math.min(5, Math.floor(Number(concurrency) || 5)));
     options.delayMs = Math.max(250, Math.min(3000, Math.floor(Number(delayMs) || 800)));
     void run(() => startCrawl(options));
-  };
-
-  const generatePrompt = async () => {
-    setBusy(true);
-    setError('');
-    try {
-      setPrompt(await fetchGd2Prompt(minLevel || null));
-    } catch (reason) {
-      setError(reason instanceof Error ? reason.message : 'Có lỗi xảy ra.');
-    } finally {
-      setBusy(false);
-    }
   };
 
   const pending = status?.pendingByLevel ?? {};
@@ -117,8 +104,8 @@ export function CambridgeCrawlPanel({ onRefresh }: Props) {
           <input type="number" min={1} disabled={active} value={limit} onChange={(event) => setLimit(event.target.value)} />
         </label>
         <label className="ai-field">
-          <span>Browser song song (1–3)</span>
-          <input type="number" min={1} max={3} disabled={active} value={concurrency} onChange={(event) => setConcurrency(event.target.value)} />
+          <span>Browser song song (1–5)</span>
+          <input type="number" min={1} max={5} disabled={active} value={concurrency} onChange={(event) => setConcurrency(event.target.value)} />
         </label>
         <label className="ai-field">
           <span>Delay (ms)</span>
@@ -172,19 +159,6 @@ export function CambridgeCrawlPanel({ onRefresh }: Props) {
             </li>
           ))}
         </ul>
-      )}
-      <div className="enrichment-row">
-        <div className="ai-actions">
-          <button className="outline-button" disabled={busy} onClick={() => void generatePrompt()}>
-            Tạo prompt dịch (theo level)
-          </button>
-        </div>
-      </div>
-      {prompt && (
-        <label className="ai-field">
-          <span>Prompt dịch (GD2) — thứ tự level cao→thấp</span>
-          <textarea className="enrichment-textarea" aria-label="Prompt dịch" readOnly value={prompt} rows={12} spellCheck={false} />
-        </label>
       )}
       {error && <div className="enrichment-report is-error"><p>{error}</p></div>}
     </section>

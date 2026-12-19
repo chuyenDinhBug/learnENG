@@ -9,6 +9,8 @@ import {
   isMissingMeaning,
   MISSING_VI_PLACEHOLDER,
   parseCambridgeImport,
+  repairCambridgeJson,
+  senseLines,
 } from '../../src/domain/cambridgeEnrichment';
 
 const baseWord = (overrides: Record<string, unknown> = {}) => ({
@@ -63,6 +65,20 @@ describe('cambridge enrichment filter', () => {
     expect(flattened.vi).toBe('1. từ bỏ; 2. bỏ dở');
     expect(flattened.examples).toEqual([{ en: 'a', vi: 'a1' }]);
   });
+
+  it('returns each sense on its own line when multiple meanings exist', () => {
+    expect(senseLines([
+      { id: 1, cefr: 'B2', senseEn: 'x', vi: 'từ bỏ', examples: [] },
+      { id: 2, cefr: 'B1', senseEn: 'y', vi: 'bỏ dở', examples: [] },
+    ], 'fallback')).toEqual(['1. từ bỏ', '2. bỏ dở']);
+  });
+
+  it('falls back to a single meaning line otherwise', () => {
+    expect(senseLines(undefined, 'từ bỏ')).toEqual(['từ bỏ']);
+    expect(senseLines([
+      { id: 1, cefr: 'B2', senseEn: 'x', vi: 'từ bỏ', examples: [] },
+    ], 'từ bỏ')).toEqual(['từ bỏ']);
+  });
 });
 
 describe('buildCambridgePrompt', () => {
@@ -82,6 +98,31 @@ describe('buildCambridgePrompt', () => {
     expect(prompt).toContain('JSON array');
     expect(prompt).toContain('not-found');
     expect(prompt).toContain('cefr');
+  });
+
+  it('instructs to return a .json file output without a code block, consistently with the schema line', () => {
+    const prompt = buildCambridgePrompt([]);
+    expect(prompt).toContain('file .json');
+    expect(prompt).toContain('không code block');
+    expect(prompt).toContain('JSON array hợp lệ');
+    expect(prompt).not.toContain('bọc trong code block');
+  });
+
+  it('instructs to take at most one example per sense', () => {
+    const prompt = buildCambridgePrompt([
+      { id: 'oxford-3000.0067', lemma: 'abandon', pos: 'verb', cefr: 'B2', cambridgeUrl: 'https://dictionary.cambridge.org/dictionary/english/abandon' },
+    ]);
+    expect(prompt).toContain('tối đa 1 ví dụ');
+    expect(prompt).not.toContain('lấy TẤT CẢ ví dụ');
+  });
+
+  it('instructs to validate output with a JSON parser and escape quotes before returning', () => {
+    const prompt = buildCambridgePrompt([]);
+    expect(prompt).toContain('bộ phân tích JSON');
+    expect(prompt).toContain('escape');
+    expect(prompt).toContain('tự sửa');
+    expect(prompt).toContain('\\"OK, no problem.\\"');
+    expect(prompt).toContain('dấu phẩy thừa');
   });
 
   it('includes every lemma of the batch', () => {
@@ -118,6 +159,106 @@ describe('parseCambridgeImport', () => {
 
   it('throws when the top level is not an array', () => {
     expect(() => parseCambridgeImport('{"id":"w1"}')).toThrow('JSON phải là một mảng');
+  });
+
+  it('repairs unescaped dialogue quotes in string values', () => {
+    const malformed = `[
+  {
+    "id": "w1",
+    "lemma": "pay",
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "senseEn": "x",
+        "vi": "trả lại",
+        "examples": [
+          {
+            "en":""I will pay you back tomorrow." "OK, no problem."",
+            "vi":""Ngày mai tôi sẽ trả lại tiền cho bạn." "Được, không vấn đề gì.""
+          }
+        ]
+      }
+    ]
+  }
+]`;
+    const [record] = parseCambridgeImport(malformed);
+    expect(record.senses?.[0].examples[0]).toEqual({
+      en: '"I will pay you back tomorrow." "OK, no problem."',
+      vi: '"Ngày mai tôi sẽ trả lại tiền cho bạn." "Được, không vấn đề gì."',
+    });
+  });
+
+  it('keeps already escaped quotes intact', () => {
+    const [record] = parseCambridgeImport(`[
+  { "id": "w1", "senses": [ { "id": 1, "cefr": "B2", "senseEn": "x", "vi": "đáp", "examples": [ { "en": "She said \\"hi\\" and left.", "vi": "Cô ấy nói \\"chào\\" rồi đi." } ] } ] }
+]`);
+    expect(record.senses?.[0].examples[0]).toEqual({
+      en: 'She said "hi" and left.',
+      vi: 'Cô ấy nói "chào" rồi đi.',
+    });
+  });
+});
+
+describe('repairCambridgeJson', () => {
+  it('returns valid JSON unchanged', () => {
+    const input = '{"id":"w1"}';
+    expect(repairCambridgeJson(input)).toBe(input);
+  });
+
+  it('returns null for unrecoverable input', () => {
+    expect(repairCambridgeJson('{ not json')).toBeNull();
+    expect(repairCambridgeJson('')).toBeNull();
+  });
+
+  it('inserts a missing comma between adjacent array elements and escapes dialogue quotes', () => {
+    const malformed = `[
+  {
+    "id": "w1",
+    "lemma": "leave",
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "senseEn": "x",
+        "vi": "rời đi",
+        "examples": [ { "en":""What time does the train leave?"","vi":""Tàu rời đi lúc mấy giờ?"" } ]
+      }
+    ]
+  } {
+    "id": "w2",
+    "lemma": "honour",
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "senseEn": "x",
+        "vi": "vinh dự",
+        "examples": [ { "en":""I would be honoured to work with such an artist," she said of the director.","vi":""Tôi sẽ rất vinh dự được làm việc với một nghệ sĩ như vậy," cô nói về vị đạo diễn." } ]
+      }
+    ]
+  }
+]`;
+    const records = parseCambridgeImport(malformed);
+    expect(records).toHaveLength(2);
+    expect(records[0].senses?.[0].examples[0]).toEqual({ en: '"What time does the train leave?"', vi: '"Tàu rời đi lúc mấy giờ?"' });
+    expect(records[1].senses?.[0].examples[0].vi).toBe('"Tôi sẽ rất vinh dự được làm việc với một nghệ sĩ như vậy," cô nói về vị đạo diễn.');
+  });
+
+  it('removes a trailing comma before the closing bracket', () => {
+    const records = parseCambridgeImport(`[
+  { "id": "w1", "senses": [ { "id": 1, "cefr": "B2", "senseEn": "x", "vi": "a", "examples": [] } ] },
+  { "id": "w2", "senses": [ { "id": 1, "cefr": "B2", "senseEn": "x", "vi": "b", "examples": [] } ] },
+]`);
+    expect(records.map(r => r.id)).toEqual(['w1', 'w2']);
+  });
+
+  it('repairs unquoted keys and single-quoted strings', () => {
+    const records = parseCambridgeImport(`[
+  { id: 'w1', senses: [] },
+  { id: 'w2', senses: [] }
+]`);
+    expect(records.map(r => r.id)).toEqual(['w1', 'w2']);
   });
 });
 

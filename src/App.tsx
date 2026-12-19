@@ -421,7 +421,7 @@ export function App() {
               <details className="card dev-tools">
                 <summary>Công cụ nội dung (chỉ khi chạy dev)</summary>
                 <CambridgeCrawlPanel onRefresh={refreshWords} />
-                <CambridgeEnrichmentPanel candidates={words} allWords={words} onRefresh={refreshWords} />
+                <CambridgeEnrichmentPanel allWords={words} onRefresh={refreshWords} />
               </details>
             )}
           </div>

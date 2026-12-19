@@ -8,7 +8,6 @@ const mocks = vi.hoisted(() => ({
   pause: vi.fn(),
   resume: vi.fn(),
   stop: vi.fn(),
-  prompt: vi.fn(),
 }));
 
 vi.mock('../../src/features/enrichments/cambridgeCrawlClient', async () => ({
@@ -17,7 +16,6 @@ vi.mock('../../src/features/enrichments/cambridgeCrawlClient', async () => ({
   pauseCrawl: mocks.pause,
   resumeCrawl: mocks.resume,
   stopCrawl: mocks.stop,
-  fetchGd2Prompt: mocks.prompt,
   CrawlClientError: class CrawlClientError extends Error {},
 }));
 
@@ -49,14 +47,6 @@ describe('CambridgeCrawlPanel', () => {
     expect(screen.getByRole('button', { name: /Dừng hẳn/i })).toBeTruthy();
   });
 
-it('generates and shows the GD2 prompt', async () => {
-    mocks.status.mockResolvedValue(idleStatus);
-    mocks.prompt.mockResolvedValue('GD2 PROMPT TEXT');
-    render(<CambridgeCrawlPanel />);
-    fireEvent.click(await screen.findByRole('button', { name: /Tạo prompt dịch/i }));
-    expect(await screen.findByText('GD2 PROMPT TEXT')).toBeTruthy();
-  });
-
   it('shows a stopping notice and no dead controls after requesting a full stop', async () => {
     mocks.status.mockResolvedValue({ ...idleStatus, phase: 'running' });
     mocks.stop.mockResolvedValue({ ...idleStatus, phase: 'stopping' });
@@ -66,7 +56,7 @@ it('generates and shows the GD2 prompt', async () => {
     expect(await screen.findByText(/đang dừng hẳn/)).toBeTruthy();
     expect(screen.queryByRole('button', { name: /Bắt đầu crawl/i })).toBeNull();
     expect(screen.queryByRole('button', { name: /Tạm dừng/i })).toBeNull();
-    expect(screen.getByRole('button', { name: /Tạo prompt dịch/i })).toBeTruthy();
+    expect(screen.queryByLabelText(/Prompt dịch/i)).toBeNull();
   });
 
   it('brings the start button back once the job settles back to idle', async () => {

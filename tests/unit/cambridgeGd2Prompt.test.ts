@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildGd2Prompt, sortByLevelThenLemma } from '../../scripts/cambridge-gd2-prompt.mjs';
+import { buildGd2Prompt, sortByLevelThenLemma } from '../../src/domain/cambridgeGd2Prompt';
 
 const record = (id: string, cefr: string, pos: string, def = 'def') => ({
   id, lemma: id, cefr, pos, cambridge: {

@@ -1,15 +1,7 @@
-import { useMemo, useState } from 'react';
+import { useState, type ChangeEvent } from 'react';
 import { type Word } from '../../repositories/db';
-import {
-  buildCambridgePrompt,
-  DEFAULT_BATCH_SIZE,
-  filterPendingWords,
-  importCambridgeRecords,
-  isMissingContent,
-  MAX_BATCH_SIZE,
-  parseCambridgeImport,
-} from '../../domain/cambridgeEnrichment';
-import { cambridgeUrl } from './cambridgeProvider';
+import { importCambridgeRecords, isMissingContent, parseCambridgeImport } from '../../domain/cambridgeEnrichment';
+import { buildGd2Prompt, type Gd2CambridgeRecord } from '../../domain/cambridgeGd2Prompt';
 import { saveCambridgeEnrichment } from './cambridgeRepository';
 
 type Report = {
@@ -21,30 +13,44 @@ type Report = {
 };
 
 type Props = {
-  candidates: Word[];
   allWords: Word[];
   onRefresh: () => Promise<void>;
 };
 
-export function CambridgeEnrichmentPanel({ candidates, allWords, onRefresh }: Props) {
-  const [batchSize, setBatchSize] = useState(DEFAULT_BATCH_SIZE);
+export function CambridgeEnrichmentPanel({ allWords, onRefresh }: Props) {
+  const [batchSize, setBatchSize] = useState('');
   const [prompt, setPrompt] = useState('');
   const [json, setJson] = useState('');
   const [busy, setBusy] = useState(false);
   const [report, setReport] = useState<Report | null>(null);
-  const pendingCount = useMemo(() => candidates.filter(isMissingContent).length, [candidates]);
+  const batchPromptOptions = batchSize.trim()
+    ? { limit: Math.max(1, Math.floor(Number(batchSize))) }
+    : {};
 
-  const generate = () => {
-    const batch = filterPendingWords(candidates, batchSize);
-    const inputs = batch.map(word => ({
-      id: word.id,
-      lemma: word.lemma,
-      pos: word.pos,
-      cefr: word.cefr,
-      cambridgeUrl: cambridgeUrl(word.lemma),
-    }));
-    setPrompt(buildCambridgePrompt(inputs));
+  const generate = async () => {
+    setBusy(true);
     setReport(null);
+    try {
+      const response = await fetch('/data/learning-content.json');
+      if (!response.ok) throw new Error('Không đọc được dữ liệu crawl Cambridge.');
+      const records = (await response.json()) as Gd2CambridgeRecord[];
+      const wordById = new Map(allWords.map(word => [word.id, word]));
+      const pending = records.filter(record => {
+        const word = wordById.get(record.id);
+        return Boolean(word && isMissingContent(word));
+      });
+      if (pending.length === 0) {
+        setPrompt('');
+        setReport({ ok: true, message: 'Tất cả từ đã dịch đầy đủ cả nghĩa lẫn ví dụ — không cần tạo prompt.' });
+        return;
+      }
+      setReport({ ok: true, message: `Đã tạo prompt cho ${pending.length} từ (loại ${records.length - pending.length} từ đã dịch đầy đủ).` });
+      setPrompt(buildGd2Prompt(pending, batchPromptOptions));
+    } catch (reason) {
+      setReport({ ok: false, message: reason instanceof Error ? reason.message : 'Có lỗi xảy ra.' });
+    } finally {
+      setBusy(false);
+    }
   };
 
   const copyPrompt = async () => {
@@ -71,11 +77,11 @@ export function CambridgeEnrichmentPanel({ candidates, allWords, onRefresh }: Pr
     URL.revokeObjectURL(url);
   };
 
-  const runImport = async () => {
+  const applyImport = async (source: string) => {
     setBusy(true);
     setReport(null);
     try {
-      const records = parseCambridgeImport(json);
+      const records = parseCambridgeImport(source);
       const existing = new Map(allWords.map(word => [word.id, word]));
       const result = importCambridgeRecords(records, existing);
       if (result.updated.length) await saveCambridgeEnrichment(result.updated);
@@ -95,45 +101,55 @@ export function CambridgeEnrichmentPanel({ candidates, allWords, onRefresh }: Pr
     }
   };
 
+  const runImport = () => void applyImport(json);
+
+  const importFile = async (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    event.target.value = '';
+    try {
+      await applyImport(await file.text());
+    } catch {
+      setReport({ ok: false, message: 'Không đọc được file JSON.' });
+    }
+  };
+
   return (
     <section className="enrichment-panel card">
       <header className="enrichment-head">
         <div>
-          <span className="eyebrow">BỔ SUNG NỘI DUNG</span>
-          <h2>Bổ sung nghĩa Cambridge</h2>
+          <span className="eyebrow">DỊCH NGHĨA CAMBRIDGE</span>
+          <h2>Dịch nghĩa Cambridge</h2>
         </div>
       </header>
       <p>
-        Quét danh sách từ trong bộ lọc hiện tại: <b>{pendingCount.toLocaleString('vi-VN')}</b> từ còn
-        thiếu nghĩa Việt hoặc ví dụ. Tạo prompt, chạy ở chatbot ngoài (ChatGPT/Claude), rồi dán JSON
-        kết quả về để app ghi đè nghĩa + ví dụ.
+        Tạo prompt dịch từ dữ liệu đã crawl (sắp theo level cao→thấp), chạy ở chatbot ngoài
+        (ChatGPT/Claude) để dịch sang tiếng Việt. Chatbot sẽ xuất file <b>.json</b> — tải file về
+        rồi bấm "Tải file JSON" để import trực tiếp, hoặc copy-paste nội dung vào ô dưới rồi Import.
       </p>
       <div className="enrichment-row">
         <label className="ai-field">
-          <span>Số từ mỗi batch</span>
+          <span>Số từ mỗi batch (trống = tất cả)</span>
           <input
             type="number"
             min={1}
-            max={MAX_BATCH_SIZE}
             value={batchSize}
-            onChange={(event) =>
-              setBatchSize(Math.min(MAX_BATCH_SIZE, Math.max(1, Math.floor(Number(event.target.value) || DEFAULT_BATCH_SIZE))))
-            }
+            onChange={(event) => setBatchSize(event.target.value)}
           />
         </label>
         <div className="ai-actions">
-          <button className="solid-button" onClick={generate} disabled={!pendingCount}>
-            Tạo prompt
+          <button className="solid-button" onClick={() => void generate()} disabled={busy}>
+            Tạo prompt dịch
           </button>
         </div>
       </div>
       {prompt && (
         <>
           <label className="ai-field">
-            <span>Prompt</span>
+            <span>Prompt dịch (GD2)</span>
             <textarea
               className="enrichment-textarea"
-              aria-label="Prompt"
+              aria-label="Prompt dịch"
               readOnly
               value={prompt}
               rows={12}
@@ -141,8 +157,8 @@ export function CambridgeEnrichmentPanel({ candidates, allWords, onRefresh }: Pr
             />
           </label>
           <div className="ai-actions">
-            <button className="outline-button" onClick={() => void copyPrompt()}>Copy prompt</button>
-            <button className="outline-button" onClick={downloadPrompt}>Tải .txt</button>
+            <button className="outline-button is-copy" onClick={() => void copyPrompt()} disabled={busy}>Copy prompt</button>
+            <button className="outline-button" onClick={downloadPrompt} disabled={busy}>Tải .txt</button>
           </div>
         </>
       )}
@@ -158,7 +174,17 @@ export function CambridgeEnrichmentPanel({ candidates, allWords, onRefresh }: Pr
         />
       </label>
       <div className="ai-actions">
-        <button className="solid-button" onClick={() => void runImport()} disabled={busy || !json.trim()}>
+        <label className="outline-button enrichment-file-button">
+          <input
+            type="file"
+            accept=".json,application/json"
+            aria-label="Tải file JSON"
+            onChange={(event) => void importFile(event)}
+            disabled={busy}
+          />
+          Tải file JSON
+        </label>
+        <button className="solid-button" onClick={runImport} disabled={busy || !json.trim()}>
           {busy ? 'Đang import…' : 'Import'}
         </button>
       </div>

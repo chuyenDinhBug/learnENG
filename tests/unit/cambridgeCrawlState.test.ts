@@ -33,7 +33,7 @@ describe('cambridge crawl job state', () => {
   it('keeps at most 40 log entries', async () => {
     const dir = await mkdtemp(path.join(tmpdir(), 'crawl-state-log-'));
     const file = path.join(dir, 'job-state.json');
-    let state = startOf(emptyState({}));
+    const state = startOf(emptyState({}));
     for (let i = 0; i < 50; i += 1) pushLog(state, { lemma: `w${i}`, cefr: 'B2', ok: true });
     await writeJobState(state, file);
     const readBack = await readJobState(file);

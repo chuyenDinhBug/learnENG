@@ -32,6 +32,16 @@ export function hasCambridgeSenses(word: Pick<Word, 'senses'>): boolean {
 function mergeGenerated(word: Word, generated?: GeneratedLearning): Word {
   return hasCambridgeSenses(word) ? word : mergeLearningContent(word, generated);
 }
+// Bump when the merge logic itself changes so already-seeded browsers re-merge once.
+const CONTENT_MERGE_VERSION = 1;
+const CONTENT_VERSION_KEY = 'content-merge-signature';
+async function contentSignature(): Promise<string | null> {
+  try {
+    const response = await fetch('/data/learning-content.manifest.json', { cache: 'no-cache' });
+    if (!response.ok) return null;
+    return `${CONTENT_MERGE_VERSION}|${JSON.stringify(await response.json())}`;
+  } catch { return null; }
+}
 type OxfordRecord = { id: string; lemma: string; cefr: string; pos: string };
 export async function ensureSeed(){
   if(await db.words.count() < 3002) {
@@ -44,21 +54,29 @@ export async function ensureSeed(){
   if (legacyReview && !(await db.reviews.get('oxford-snowball'))) await db.reviews.put({ ...legacyReview, id: 'oxford-snowball', wordId: 'oxford-snowball' });
   await db.words.delete('snowball-n');
   await db.reviews.delete('snowball-n');
-  try {
-    const response = await fetch('/data/learning-content.json');
+  // The 17MB content file is only parsed and merged when the manifest changed since the last successful merge.
+  const signature = await contentSignature();
+  const mergedSignature = (await db.settings.get(CONTENT_VERSION_KEY))?.value;
+  const contentUpToDate = signature !== null && mergedSignature === signature;
+  // A new URL per manifest version bypasses the PWA's stale-while-revalidate copy of the big data files.
+  const versionQuery = signature ? `?v=${encodeURIComponent(signature)}` : '';
+  let mergeFailed = false;
+  if (!contentUpToDate) try {
+    const response = await fetch(`/data/learning-content.json${versionQuery}`);
     if (response.ok) {
-      const content = await response.json() as Array<{ id: string; status: string; definition?: string; example?: string; uk?: { ipa?: string; audio?: string }; us?: { ipa?: string; audio?: string }; oxfordAudio?: { uk?: string; us?: string }; aiLearning?: GeneratedLearning }>;
-      const updates = content.filter(item => item.uk?.ipa || item.us?.ipa || item.definition || item.aiLearning || item.oxfordAudio?.uk || item.oxfordAudio?.us);
-      await db.transaction('rw', db.words, async () => { for (const item of updates) { const word = await db.words.get(item.id); if (word) { const merged = mergeGenerated(word, item.aiLearning); await db.words.put({ ...merged, uk: item.uk?.ipa || merged.uk, us: item.us?.ipa || merged.us, ukAudio: item.oxfordAudio?.uk || item.uk?.audio || merged.ukAudio, usAudio: item.oxfordAudio?.us || item.us?.audio || merged.usAudio, definition: item.definition || merged.definition, example: item.example || merged.example, usage: item.aiLearning?.usage || merged.usage, context: item.aiLearning?.context || merged.context, examples: hasCambridgeSenses(word) ? word.examples : item.aiLearning?.examples || merged.examples }); } } });
-    }
-  } catch { /* Pronunciation enrichment is optional and may be offline. */ }
-  try {
-    const response = await fetch('/data/ai-learning-content.json');
+      const content = await response.json() as Array<{ id: string; status: string; definition?: string; example?: string; uk?: { ipa?: string; audio?: string }; us?: { ipa?: string; audio?: string }; oxfordAudio?: { uk?: string; us?: string }; cambridge?: { ipa?: { uk?: string; us?: string }; audio?: { uk?: string; us?: string } }; aiLearning?: GeneratedLearning }>;
+      const updates = content.filter(item => item.uk?.ipa || item.us?.ipa || item.definition || item.aiLearning || item.oxfordAudio?.uk || item.oxfordAudio?.us || item.cambridge?.ipa?.uk || item.cambridge?.ipa?.us || item.cambridge?.audio?.uk || item.cambridge?.audio?.us);
+      await db.transaction('rw', db.words, async () => { for (const item of updates) { const word = await db.words.get(item.id); if (word) { const merged = mergeGenerated(word, item.aiLearning); await db.words.put({ ...merged, uk: item.cambridge?.ipa?.uk || item.uk?.ipa || merged.uk, us: item.cambridge?.ipa?.us || item.us?.ipa || merged.us, ukAudio: item.cambridge?.audio?.uk || item.oxfordAudio?.uk || item.uk?.audio || merged.ukAudio, usAudio: item.cambridge?.audio?.us || item.oxfordAudio?.us || item.us?.audio || merged.usAudio, definition: item.definition || merged.definition, example: item.example || merged.example, usage: item.aiLearning?.usage || merged.usage, context: item.aiLearning?.context || merged.context, examples: hasCambridgeSenses(word) ? word.examples : item.aiLearning?.examples || merged.examples }); } } });
+    } else mergeFailed = true;
+  } catch { mergeFailed = true; /* Pronunciation enrichment is optional and may be offline. */ }
+  if (!contentUpToDate) try {
+    const response = await fetch(`/data/ai-learning-content.json${versionQuery}`);
     if (response.ok) {
       const generated = await response.json() as Array<{ id: string; aiLearning: GeneratedLearning }>;
       await db.transaction('rw', db.words, async () => { for (const item of generated) { const word = await db.words.get(item.id); if (word) { const merged = mergeGenerated(word, item.aiLearning); await db.words.put({ ...merged, usage: item.aiLearning.usage || merged.usage, context: item.aiLearning.context || merged.context, examples: hasCambridgeSenses(word) ? word.examples : item.aiLearning.examples || merged.examples }); } } });
-    }
-  } catch { /* AI learning enrichment is optional and may be offline. */ }
+    } else mergeFailed = true;
+  } catch { mergeFailed = true; /* AI learning enrichment is optional and may be offline. */ }
+  if (!contentUpToDate && !mergeFailed && signature) await db.settings.put({ key: CONTENT_VERSION_KEY, value: signature });
   const now = Date.now();
   await db.decks.bulkPut([
     { id: OXFORD_DECK_ID, name: 'Oxford 3000', kind: 'builtin', createdAt: 0 },

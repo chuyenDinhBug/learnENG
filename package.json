@@ -4,6 +4,7 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "test": "vitest run",
+    "lint": "eslint src tests",
     "check:youtube-import": "yt-dlp --version",
     "build:dictation-library": "node scripts/build-dictation-library.mjs /tmp/vocab-dictation-vtt public/data/dictation/ted-lessons.json",
     "enrich:pronunciation": "node scripts/enrich-pronunciations.mjs",

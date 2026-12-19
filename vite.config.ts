@@ -3,6 +3,12 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import { youtubeImportPlugin } from './scripts/youtube-import-vite-plugin.mjs';
 import { cambridgeCrawlPlugin } from './scripts/cambridge-crawl-vite-plugin.mjs';
+import { chatGptWebPlugin } from './scripts/chatgpt-web-vite-plugin.mjs';
+import { createChatGptWebDriver } from './scripts/chatgpt-web-driver.mjs';
+import { cambridgeLookupPlugin } from './scripts/cambridge-lookup-vite-plugin.mjs';
+// One browser window is shared by the ChatGPT and dictionary-lookup features.
+const sharedBrowser = createChatGptWebDriver();
+
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
   const imageSearchProxy = {
@@ -23,7 +29,7 @@ export default defineConfig(({ mode }) => {
     },
   };
   return {
-    plugins: [react(), imageSearchProxy, youtubeImportPlugin(), cambridgeCrawlPlugin(), VitePWA({ registerType: 'prompt', manifest: { name: 'Vocab Study Zone', short_name: 'Vocab', theme_color: '#d87b22', background_color: '#f7f5ef', display: 'standalone' }, workbox: { navigateFallback: '/index.html', globPatterns: ['**/*.{js,css,html,json,svg,png}'], runtimeCaching: [{ urlPattern: ({ url }) => url.pathname.startsWith('/data/') && url.pathname.endsWith('.json'), handler: 'StaleWhileRevalidate', options: { cacheName: 'study-data' } }] } })],
+    plugins: [react(), imageSearchProxy, youtubeImportPlugin(), chatGptWebPlugin({ driver: sharedBrowser }), cambridgeLookupPlugin({ browser: sharedBrowser }), cambridgeCrawlPlugin(), VitePWA({ registerType: 'prompt', manifest: { name: 'Vocab Study Zone', short_name: 'Vocab', theme_color: '#d87b22', background_color: '#f7f5ef', display: 'standalone' }, workbox: { navigateFallback: '/index.html', globPatterns: ['**/*.{js,css,html,svg,png}'], maximumFileSizeToCacheInBytes: 4 * 1024 * 1024, runtimeCaching: [{ urlPattern: ({ url }) => url.pathname === '/data/learning-content.manifest.json', handler: 'NetworkFirst', options: { cacheName: 'study-manifest', networkTimeoutSeconds: 3 } }, { urlPattern: ({ url }) => url.pathname.startsWith('/data/') && url.pathname.endsWith('.json'), handler: 'StaleWhileRevalidate', options: { cacheName: 'study-data' } }] } })],
     test: { environment: 'jsdom', setupFiles: ['./src/test/setup.ts'] },
   };
 });

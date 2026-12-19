@@ -1,0 +1,10 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+const source = process.env.OXFORD_SOURCE;
+if (!source) throw new Error('Set OXFORD_SOURCE to an official Oxford 3000 JSON export before building.');
+const words = JSON.parse(await readFile(source, 'utf8'));
+if (!Array.isArray(words) || words.length !== 3000) throw new Error(`Expected exactly 3000 entries; found ${Array.isArray(words) ? words.length : 0}.`);
+const ids = new Set(words.map((word: { id?: string }) => word.id));
+if (ids.size !== words.length || words.some((word: { id?: string; lemma?: string; cefr?: string; pos?: string }) => !word.id || !word.lemma || !word.cefr || !word.pos)) throw new Error('Every item needs a stable id, lemma, CEFR, and POS.');
+const manifest = { schemaVersion: 1, count: words.length, sha256: createHash('sha256').update(JSON.stringify(words)).digest('hex'), generatedAt: new Date().toISOString(), source: 'Oxford 3000 official export' };
+await writeFile('public/data/oxford-3000.json', JSON.stringify(words)); await writeFile('public/data/oxford-3000.manifest.json', JSON.stringify(manifest, null, 2));

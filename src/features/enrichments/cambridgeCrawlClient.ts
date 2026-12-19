@@ -85,20 +85,3 @@ export function resumeCrawl(signal?: AbortSignal) {
 export function stopCrawl(signal?: AbortSignal) {
   return post('/api/cambridge-crawl/stop', {}, signal);
 }
-
-export async function fetchGd2Prompt(minLevel: string | null, signal?: AbortSignal): Promise<string> {
-  const query = minLevel ? `?minLevel=${minLevel}` : '';
-  let response: Response;
-  try {
-    response = await fetch(`/api/cambridge-crawl/prompt${query}`, { signal });
-  } catch {
-    throw new CrawlClientError();
-  }
-  const body: unknown = await response?.json?.().catch(() => undefined);
-  if (!response.ok) {
-    const message = body && typeof body === 'object' && typeof (body as { error?: string }).error === 'string' ? (body as { error: string }).error : fallbackMessage;
-    throw new CrawlClientError(message);
-  }
-  if (!body || typeof body !== 'object' || typeof (body as { prompt?: string }).prompt !== 'string') throw new CrawlClientError();
-  return (body as { prompt: string }).prompt;
-}

@@ -1,8 +1,8 @@
 import { describe, expect, it, vi } from 'vitest';
-import { runCrawlJob, shapeGd1, PAGE_EXTRACTOR } from '../../scripts/cambridge-crawl-job.mjs';
+import { runCrawlJob, runWholeQueue, shapeGd1, PAGE_EXTRACTOR } from '../../scripts/cambridge-crawl-job.mjs';
 import { readJobState, writeJobState } from '../../scripts/cambridge-crawl-state.mjs';
 
-vi.mock('crawlee', () => ({ PlaywrightCrawler: vi.fn() }));
+vi.mock('crawlee', () => ({ PlaywrightCrawler: vi.fn(), Configuration: class Configuration { constructor(options = {}) { Object.assign(this, options); } get(key) { return this[key]; } } }));
 vi.mock('playwright', () => ({ firefox: {} }));
 vi.mock('camoufox-js', () => ({ launchOptions: vi.fn(async () => ({})) }));
 
@@ -12,51 +12,57 @@ describe('shapeGd1', () => {
   const extracted = {
     headword: 'abandon',
     pos: 'verb',
-    ipa: ['əˈbæn.dən', 'əˈbæn.dən'],
+    ipa: { uk: 'əˈbæn.dən', us: 'əˈbæn.dən' },
+    audio: { uk: '/media/english/uk_pron/a/aba/aband/abandon_uk.mp3', us: '/media/english/us_pron/a/aba/aband/abandon_us.mp3' },
     senses: [
-      { def: 'to leave a place, thing, or person, usually for ever:', cefr: 'B2', examples: ['We had to abandon the car.'] },
-      { def: 'to stop doing an activity before you have finished it:', cefr: 'B2', examples: ['The game was abandoned.'] },
+      { pos: 'verb', def: 'to leave a place, thing, or person, usually for ever:', cefr: 'B2', examples: ['We had to abandon the car.'], ipa: { uk: 'əˈbæn.dən', us: 'əˈbæn.dən' }, audio: { uk: '/media/english/uk_pron/a/aba/aband/abandon_uk.mp3', us: '/media/english/us_pron/a/aba/aband/abandon_us.mp3' } },
+      { pos: 'verb', def: 'to stop doing an activity before you have finished it:', cefr: 'B2', examples: ['The game was abandoned.'], ipa: { uk: 'əˈbæn.dən', us: 'əˈbæn.dən' }, audio: { uk: '/media/english/uk_pron/a/aba/aband/abandon_uk.mp3', us: '/media/english/us_pron/a/aba/aband/abandon_us.mp3' } },
     ],
   };
 
   it('wraps ipa in slashes and keeps old plus new schema fields', () => {
     const record = shapeGd1({ lemma: 'abandon', url: 'https://dictionary.cambridge.org/dictionary/english/abandon' }, extracted);
     expect(record.ipa).toEqual({ uk: '/əˈbæn.dən/', us: '/əˈbæn.dən/' });
+    expect(record.audio).toEqual({ uk: '/media/english/uk_pron/a/aba/aband/abandon_uk.mp3', us: '/media/english/us_pron/a/aba/aband/abandon_us.mp3' });
     expect(record.examples).toContain('We had to abandon the car.');
     expect(record.entries).toHaveLength(2);
-    expect(record.entries[0]).toMatchObject({ id: 1, pos: 'verb', cefr: 'B2', def: 'to leave a place, thing, or person, usually for ever:' });
+    expect(record.entries[0]).toMatchObject({ id: 1, pos: 'verb', cefr: 'B2', def: 'to leave a place, thing, or person, usually for ever:', ipa: { uk: 'əˈbæn.dən', us: 'əˈbæn.dən' }, audio: { uk: '/media/english/uk_pron/a/aba/aband/abandon_uk.mp3', us: '/media/english/us_pron/a/aba/aband/abandon_us.mp3' } });
   });
 
   it('returns null ipa when missing', () => {
-    const record = shapeGd1({ lemma: 'x', url: 'u' }, { ...extracted, ipa: [] });
+    const record = shapeGd1({ lemma: 'x', url: 'u' }, { ...extracted, ipa: null, audio: null, senses: [] });
     expect(record.ipa).toBeNull();
+    expect(record.audio).toBeNull();
   });
 
   it('folds empty senses into empty entries, null ipa and empty examples', () => {
-    const record = shapeGd1({ lemma: 'x', url: 'u' }, { ipa: [] , senses: [] });
+    const record = shapeGd1({ lemma: 'x', url: 'u' }, { ipa: null, audio: null, senses: [] });
     expect(record.entries).toEqual([]);
     expect(record.ipa).toBeNull();
     expect(record.examples).toEqual([]);
   });
 
-  it('labels each entry with its own part of speech for multi-POS pages', () => {
+  it('labels each entry with its own ipa, audio and part of speech for multi-POS pages', () => {
     const record = shapeGd1({ lemma: 'search', url: 'u' }, {
       pos: 'noun',
-      ipa: ['sɜːtʃ', 'sɝːtʃ'],
+      ipa: { uk: 'sɜːtʃ', us: 'sɝːtʃ' },
+      audio: { uk: '/media/english/uk_pron/u/uks/uksea/uksear_002.mp3', us: '/media/english/us_pron/s/sea/searc/search.mp3' },
       senses: [
-        { pos: 'noun', def: 'an attempt to find somebody/something', cefr: 'B1', examples: ['a house search'] },
-        { pos: 'verb', def: 'to try to find information by looking', cefr: 'B2', examples: ['They searched everywhere.'] },
+        { pos: 'noun', def: 'an attempt to find somebody/something', cefr: 'B1', examples: ['a house search'], ipa: { uk: 'sɜːtʃ', us: 'sɝːtʃ' }, audio: { uk: '/media/english/uk_pron/u/uks/uksea/uksear_002.mp3', us: '/media/english/us_pron/s/sea/searc/search.mp3' } },
+        { pos: 'verb', def: 'to try to find information by looking', cefr: 'B2', examples: ['They searched everywhere.'], ipa: { uk: 'sɜːtʃ', us: 'sɝːtʃ' }, audio: { uk: '/media/english/uk_pron/u/uks/uksea/uksear_002.mp3', us: '/media/english/us_pron/s/sea/searc/search.mp3' } },
       ],
     });
     expect(record.entries).toHaveLength(2);
-    expect(record.entries[0]).toMatchObject({ id: 1, pos: 'noun', def: 'an attempt to find somebody/something', cefr: 'B1' });
-    expect(record.entries[1]).toMatchObject({ id: 2, pos: 'verb', def: 'to try to find information by looking', cefr: 'B2' });
+    expect(record.entries[0]).toMatchObject({ id: 1, pos: 'noun', def: 'an attempt to find somebody/something', cefr: 'B1', ipa: { uk: 'sɜːtʃ', us: 'sɝːtʃ' }, audio: { uk: '/media/english/uk_pron/u/uks/uksea/uksear_002.mp3', us: '/media/english/us_pron/s/sea/searc/search.mp3' } });
+    expect(record.entries[1]).toMatchObject({ id: 2, pos: 'verb', def: 'to try to find information by looking', cefr: 'B2', ipa: { uk: 'sɜːtʃ', us: 'sɝːtʃ' } });
     expect(record.entries.map((entry) => entry.pos)).toEqual(['noun', 'verb']);
   });
 
   it('falls back to the page pos for senses without their own pos', () => {
-    const record = shapeGd1({ lemma: 'x', url: 'u' }, { pos: 'verb', ipa: [], senses: [{ def: 'legacy sense', examples: [] }] });
+    const record = shapeGd1({ lemma: 'x', url: 'u' }, { pos: 'verb', ipa: null, senses: [{ def: 'legacy sense', examples: [] }] });
     expect(record.entries[0].pos).toBe('verb');
+    expect(record.entries[0].ipa).toBeNull();
+    expect(record.entries[0].audio).toBeNull();
   });
 
   it('dedupes identical UK/US twin senses within the same part of speech', () => {
@@ -74,6 +80,55 @@ describe('shapeGd1', () => {
     expect(record.entries[0]).toMatchObject({ id: 1, pos: 'verb', def: 'to put something or someone in a position secretly, especially in order to deceive someone:', cefr: 'B2' });
     expect(record.entries[1]).toMatchObject({ id: 2, pos: 'verb', cefr: 'B1' });
     expect(record.entries[2]).toMatchObject({ id: 3, pos: 'noun', cefr: 'B1' });
+  });
+
+  it('extracts uk and us ipa plus audio mp3 per entry-body and attaches to senses', () => {
+    const node = (text: string | null) => ({ innerText: text ?? '' });
+    const dpronI = (accent: 'uk' | 'us', ipa: string) => ({
+      className: `${accent} dpron-i `,
+      classList: { contains: (cls: string) => cls === accent },
+      querySelector: (sel: string) => {
+        if (sel === '.ipa') return node(ipa);
+        if (sel === 'audio source[src$=".mp3"]') return { getAttribute: () => (accent === 'uk' ? '/media/english/uk_pron/u/uks/uksea/uksear_002.mp3' : '/media/english/us_pron/s/sea/searc/search.mp3') };
+        return null;
+      },
+    });
+    const block = {
+      closest: () => ({
+        querySelector: (sel: string) => (sel === '.pos' ? node('verb') : null),
+      }),
+    };
+    const makeBlock = (headerPos: string) => ({
+      querySelector: (sel: string) => (sel === '.pos-header .pos' ? node(headerPos) : null),
+      querySelectorAll: (sel: string) => {
+        if (sel === '.ddef_block') return [{
+          querySelector: (sel2: string) => (sel2 === '.def' ? node('a verb sense') : null),
+          querySelectorAll: (sel2: string) => (sel2 === '.examp' ? [] : sel2 === '.ddef-info, .epp-xref' ? [node('B2')] : []),
+          closest: block.closest,
+        }];
+        if (sel === '.dpron-i') return [dpronI('uk', 'sɜːtʃ'), dpronI('us', 'sɝːtʃ')];
+        return [];
+      },
+    });
+    const fakeDocument = {
+      location: { href: 'https://dictionary.cambridge.org/dictionary/english/search' },
+      querySelectorAll: (sel: string) => (sel === '.entry-body' ? [makeBlock('verb')] : sel === '.pron .ipa' ? [] : []),
+      querySelector: (sel: string) => (sel === '.headword' ? node('search') : null),
+    };
+    const fn = new (Function as unknown as { constructor: new (body: string) => (...args: unknown[]) => unknown }).constructor(`return (${PAGE_EXTRACTOR});`)() as () => { senses: Array<{ pos: string; def: string; ipa: { uk: string; us: string }; audio: { uk: string; us: string } }> };
+    (globalThis as Record<string, unknown>).document = fakeDocument;
+    try {
+      const result = fn();
+      expect(result).not.toBeNull();
+      expect(result?.senses?.[0]).toMatchObject({
+        pos: 'verb',
+        def: 'a verb sense',
+        ipa: { uk: 'sɜːtʃ', us: 'sɝːtʃ' },
+        audio: { uk: 'https://dictionary.cambridge.org/media/english/uk_pron/u/uks/uksea/uksear_002.mp3', us: 'https://dictionary.cambridge.org/media/english/us_pron/s/sea/searc/search.mp3' },
+      });
+    } finally {
+      delete (globalThis as Record<string, unknown>).document;
+    }
   });
 
   it('extracts sense rows from every entry-body block with its own pos', () => {
@@ -120,6 +175,38 @@ describe('shapeGd1', () => {
     } finally {
       delete (globalThis as Record<string, unknown>).document;
     }
+  });
+});
+
+describe('defaultCrawlBatch', () => {
+  it('navigates with waitUntil domcontentloaded so heavy pages do not hit the load-timeout path', async () => {
+    const { buildCrawler } = await import('../../scripts/cambridge-crawl-job.mjs');
+    const { PlaywrightCrawler } = await import('crawlee');
+    let capturedOptions: Record<string, unknown> = {};
+    vi.mocked(PlaywrightCrawler).mockImplementationOnce(function CrawlerMock(this: any, options: Record<string, unknown>) {
+      capturedOptions = options;
+      this.run = vi.fn(async () => undefined);
+      this.autoscaledPool = { abort: vi.fn(), pause: vi.fn(), resume: vi.fn() };
+    } as never);
+    const crawler: any = await buildCrawler({ concurrency: 1, maxRequests: 1, requestHandler: async () => undefined, failedRequestHandler: async () => undefined });
+    const hooks = capturedOptions.preNavigationHooks as Array<(ctx: any, opts: any) => any>;
+    expect(hooks).toBeDefined();
+    const gotoOptions: Record<string, string> = {};
+    await hooks[0]({}, gotoOptions);
+    expect(gotoOptions.waitUntil).toBe('domcontentloaded');
+    expect(crawler.run).toBeDefined();
+  });
+
+  it('surfaces the crawler error instead of leaving the no-result placeholder when the browser fails to start', async () => {
+    const { defaultCrawlBatch } = await import('../../scripts/cambridge-crawl-job.mjs');
+    const { PlaywrightCrawler } = await import('crawlee');
+    vi.mocked(PlaywrightCrawler).mockImplementationOnce(function CrawlerMock() {
+      this.run = vi.fn(async () => { throw new Error('browser launch failed'); });
+    } as never);
+    const results = await defaultCrawlBatch([{ lemma: 'executive', url: 'u' }], 1);
+    expect(results).toHaveLength(1);
+    expect(results[0].ok).toBe(false);
+    expect(results[0].error).toContain('browser launch failed');
   });
 });
 
@@ -232,5 +319,169 @@ describe('runCrawlJob orchestration', () => {
     });
     expect(calls).toBe(1);
     expect(state.phase).toBe('idle');
+  });
+});
+
+describe('runWholeQueue', () => {
+  type CrawlerOpts = {
+    concurrency: number;
+    maxRequests: number;
+    requestHandler: (ctx: unknown) => Promise<void>;
+    failedRequestHandler: (input: { request: { label: string }; error: unknown }) => Promise<void>;
+  };
+
+  const queueOf = (lemmas: string[]) => lemmas.map((lemma, i) => ({ id: `id-${i}`, lemma, cefr: 'B2', url: `https://dictionary.cambridge.org/dictionary/english/${lemma}` }));
+
+  const extractedFixture = () => ({
+    headword: 'accept',
+    pos: 'verb',
+    ipa: null,
+    audio: null,
+    senses: [{ pos: 'verb', def: 'to agree to take something', cefr: 'B2', examples: ['We accepted.'], ipa: null, audio: null }],
+  });
+
+  const fakePage = (opts: { extracted: unknown; throws: boolean }) => ({
+    locator: () => {
+      if (opts.throws) throw new Error('page evaluate failed');
+      return { count: async () => 1 };
+    },
+    evaluate: async () => opts.extracted,
+    waitForTimeout: async () => undefined,
+  });
+
+  const makeFakeCrawler = (opts: CrawlerOpts, pageOpts: { extracted: unknown; throws: boolean }, perItemDelay = 0) => {
+    const state = { aborted: false };
+    const autoscaledPool = {
+      pause: vi.fn(async () => undefined),
+      resume: vi.fn(() => undefined),
+      abort: vi.fn(async () => { state.aborted = true; }),
+    };
+    const ctx = (label: string) => ({
+      request: { label },
+      handleCloudflareChallenge: vi.fn(async () => undefined),
+      page: fakePage(pageOpts),
+    });
+    const crawler = {
+      autoscaledPool,
+      run: vi.fn(async (items: Array<{ label: string }>) => {
+        for (const item of items) {
+          if (state.aborted) return;
+          if (perItemDelay > 0) await sleep(perItemDelay);
+          if (state.aborted) return;
+          try {
+            await opts.requestHandler(ctx(item.label));
+          } catch (error) {
+            await opts.failedRequestHandler({ request: item, error });
+          }
+        }
+      }),
+    };
+    return crawler;
+  };
+
+  it('reuses one crawler for the whole queue instead of one per batch and records ok items', async () => {
+    const queue = queueOf(['accept', 'ability', 'airport', 'apple', 'banana', 'book']);
+    const crawlerFactory = vi.fn((opts: CrawlerOpts) => makeFakeCrawler(opts, { extracted: extractedFixture(), throws: false }, 5));
+    const persist = vi.fn(async () => undefined);
+    const records = new Map();
+    const state = await runWholeQueue({
+      queue, records, fileUrl: '/tmp/lc.json', stateFile: `/tmp/wq-${Date.now()}.json`,
+      catalogueTotal: queue.length, concurrency: 2, delayMs: 0, persist, crawlerFactory, statePollIntervalMs: 5,
+    });
+    expect(crawlerFactory).toHaveBeenCalledTimes(1);
+    expect(crawlerFactory).toHaveBeenCalledWith(expect.objectContaining({ concurrency: 2, maxRequests: 6 }));
+    const { run } = crawlerFactory.mock.results[0].value;
+    expect(run).toHaveBeenCalledTimes(1);
+    expect(run.mock.calls[0][0]).toHaveLength(6);
+    expect(state.phase).toBe('finished');
+    expect(state.counters).toEqual({ done: 6, failed: 0 });
+    for (const item of queue) {
+      expect(records.get(item.id)).toMatchObject({ id: item.id, lemma: item.lemma, cefr: 'B2', status: 'cambridge-ready' });
+    }
+  });
+
+  it('defaults to concurrency 5 passed into the single crawler', async () => {
+    const queue = queueOf(['accept', 'ability']);
+    const crawlerFactory = vi.fn((opts: CrawlerOpts) => makeFakeCrawler(opts, { extracted: extractedFixture(), throws: false }));
+    const records = new Map();
+    await runWholeQueue({ queue, records, fileUrl: '/tmp/lc.json', stateFile: `/tmp/wq-df-${Date.now()}.json`, catalogueTotal: 2, delayMs: 0, persist: async () => undefined, crawlerFactory });
+    expect(crawlerFactory).toHaveBeenCalledWith(expect.objectContaining({ concurrency: 5, maxRequests: 2 }));
+  });
+
+  it('marks items failed and logs them when the page yields no content', async () => {
+    const queue = queueOf(['accept']);
+    const crawlerFactory = vi.fn((opts: CrawlerOpts) => makeFakeCrawler(opts, { extracted: null, throws: false }));
+    const records = new Map();
+    const state = await runWholeQueue({ queue, records, fileUrl: '/tmp/lc.json', stateFile: `/tmp/wq-e-${Date.now()}.json`, catalogueTotal: 1, delayMs: 0, persist: async () => undefined, crawlerFactory });
+    expect(records.get(queue[0].id)).toMatchObject({ status: 'cambridge-error' });
+    expect(records.get(queue[0].id).error as string).toContain('empty entry');
+    expect(state.counters.failed).toBe(1);
+    expect(state.log[0].ok).toBe(false);
+  });
+
+  it('records errors through the failed handler when extraction throws', async () => {
+    const queue = queueOf(['accept']);
+    const crawlerFactory = vi.fn((opts: CrawlerOpts) => makeFakeCrawler(opts, { extracted: null, throws: true }));
+    const records = new Map();
+    await runWholeQueue({ queue, records, fileUrl: '/tmp/lc.json', stateFile: `/tmp/wq-f-${Date.now()}.json`, catalogueTotal: 1, delayMs: 0, persist: async () => undefined, crawlerFactory });
+    expect(records.get(queue[0].id)).toMatchObject({ status: 'cambridge-error' });
+    expect(records.get(queue[0].id).error as string).toContain('page evaluate failed');
+  });
+
+  it('marks every remaining item failed when the browser fails to launch', async () => {
+    const queue = queueOf(['accept', 'ability']);
+    const crawlerFactory = vi.fn(() => ({
+      autoscaledPool: { pause: vi.fn(async () => undefined), resume: vi.fn(() => undefined), abort: vi.fn(async () => undefined) },
+      run: vi.fn(async () => { throw new Error('browser launch failed'); }),
+    }));
+    const records = new Map();
+    const state = await runWholeQueue({ queue, records, fileUrl: '/tmp/lc.json', stateFile: `/tmp/wq-l-${Date.now()}.json`, catalogueTotal: 2, delayMs: 0, persist: async () => undefined, crawlerFactory, statePollIntervalMs: 5 });
+    expect(crawlerFactory).toHaveBeenCalledTimes(1);
+    for (const item of queue) {
+      expect(records.get(item.id)).toMatchObject({ status: 'cambridge-error' });
+      expect(records.get(item.id).error as string).toContain('browser launch failed');
+    }
+    expect(state.phase).toBe('finished');
+    expect(state.counters.failed).toBe(2);
+  });
+
+  it('stops promptly and ends idle when the state file says stopping', async () => {
+    const stateFile = `/tmp/wq-stop-${Date.now()}.json`;
+    const queue = queueOf(['accept', 'ability', 'airport']);
+    const crawlerFactory = vi.fn((opts: CrawlerOpts) => makeFakeCrawler(opts, { extracted: extractedFixture(), throws: false }, 300));
+    const records = new Map();
+    const runPromise = runWholeQueue({ queue, records, fileUrl: '/tmp/lc.json', stateFile, catalogueTotal: 3, delayMs: 0, persist: async () => undefined, crawlerFactory, statePollIntervalMs: 5 });
+    const timer = setTimeout(async () => {
+      await writeJobState({ ...(await readJobState(stateFile)), phase: 'stopping' }, stateFile);
+    }, 15);
+    const state = await runPromise;
+    clearTimeout(timer);
+    expect(crawlerFactory.mock.results[0].value.autoscaledPool.abort).toHaveBeenCalled();
+    expect(state.phase).toBe('idle');
+    expect(records.size).toBe(0);
+  });
+
+  it('aborts the pool when the crawl abort signal fires', async () => {
+    const stateFile = `/tmp/wq-abs-${Date.now()}.json`;
+    const controller = new AbortController();
+    const queue = queueOf(['accept', 'ability']);
+    const crawlerFactory = vi.fn((opts: CrawlerOpts) => makeFakeCrawler(opts, { extracted: extractedFixture(), throws: false }, 300));
+    const records = new Map();
+    const runPromise = runWholeQueue({ queue, records, fileUrl: '/tmp/lc.json', stateFile, catalogueTotal: 2, delayMs: 0, persist: async () => undefined, crawlerFactory, signal: controller.signal, statePollIntervalMs: 5 });
+    const timer = setTimeout(() => controller.abort(), 20);
+    const state = await runPromise;
+    clearTimeout(timer);
+    expect(crawlerFactory.mock.results[0].value.autoscaledPool.abort).toHaveBeenCalled();
+    expect(state.phase).toBe('idle');
+  });
+
+  it('persists mid-run every N items and once at the end', async () => {
+    const queue = queueOf(['accept', 'ability', 'airport', 'apple']);
+    const crawlerFactory = vi.fn((opts: CrawlerOpts) => makeFakeCrawler(opts, { extracted: extractedFixture(), throws: false }));
+    const persist = vi.fn(async () => undefined);
+    const state = await runWholeQueue({ queue, records: new Map(), fileUrl: '/tmp/lc.json', stateFile: `/tmp/wq-p-${Date.now()}.json`, catalogueTotal: 4, delayMs: 0, persist, crawlerFactory, persistEvery: 1 });
+    expect(persist).toHaveBeenCalled();
+    expect(state.phase).toBe('finished');
+    expect(state.counters).toEqual({ done: 4, failed: 0 });
   });
 });

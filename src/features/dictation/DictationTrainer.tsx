@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ChangeEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type ChangeEvent, type PointerEvent } from "react";
 import {
   type DictationLesson,
   type DictationMode,
@@ -19,6 +19,20 @@ import {
   saveDictationProgress,
 } from "./dictationRepository";
 import { youtubeSegmentUrl } from "./youtubeSegment";
+import { SubtitleMask } from "./SubtitleMask";
+import { posDisplay, toGloss, type WordGloss } from "./wordGloss";
+import {
+  clampVideoSize,
+  loadMask,
+  loadVideoSize,
+  MAX_MASK_OPACITY,
+  MAX_VIDEO_SIZE,
+  MIN_MASK_OPACITY,
+  MIN_VIDEO_SIZE,
+  saveMask,
+  saveVideoSize,
+  type MaskState,
+} from "./maskGeometry";
 import { dictionaryAudioUrl } from "../../domain/dictionaryAudio";
 import {
   dictationPositionalWordDiff,
@@ -39,6 +53,11 @@ import {
   translationForSegment,
   type DictationTranslationTrack,
 } from "../../domain/subtitleTranslation";
+import { translateSegments } from "../ai/subtitleTranslation";
+import { TranslationProgress } from "./TranslationProgress";
+import { loadCambridgeLookups, mergeCambridgeGloss, lookupCambridge, saveCambridgeLookup } from "./cambridgeLookup";
+import { chatGptWebChat } from "../ai/chatgptWebClient";
+import { isAiConfigured, loadAiConfig } from "../../domain/aiConfig";
 import {
   loadDictationTranslation,
   saveDictationTranslation,
@@ -55,6 +74,23 @@ const SEGMENT_LEAD_IN_SECONDS = 0.15;
 const SEGMENT_TAIL_SECONDS = 0.15;
 const SEGMENT_START_CONFIRMATION_WINDOW_SECONDS = 0.8;
 type PracticeMode = "sentence" | "word";
+
+const glossLabel = (value: string, gloss: WordGloss) =>
+  [value, gloss.pos.join(" / "), gloss.vi].filter(Boolean).join(", ");
+
+const GLOSS_KEY = "vocab-study:dictation-gloss";
+
+function WordGlossBody({ value, gloss }: { value: string; gloss: WordGloss }) {
+  return (
+    <>
+      {gloss.pos.length > 0 && <small className="gloss-pos">{gloss.pos.map(posDisplay).join(" / ")}</small>}
+      <span className="gloss-word">{value}</span>
+      {gloss.ipa && <small className="gloss-ipa">{gloss.ipa}</small>}
+      {gloss.lemma && <small className="gloss-ipa">({gloss.lemma})</small>}
+      {gloss.vi && <small className="gloss-vi">{gloss.vi}</small>}
+    </>
+  );
+}
 
 export function DictationTrainer({
   lesson,
@@ -122,6 +158,43 @@ export function DictationTrainer({
   const [settingsPanelOpen, setSettingsPanelOpen] = useState(true);
   const [translationPanelOpen, setTranslationPanelOpen] = useState(true);
   const playerCardRef = useRef<HTMLElement>(null);
+  const [mask, setMask] = useState<MaskState>(() => loadMask());
+  const [showGloss, setShowGloss] = useState(() => {
+    try { return window.localStorage.getItem(GLOSS_KEY) !== "0"; } catch { return true; }
+  });
+  const [glosses, setGlosses] = useState<Record<string, WordGloss | null>>({});
+  const toggleGloss = () => setShowGloss((value) => {
+    try { window.localStorage.setItem(GLOSS_KEY, value ? "0" : "1"); } catch { /* optional */ }
+    return !value;
+  });
+  const videoResizeRef = useRef<{ startX: number; startY: number; startPx: number; containerPx: number; diagonal: boolean } | null>(null);
+  const [videoSize, setVideoSize] = useState(() => loadVideoSize());
+  const beginVideoResize = (event: PointerEvent<HTMLDivElement>, diagonal: boolean) => {
+    const video = event.currentTarget.closest(".dictation-player-card")?.querySelector<HTMLElement>(".video");
+    if (!video) return;
+    event.preventDefault();
+    event.stopPropagation();
+    event.currentTarget.setPointerCapture?.(event.pointerId);
+    const startPx = video.getBoundingClientRect().width;
+    videoResizeRef.current = { startX: event.clientX, startY: event.clientY, startPx, containerPx: startPx / (videoSize / 100), diagonal };
+  };
+  const moveVideoResize = (event: PointerEvent<HTMLDivElement>) => {
+    const drag = videoResizeRef.current;
+    if (!drag || !drag.containerPx) return;
+    // The player is centred 16:9: vertical drag dy adds dy * 16/9 of width, horizontal drag dx adds 2 * dx (both sides grow).
+    const byY = ((event.clientY - drag.startY) * 16) / 9;
+    const byX = (event.clientX - drag.startX) * 2;
+    const delta = drag.diagonal ? (byX + byY) / 2 : byY;
+    changeVideoSize(((drag.startPx + delta) / drag.containerPx) * 100);
+  };
+  const endVideoResize = () => { videoResizeRef.current = null; };
+  const changeVideoSize = (value: number) => { const next = clampVideoSize(value); setVideoSize(next); saveVideoSize(next); };
+  const updateMask = (next: Partial<MaskState>) => setMask((current) => ({ ...current, ...next }));
+  // Persist after dragging settles instead of on every pointermove (and outside the pure state updater).
+  useEffect(() => {
+    const timer = window.setTimeout(() => saveMask(mask), 250);
+    return () => window.clearTimeout(timer);
+  }, [mask]);
   const playerRef = useRef<HTMLIFrameElement>(null);
   const freeAnswerRef = useRef<HTMLTextAreaElement>(null);
   const slotInputRef = useRef<HTMLInputElement>(null);
@@ -431,7 +504,65 @@ export function DictationTrainer({
     resetAttempt();
     replaySegment();
   };
+  // Annotate the revealed answer from the local library (offline). Cheap: one indexed lookup per distinct word.
+  const answerRevealed = revealed || Boolean(checked?.correct);
+  const [lookupVersion, setLookupVersion] = useState(0);
+  const [lookupProgress, setLookupProgress] = useState<[number, number] | null>(null);
+  const [lookupError, setLookupError] = useState("");
+  const lookupRef = useRef<AbortController | undefined>(undefined);
+  useEffect(() => () => lookupRef.current?.abort(), []);
+  // Words with no chip that Cambridge has not been asked about yet (it only knows plain words, not contractions).
+  const unlookedWords = Object.entries(glosses)
+    .filter(([word, gloss]) => (gloss === null || !gloss.vi) && /^[a-z]+$/.test(word) && !(word in loadCambridgeLookups()))
+    .map(([word]) => word);
+  const lookUpMissingWords = async (words: string[]) => {
+    lookupRef.current?.abort();
+    const controller = new AbortController();
+    lookupRef.current = controller;
+    setLookupError("");
+    setLookupProgress([0, words.length]);
+    try {
+      for (const [index, word] of words.entries()) {
+        saveCambridgeLookup(await lookupCambridge(word, controller.signal));
+        setLookupProgress([index + 1, words.length]);
+        setLookupVersion((value) => value + 1);
+      }
+    } catch (reason) {
+      if (!controller.signal.aborted) setLookupError(reason instanceof Error ? reason.message : "Không tra được từ trên Cambridge.");
+    } finally {
+      if (lookupRef.current === controller) setLookupProgress(null);
+    }
+  };
+  useEffect(() => {
+    if (!showGloss || !answerRevealed) return;
+    let cancelled = false;
+    setGlosses({});
+    const tokens = [...new Set((segment.text.match(/[A-Za-z]+(?:'[A-Za-z]+)?/g) ?? []).map((value) => value.toLowerCase()))];
+    const looked = loadCambridgeLookups();
+    void Promise.all(tokens.map(async (token) => [token, mergeCambridgeGloss(toGloss(await lookupDictationWord(token), token, "us", lesson.glosses?.[segment.id]?.[token]), looked[token]) ?? null] as const))
+      .then((entries) => { if (!cancelled) setGlosses(Object.fromEntries(entries)); })
+      .catch(() => { if (!cancelled) setGlosses({}); });
+    return () => { cancelled = true; };
+  }, [showGloss, answerRevealed, segment.text, segment.id, lesson.glosses, lookupVersion]);
+
+  // One-word Cambridge lookup from the word popup, for any word the library does not explain.
+  const [popupLookup, setPopupLookup] = useState<{ token: string; loading: boolean; error: string } | null>(null);
+  const lookUpPopupWord = async (token: string) => {
+    const key = token.toLowerCase();
+    lookupRef.current?.abort();
+    const controller = new AbortController();
+    lookupRef.current = controller;
+    setPopupLookup({ token: key, loading: true, error: "" });
+    try {
+      saveCambridgeLookup(await lookupCambridge(key, controller.signal));
+      setLookupVersion((value) => value + 1);
+      setPopupLookup(null);
+    } catch (reason) {
+      if (!controller.signal.aborted) setPopupLookup({ token: key, loading: false, error: reason instanceof Error ? reason.message : "Không tra được từ trên Cambridge." });
+    }
+  };
   const openWordLookup = async (token: string) => {
+    setPopupLookup(null);
     setSelectedWord({ token, loading: true, saved: false });
     try {
       const word = await lookupDictationWord(token);
@@ -530,6 +661,47 @@ export function DictationTrainer({
     if (!applyTranslationJson(translationJson, "Bản dịch đã dán.json")) return;
     setTranslationJson("");
     setTranslationPasteOpen(false);
+  };
+  const [autoTranslating, setAutoTranslating] = useState<[number, number] | null>(null);
+  const autoTranslateRef = useRef<AbortController | undefined>(undefined);
+  useEffect(() => () => autoTranslateRef.current?.abort(), []);
+  const autoTranslate = async (viaChatGpt: boolean) => {
+    const config = loadAiConfig();
+    if (!viaChatGpt && !isAiConfigured(config)) {
+      setTranslationError("Chưa cấu hình AI. Vào Cài đặt → Trợ lí AI, hoặc dùng nút ChatGPT web.");
+      return;
+    }
+    autoTranslateRef.current?.abort();
+    const controller = new AbortController();
+    autoTranslateRef.current = controller;
+    setTranslationError("");
+    setAutoTranslating([0, 0]);
+    try {
+      const cues = await translateSegments(config, lesson.segments, {
+        title: lesson.title,
+        signal: controller.signal,
+        onProgress: (done, total) => setAutoTranslating([done, total]),
+        ...(viaChatGpt ? { chat: chatGptWebChat, batchSize: 40, timeoutMs: 900_000 } : {}),
+      });
+      if (controller.signal.aborted) return;
+      if (!cues.length) {
+        setTranslationError("AI không trả về câu dịch nào. Thử lại.");
+        return;
+      }
+      const track: DictationTranslationTrack = {
+        lessonId: lesson.id,
+        language: "vi",
+        sourceName: viaChatGpt ? "Dịch bằng ChatGPT web" : "Dịch bằng AI",
+        importedAt: Date.now(),
+        cues,
+      };
+      saveDictationTranslation(track);
+      setTranslationTrack(track);
+    } catch (reason) {
+      if (!controller.signal.aborted) setTranslationError(reason instanceof Error ? reason.message : "Không thể dịch bằng AI.");
+    } finally {
+      if (autoTranslateRef.current === controller) setAutoTranslating(null);
+    }
   };
   const copyTranslationPrompt = async () => {
     try {
@@ -728,7 +900,7 @@ export function DictationTrainer({
                 ref={playerCardRef}
                 className="card dictation-player-card"
               >
-                <div className="video">
+                <div className="video" style={{ width: `${videoSize}%` }}>
                   <iframe
                     ref={playerRef}
                     key={source}
@@ -737,10 +909,43 @@ export function DictationTrainer({
                     allow="autoplay; encrypted-media"
                     onLoad={() => window.setTimeout(playSegment, 180)}
                   />
+                  {mask.enabled && (
+                    <SubtitleMask rect={mask} opacity={mask.opacity} onChange={(rect) => updateMask(rect)} />
+                  )}
                   <span>
                     {formatTime(playbackStartSeconds)} –{" "}
                     {formatTime(playbackEndSeconds)}
                   </span>
+                </div>
+                <div
+                  className="video-resize"
+                  role="slider"
+                  tabIndex={0}
+                  aria-label="Kéo để đổi cỡ video"
+                  aria-valuemin={MIN_VIDEO_SIZE}
+                  aria-valuemax={MAX_VIDEO_SIZE}
+                  aria-valuenow={videoSize}
+                  title="Kéo lên/xuống để đổi cỡ video"
+                  style={{ width: `${videoSize}%` }}
+                  onPointerDown={(event) => beginVideoResize(event, false)}
+                  onPointerMove={moveVideoResize}
+                  onPointerUp={endVideoResize}
+                  onPointerCancel={endVideoResize}
+                  onKeyDown={(event) => {
+                    if (event.key !== "ArrowUp" && event.key !== "ArrowDown") return;
+                    event.preventDefault();
+                    changeVideoSize(videoSize + (event.key === "ArrowDown" ? 5 : -5));
+                  }}
+                >
+                  <div
+                    className="video-resize-corner"
+                    aria-hidden="true"
+                    title="Kéo để đổi cỡ video"
+                    onPointerDown={(event) => beginVideoResize(event, true)}
+                    onPointerMove={moveVideoResize}
+                    onPointerUp={endVideoResize}
+                    onPointerCancel={endVideoResize}
+                  />
                 </div>
                 <div className="segment-timeline">
                   <i />
@@ -754,6 +959,29 @@ export function DictationTrainer({
                   <button className="outline-button" onClick={playSegment}>
                     {playing ? "↻ Nghe lại câu này" : "▶ Nghe câu này"}
                   </button>
+                  <button
+                    className={`caption-toggle mask-toggle${mask.enabled ? " active" : ""}`}
+                    type="button"
+                    aria-pressed={mask.enabled}
+                    onClick={() => updateMask({ enabled: !mask.enabled })}
+                  >
+                    <span aria-hidden="true">▭</span>
+                    Che phụ đề
+                  </button>
+                  {mask.enabled && (
+                    <label className="mask-opacity">
+                      Độ mờ
+                      <input
+                        type="range"
+                        min={MIN_MASK_OPACITY}
+                        max={MAX_MASK_OPACITY}
+                        step={0.01}
+                        value={mask.opacity}
+                        aria-label="Độ mờ lớp phủ"
+                        onChange={(event) => updateMask({ opacity: Number(event.target.value) })}
+                      />
+                    </label>
+                  )}
                   <button
                     className={`caption-toggle${captionsEnabled ? " active" : ""}`}
                     type="button"
@@ -1437,11 +1665,15 @@ export function DictationTrainer({
                           ).map((part, index) => (
                             <button
                               type="button"
-                              className={`comparison-word is-${part.kind}`}
+                              className={`comparison-word is-${part.kind}${showGloss && glosses[part.value.toLowerCase()] ? " has-gloss" : ""}`}
+                              aria-label={showGloss && glosses[part.value.toLowerCase()] ? glossLabel(part.value, glosses[part.value.toLowerCase()]!) : undefined}
+                              data-pos={showGloss ? glosses[part.value.toLowerCase()]?.posKey || undefined : undefined}
                               key={`${part.kind}-${part.value}-${index}`}
                               onClick={() => void openWordLookup(part.value)}
                             >
-                              {part.value}
+                              {showGloss && glosses[part.value.toLowerCase()] ? (
+                                <WordGlossBody value={part.value} gloss={glosses[part.value.toLowerCase()]!} />
+                              ) : part.value}
                             </button>
                           ))}
                           <span aria-hidden="true">
@@ -1451,6 +1683,24 @@ export function DictationTrainer({
                       ) : (
                         <div className="comparison-text">{segment.text}</div>
                       )}
+                      {practiceMode === "sentence" && (
+                        <button type="button" className="quiet-button gloss-toggle" aria-pressed={showGloss} onClick={toggleGloss}>
+                          {showGloss ? "Ẩn chú thích từ" : "Hiện chú thích từ"}
+                        </button>
+                      )}
+                      {practiceMode === "sentence" && showGloss && (unlookedWords.length > 0 || lookupProgress) && (
+                        <button
+                          type="button"
+                          className="quiet-button gloss-toggle"
+                          title="Mở Cambridge trong một tab của cửa sổ trình duyệt điều khiển. Chỉ chạy khi mở app bằng npm run dev."
+                          onClick={() => (lookupProgress ? (lookupRef.current?.abort(), setLookupProgress(null)) : void lookUpMissingWords(unlookedWords))}
+                        >
+                          {lookupProgress
+                            ? `Đang tra Cambridge ${lookupProgress[0]}/${lookupProgress[1]}… Dừng`
+                            : `Tra Cambridge cho ${unlookedWords.length} từ còn thiếu`}
+                        </button>
+                      )}
+                      {lookupError && <span className="translation-import-error" role="alert">{lookupError}</span>}
                       {currentTranslation && (
                         <div className="dictation-translation-result">
                           <div className="translation-result-heading">
@@ -1627,6 +1877,47 @@ export function DictationTrainer({
                 {translationError && (
                   <span className="translation-import-error" role="alert">{translationError}</span>
                 )}
+                <div className="translation-workflow translation-auto">
+                  {autoTranslating ? (
+                    <button
+                      type="button"
+                      className="translation-workflow-step"
+                      onClick={() => { autoTranslateRef.current?.abort(); setAutoTranslating(null); }}
+                    >
+                      <span className="translation-step-number" aria-hidden="true">…</span>
+                      <span>
+                        <b>Đang dịch bằng AI</b>
+                        <small>Có thể mở lại cửa sổ ChatGPT khi cần đăng nhập. Bấm để dừng.</small>
+                      </span>
+                      <i aria-hidden="true">Dừng</i>
+                    </button>
+                  ) : (
+                    <>
+                      <button
+                        type="button"
+                        className="translation-workflow-step"
+                        title="Chỉ chạy khi mở app bằng npm run dev."
+                        onClick={() => void autoTranslate(true)}
+                      >
+                        <span className="translation-step-number" aria-hidden="true">✦</span>
+                        <span>
+                          <b>Tự động dịch bằng ChatGPT web</b>
+                          <small>Tự dán prompt vào ChatGPT (Chrome đã đăng nhập) và nhập kết quả.</small>
+                        </span>
+                      </button>
+                      <div className="translation-import-methods translation-import-single">
+                        <button type="button" onClick={() => void autoTranslate(false)}>
+                          <span aria-hidden="true">✦</span>
+                          Dịch bằng AI đã cấu hình (API)
+                        </button>
+                      </div>
+                    </>
+                  )}
+                  {autoTranslating && <TranslationProgress done={autoTranslating[0]} total={autoTranslating[1]} />}
+                  <div className="translation-step-heading translation-manual-heading">
+                    <b>Hoặc làm thủ công</b>
+                  </div>
+                </div>
                 <div className="translation-workflow">
                   <button
                     type="button"
@@ -1799,6 +2090,35 @@ export function DictationTrainer({
                   {selectedWord.error && (
                     <p className="dictation-word-error">{selectedWord.error}</p>
                   )}
+                  {/^[A-Za-z]+$/.test(selectedWord.token) && (() => {
+                    const key = selectedWord.token.toLowerCase();
+                    const entry = loadCambridgeLookups()[key];
+                    const busy = popupLookup?.token === key && popupLookup.loading;
+                    return (
+                      <div className="dictation-word-cambridge">
+                        {entry?.found && (
+                          <p>
+                            <b>Cambridge:</b> {entry.vi || "(chưa có nghĩa tiếng Việt)"}
+                            {entry.lemma ? ` · dạng của "${entry.lemma}"` : ""}
+                            {entry.pos ? ` · ${entry.pos}` : ""}
+                          </p>
+                        )}
+                        {entry && !entry.found && <p>Cambridge không có từ này.</p>}
+                        <button
+                          className="quiet-button"
+                          type="button"
+                          disabled={busy}
+                          title="Mở Cambridge trong một tab của cửa sổ trình duyệt điều khiển. Chỉ chạy khi mở app bằng npm run dev."
+                          onClick={() => void lookUpPopupWord(key)}
+                        >
+                          {busy ? "Đang tra Cambridge…" : entry ? "Tra lại trên Cambridge" : "Tra trên Cambridge"}
+                        </button>
+                        {popupLookup?.token === key && popupLookup.error && (
+                          <span className="translation-import-error" role="alert">{popupLookup.error}</span>
+                        )}
+                      </div>
+                    );
+                  })()}
                   <div className="dictation-word-context">
                     <span className="eyebrow">CÂU TRONG VIDEO</span>
                     <p>{segment.text}</p>

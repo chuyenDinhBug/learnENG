@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { CrawlClientError, startCrawl, fetchCrawlStatus, fetchGd2Prompt } from '../../src/features/enrichments/cambridgeCrawlClient';
+import { CrawlClientError, startCrawl, fetchCrawlStatus } from '../../src/features/enrichments/cambridgeCrawlClient';
 
 function jsonResponse(body: unknown, ok = true, status = 200): Response {
   return {
@@ -31,10 +31,5 @@ describe('cambridgeCrawlClient', () => {
     vi.stubGlobal('fetch', vi.fn(async () => jsonResponse({ error: 'Đang có job chạy.' }, false, 409)));
     await expect(startCrawl({})).rejects.toThrowError(CrawlClientError);
     await expect(startCrawl({})).rejects.toThrowError('Đang có job chạy.');
-  });
-
-  it('returns the GD2 prompt text', async () => {
-    vi.stubGlobal('fetch', vi.fn(async () => jsonResponse({ prompt: 'Dịch...' })));
-    await expect(fetchGd2Prompt('B1')).resolves.toBe('Dịch...');
   });
 });

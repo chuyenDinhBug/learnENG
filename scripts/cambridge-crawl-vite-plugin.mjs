@@ -1,8 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { buildCrawlQueue } from './cambridge-crawl-queue.mjs';
+import { buildCrawlQueue, cambridgeSlug } from './cambridge-crawl-queue.mjs';
 import { readJobState, writeJobState, startOf } from './cambridge-crawl-state.mjs';
-import { buildGd2Prompt } from './cambridge-gd2-prompt.mjs';
 import { writeLearningContent, writeCrawlManifest } from './learning-content-writer.mjs';
 
 const DATA_DIR = path.join(process.cwd(), 'public', 'data');
@@ -25,16 +24,17 @@ const readJson = async (request) => {
 const LEVELS = new Set(['A1', 'A2', 'B1', 'B2']);
 
 function validateStartOptions(body) {
-  const options = { minLevel: body.minLevel ?? null, limit: body.limit, concurrency: body.concurrency ?? 2, delayMs: body.delayMs ?? 800 };
+  const options = { minLevel: body.minLevel ?? null, limit: body.limit, concurrency: body.concurrency ?? 5, delayMs: body.delayMs ?? 800 };
   if (options.minLevel !== null && !LEVELS.has(options.minLevel)) throw new Error('INVALID_MIN_LEVEL');
-  if (![1, 2, 3].includes(Number(options.concurrency))) throw new Error('INVALID_CONCURRENCY');
+  if (![1, 2, 3, 4, 5].includes(Number(options.concurrency))) throw new Error('INVALID_CONCURRENCY');
   if (!Number.isInteger(options.delayMs) || options.delayMs < 250 || options.delayMs > 3000) throw new Error('INVALID_DELAY');
   if (options.limit !== undefined && options.limit !== null && (!Number.isInteger(options.limit) || options.limit <= 0)) throw new Error('INVALID_LIMIT');
   options.limit = options.limit ?? undefined;
+  options.concurrency = Number(options.concurrency);
   return options;
 }
 
-export function cambridgeCrawlPlugin({ loader, runner, promptBuilder, stateFilePath = STATE_FILE } = {}) {
+export function cambridgeCrawlPlugin({ loader, runner, stateFilePath = STATE_FILE } = {}) {
   let state = null;
   let phase = 'idle';
   let counters = { done: 0, failed: 0 };
@@ -68,7 +68,7 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder, stateFileP
   const spawn = async (options) => {
     const { catalogue, records, catalogueTotal: total } = await (loader ?? defaultLoader)();
     const queue = buildCrawlQueue({ catalogue, records, minLevel: options.minLevel, limit: options.limit })
-      .map((item) => ({ ...item, url: `https://dictionary.cambridge.org/dictionary/english/${encodeURIComponent(item.lemma.replace(/[¹²]/g, ''))}` }));
+      .map((item) => ({ ...item, url: `https://dictionary.cambridge.org/dictionary/english/${encodeURIComponent(cambridgeSlug(item.lemma))}` }));
     catalogueTotal = total;
     queuePending = queue.length;
     pendingByLevel = { B2: 0, B1: 0, A2: 0, A1: 0 };
@@ -103,8 +103,8 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder, stateFileP
   };
 
   const defaultRunner = async ({ queue, records, options, state: initial, persist, catalogueTotal, signal }) => {
-    const { runCrawlJob } = await import('./cambridge-crawl-job.mjs');
-    return runCrawlJob({
+    const { runWholeQueue } = await import('./cambridge-crawl-job.mjs');
+    return runWholeQueue({
       queue, records, fileUrl: CONTENT_FILE, stateFile: stateFilePath, catalogueTotal,
       concurrency: options.concurrency, delayMs: options.delayMs, persist, signal,
     });
@@ -173,13 +173,6 @@ export function cambridgeCrawlPlugin({ loader, runner, promptBuilder, stateFileP
             await spawn(options);
             sendJson(response, 200, buildStatusPayload());
           } catch (error) { sendJson(response, 500, { error: String(error).slice(0, 200) }); }
-          return;
-        }
-        if (route === '/prompt' && method === 'GET') {
-          const minLevel = url.searchParams.get('minLevel');
-          const { records } = await (loader ?? defaultLoader)();
-          const prompt = await (promptBuilder ?? buildGd2Prompt)([...records.values()], { minLevel: minLevel && LEVELS.has(minLevel) ? minLevel : null });
-          sendJson(response, 200, { prompt });
           return;
         }
         sendJson(response, 405, { error: 'METHOD_NOT_ALLOWED' });
