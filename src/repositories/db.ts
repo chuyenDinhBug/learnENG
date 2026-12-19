@@ -25,6 +25,13 @@ class StudyDb extends Dexie {
 export const db = new StudyDb();
 export const OXFORD_DECK_ID = 'oxford-3000';
 export const LISTENING_DECK_ID = 'listening-saved';
+// Meaning/examples imported from Cambridge are reviewed by the user; bundled AI content must not overwrite them on startup.
+export function hasCambridgeSenses(word: Pick<Word, 'senses'>): boolean {
+  return Boolean(word.senses?.length);
+}
+function mergeGenerated(word: Word, generated?: GeneratedLearning): Word {
+  return hasCambridgeSenses(word) ? word : mergeLearningContent(word, generated);
+}
 type OxfordRecord = { id: string; lemma: string; cefr: string; pos: string };
 export async function ensureSeed(){
   if(await db.words.count() < 3002) {
@@ -42,14 +49,14 @@ export async function ensureSeed(){
     if (response.ok) {
       const content = await response.json() as Array<{ id: string; status: string; definition?: string; example?: string; uk?: { ipa?: string; audio?: string }; us?: { ipa?: string; audio?: string }; oxfordAudio?: { uk?: string; us?: string }; aiLearning?: GeneratedLearning }>;
       const updates = content.filter(item => item.uk?.ipa || item.us?.ipa || item.definition || item.aiLearning || item.oxfordAudio?.uk || item.oxfordAudio?.us);
-      await db.transaction('rw', db.words, async () => { for (const item of updates) { const word = await db.words.get(item.id); if (word) { const merged = mergeLearningContent(word, item.aiLearning); await db.words.put({ ...merged, uk: item.uk?.ipa || merged.uk, us: item.us?.ipa || merged.us, ukAudio: item.oxfordAudio?.uk || item.uk?.audio || merged.ukAudio, usAudio: item.oxfordAudio?.us || item.us?.audio || merged.usAudio, definition: item.definition || merged.definition, example: item.example || merged.example, usage: item.aiLearning?.usage || merged.usage, context: item.aiLearning?.context || merged.context, examples: item.aiLearning?.examples || merged.examples }); } } });
+      await db.transaction('rw', db.words, async () => { for (const item of updates) { const word = await db.words.get(item.id); if (word) { const merged = mergeGenerated(word, item.aiLearning); await db.words.put({ ...merged, uk: item.uk?.ipa || merged.uk, us: item.us?.ipa || merged.us, ukAudio: item.oxfordAudio?.uk || item.uk?.audio || merged.ukAudio, usAudio: item.oxfordAudio?.us || item.us?.audio || merged.usAudio, definition: item.definition || merged.definition, example: item.example || merged.example, usage: item.aiLearning?.usage || merged.usage, context: item.aiLearning?.context || merged.context, examples: hasCambridgeSenses(word) ? word.examples : item.aiLearning?.examples || merged.examples }); } } });
     }
   } catch { /* Pronunciation enrichment is optional and may be offline. */ }
   try {
     const response = await fetch('/data/ai-learning-content.json');
     if (response.ok) {
       const generated = await response.json() as Array<{ id: string; aiLearning: GeneratedLearning }>;
-      await db.transaction('rw', db.words, async () => { for (const item of generated) { const word = await db.words.get(item.id); if (word) { const merged = mergeLearningContent(word, item.aiLearning); await db.words.put({ ...merged, usage: item.aiLearning.usage || merged.usage, context: item.aiLearning.context || merged.context, examples: item.aiLearning.examples || merged.examples }); } } });
+      await db.transaction('rw', db.words, async () => { for (const item of generated) { const word = await db.words.get(item.id); if (word) { const merged = mergeGenerated(word, item.aiLearning); await db.words.put({ ...merged, usage: item.aiLearning.usage || merged.usage, context: item.aiLearning.context || merged.context, examples: hasCambridgeSenses(word) ? word.examples : item.aiLearning.examples || merged.examples }); } } });
     }
   } catch { /* AI learning enrichment is optional and may be offline. */ }
   const now = Date.now();

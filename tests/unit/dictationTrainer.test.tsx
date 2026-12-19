@@ -2,6 +2,11 @@ import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-libra
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { DictationTrainer } from "../../src/features/dictation/DictationTrainer";
 import { defaultKeyBindings } from "../../src/domain/keybindings";
+import { DEFAULT_REPLAY_BINDING, displayBinding } from "../../src/domain/keybindings";
+const replayKey = () => {
+  const parts = DEFAULT_REPLAY_BINDING.split("+");
+  return { key: parts[parts.length - 1], ctrlKey: parts.includes("Control"), altKey: parts.includes("Alt"), metaKey: parts.includes("Meta") };
+};
 
 const vocabularyMocks = vi.hoisted(() => ({
   lookup: vi.fn(),
@@ -452,7 +457,7 @@ describe("DictationTrainer", () => {
     );
     expect(screen.getByLabelText("Từ 2")).toHaveClass("is-cur");
     expect(
-      screen.getByRole("button", { name: "Bỏ qua segment này" }),
+      screen.getByRole("button", { name: "Xem đáp án" }),
     ).toBeInTheDocument();
   });
 
@@ -981,7 +986,7 @@ describe("DictationTrainer", () => {
     const player = screen.getByTitle("Đoạn 1 của TED starter");
     const postMessage = vi.spyOn(player.contentWindow!, "postMessage");
     postMessage.mockClear();
-    fireEvent.keyDown(document, { key: "r", metaKey: true });
+    fireEvent.keyDown(document, replayKey());
     const commands = postMessage.mock.calls
       .map(([message]) => JSON.parse(String(message)))
       .filter((payload) => payload.event === "command");
@@ -1030,7 +1035,7 @@ describe("DictationTrainer", () => {
     expect(screen.getByText("Đã xong bài nghe")).toBeInTheDocument();
 
     postMessage.mockClear();
-    const event = new KeyboardEvent("keydown", { key: "r", metaKey: true });
+    const event = new KeyboardEvent("keydown", replayKey());
     fireEvent(document, event);
 
     expect(event.defaultPrevented).toBe(false);
@@ -1065,6 +1070,6 @@ describe("DictationTrainer", () => {
     const kbds = container.querySelectorAll(".keyboard-hint kbd");
     expect(kbds).toHaveLength(2);
     expect(kbds[0]).toHaveTextContent("⌘ ⇧ P");
-    expect(kbds[1]).toHaveTextContent("⌘ R");
+    expect(kbds[1]).toHaveTextContent(displayBinding(DEFAULT_REPLAY_BINDING));
   });
 });

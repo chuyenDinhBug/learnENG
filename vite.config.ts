@@ -23,7 +23,7 @@ export default defineConfig(({ mode }) => {
     },
   };
   return {
-    plugins: [react(), imageSearchProxy, youtubeImportPlugin(), cambridgeCrawlPlugin(), VitePWA({ registerType: 'prompt', manifest: { name: 'Vocab Study Zone', short_name: 'Vocab', theme_color: '#d87b22', background_color: '#f7f5ef', display: 'standalone' }, workbox: { navigateFallback: '/index.html', globPatterns: ['**/*.{js,css,html,json,svg,png}'] } })],
+    plugins: [react(), imageSearchProxy, youtubeImportPlugin(), cambridgeCrawlPlugin(), VitePWA({ registerType: 'prompt', manifest: { name: 'Vocab Study Zone', short_name: 'Vocab', theme_color: '#d87b22', background_color: '#f7f5ef', display: 'standalone' }, workbox: { navigateFallback: '/index.html', globPatterns: ['**/*.{js,css,html,json,svg,png}'], runtimeCaching: [{ urlPattern: ({ url }) => url.pathname.startsWith('/data/') && url.pathname.endsWith('.json'), handler: 'StaleWhileRevalidate', options: { cacheName: 'study-data' } }] } })],
     test: { environment: 'jsdom', setupFiles: ['./src/test/setup.ts'] },
   };
 });

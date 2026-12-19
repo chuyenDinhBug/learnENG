@@ -1,3 +1,10 @@
+const isApplePlatform =
+  typeof navigator !== "undefined" && /Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || "");
+/** Cmd+R / Ctrl+R reload the page when focus is inside the YouTube iframe, so replay avoids them. */
+export const DEFAULT_REPLAY_BINDING = isApplePlatform ? "Control+r" : "Alt+r";
+/** Defaults from earlier versions that were replaced because they clash with the browser. */
+export const RETIRED_DEFAULT_BINDINGS: Record<string, string> = { "dictation.replaySegment": "Meta+r" };
+
 export type ActionGroup = "dictation" | "review";
 
 export type KeyBindingAction = {
@@ -61,8 +68,8 @@ const MOD_LABELS: Record<string, string> = {
 export const KEYBINDING_ACTIONS: readonly KeyBindingAction[] = [
   {
     id: "dictation.proceed",
-    label: "Kiểm tra / sang segment kế tiếp",
-    description: "Khi gõ: kiểm tra câu trả lời. Khi kết quả hiển thị: chuyển sang segment tiếp theo.",
+    label: "Kiểm tra / sang câu kế tiếp",
+    description: "Khi gõ: kiểm tra câu trả lời. Khi kết quả hiển thị: chuyển sang câu tiếp theo.",
     group: "dictation",
     default: "Enter",
   },
@@ -85,7 +92,7 @@ export const KEYBINDING_ACTIONS: readonly KeyBindingAction[] = [
     label: "Nghe lại",
     description: "Phát lại đoạn audio hiện tại.",
     group: "dictation",
-    default: "Meta+r",
+    default: DEFAULT_REPLAY_BINDING,
   },
   {
     id: "dictation.closeOverlay",

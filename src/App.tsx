@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ChangeEvent } from "react";
 import {
   db,
   ensureSeed,
@@ -8,14 +8,16 @@ import {
   type Review,
   type Word,
 } from "./repositories/db";
-import { type Rating } from "./domain/scheduler";
+import { formatInterval, previewIntervals, type Rating } from "./domain/scheduler";
 import { dictionaryAudioUrl } from "./domain/dictionaryAudio";
 import { meaningDescription } from "./domain/wordPresentation";
 import { senseLines } from "./domain/cambridgeEnrichment";
 import { reviewStatus } from "./domain/reviewProgress";
 import { wordLabel } from "./domain/wordLabel";
 import { advanceSession, createReviewSession, skipSessionCard, type ReviewSession } from "./domain/reviewSession";
-import { recordReview, saveVisual } from "./features/review/reviewRepository";
+import { recordReview, reviewTimestamps, saveVisual } from "./features/review/reviewRepository";
+import { studyStreak } from "./domain/studyStreak";
+import { exportBackup, importBackup, parseBackup } from "./repositories/backup";
 import { buildCarouselExamples, nextExampleIndex, previousExampleIndex } from "./domain/exampleCarousel";
 import { isSafeMediaUrl } from "./features/review/resourceUrls";
 import { isSupportedMediaFile, readMediaFile } from "./domain/mediaAttachment";
@@ -33,7 +35,7 @@ import {
   saveCurrentScreen,
   type StudyScreen,
 } from './domain/navigationPersistence';
-import { matchesBinding } from './domain/keybindings';
+import { displayBinding, matchesBinding } from './domain/keybindings';
 import { loadKeyBindings, saveKeyBindings } from './repositories/keybindingRepository';
 import { KeyboardShortcutsPanel } from './features/settings/KeyboardShortcutsPanel';
 
@@ -42,19 +44,34 @@ type Detail = "visual" | null;
 const ratings: Array<{
   id: Rating;
   label: string;
-  interval: string;
   color: string;
 }> = [
-  { id: "again", label: "Lại", interval: "< 1 phút", color: "danger" },
-  { id: "hard", label: "Khó", interval: "10 phút", color: "warning" },
-  { id: "good", label: "Được", interval: "1 ngày", color: "teal" },
-  { id: "easy", label: "Dễ", interval: "4 ngày", color: "success" },
+  { id: "again", label: "Lại", color: "danger" },
+  { id: "hard", label: "Khó", color: "warning" },
+  { id: "good", label: "Được", color: "teal" },
+  { id: "easy", label: "Dễ", color: "success" },
 ];
+const CEFR_RANK: Record<string, number> = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4, C2: 5 };
+const DARK_KEY = "vocab-study:dark";
+const SHOW_DEV_TOOLS = import.meta.env.DEV;
+
+function loadDark(): boolean {
+  try { return window.localStorage.getItem(DARK_KEY) === "1"; } catch { return false; }
+}
+
+/** Shortcuts must never fire while the learner is typing in a field. */
+function isTypingTarget(target: EventTarget | null): boolean {
+  if (!(target instanceof HTMLElement)) return false;
+  return target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement || target instanceof HTMLSelectElement || target.isContentEditable;
+}
 
 export function App() {
   const [screen, setScreen] = useState<Screen>(loadCurrentScreen);
   const [session, setSession] = useState<ReviewSession | null>(null);
-  const [dark, setDark] = useState(false);
+  const [dark, setDark] = useState(loadDark);
+  const [loaded, setLoaded] = useState(false);
+  const [streak, setStreak] = useState(0);
+  const ratingInFlight = useRef(false);
   const [word, setWord] = useState<Word | null>(null);
   const [words, setWords] = useState<Word[]>([]);
   const [reviews, setReviews] = useState<Review[]>([]);
@@ -67,6 +84,9 @@ export function App() {
   const [keyBindings, setKeyBindings] = useState<Record<string, string>>(loadKeyBindings);
 
   useEffect(() => saveCurrentScreen(screen), [screen]);
+  useEffect(() => {
+    try { window.localStorage.setItem(DARK_KEY, dark ? "1" : "0"); } catch { /* optional */ }
+  }, [dark]);
   useEffect(() => saveActiveDictationLesson(dictationLesson), [dictationLesson]);
 
   useEffect(() => {
@@ -75,14 +95,20 @@ export function App() {
       setWords(catalogue);
       setReviews(await db.reviews.toArray());
       setDeckMemberships(await db.deckMemberships.toArray());
-      setWord((await db.words.get("snowball-n")) ?? catalogue[0] ?? null);
-    });
+      setWord(catalogue[0] ?? null);
+      await refreshStreak();
+    }).finally(() => setLoaded(true));
   }, []);
+
+  async function refreshStreak() {
+    try { setStreak(studyStreak(await reviewTimestamps())); } catch { setStreak(0); }
+  }
 
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
-      if (!session) return;
+      if (!session || !session.queue.length) return;
+      if (isTypingTarget(event.target)) return;
       if (matchesBinding(keyBindings["review.exit"], event)) {
         setDetail(null);
         setSession(null);
@@ -92,9 +118,8 @@ export function App() {
         setRevealed((value) => !value);
       }
       if (
-        (matchesBinding(keyBindings["review.examplePrevious"], event) ||
-          matchesBinding(keyBindings["review.exampleNext"], event)) &&
-        !(event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement)
+        matchesBinding(keyBindings["review.examplePrevious"], event) ||
+        matchesBinding(keyBindings["review.exampleNext"], event)
       ) {
         event.preventDefault();
         window.dispatchEvent(
@@ -106,7 +131,8 @@ export function App() {
         );
       }
       for (let i = 0; i < ratings.length; i += 1) {
-        if (revealed && matchesBinding(keyBindings[`review.rate${i + 1}`], event)) {
+        if (revealed && session.mode !== 'browse' && matchesBinding(keyBindings[`review.rate${i + 1}`], event)) {
+          event.preventDefault();
           void rate(ratings[i].id);
           break;
         }
@@ -133,18 +159,26 @@ export function App() {
   }
 
   async function rate(rating: Rating) {
-    if (!word) return;
-    await recordReview(word.id, rating);
-    setReviews(await db.reviews.toArray());
-    setRevealed(false);
-    setDetail(null);
-    if (!session) return;
-    const nextSession = advanceSession(session, word.id, rating);
-    setSession(nextSession);
-    const nextId = nextSession.queue[0];
-    if (!nextId) return;
-    const next = await db.words.get(nextId);
-    if (next) setWord(next);
+    if (!word || ratingInFlight.current) return;
+    // A fast double key press or double click must record only one review.
+    ratingInFlight.current = true;
+    try {
+      await recordReview(word.id, rating);
+      setReviews(await db.reviews.toArray());
+      setRevealed(false);
+      setDetail(null);
+      if (!session) return;
+      const nextSession = advanceSession(session, word.id, rating);
+      setSession(nextSession);
+      const nextId = nextSession.queue[0];
+      if (nextId) {
+        const next = await db.words.get(nextId);
+        if (next) setWord(next);
+      }
+      void refreshStreak();
+    } finally {
+      ratingInFlight.current = false;
+    }
   }
 
   async function advance() {
@@ -157,15 +191,16 @@ export function App() {
     if (next) setWord(next);
   }
 
-  const openWord = (selected: Word) => {
-    setSession(createReviewSession([selected.id], 'browse'));
+  const openWord = (selected: Word, mode: 'browse' | 'learn' = 'browse') => {
+    setSession(createReviewSession([selected.id], mode));
     setWord(selected);
     setRevealed(false);
     setDetail(null);
   };
-  const openReviewSession = () => {
+  const openReviewSession = (allowedWordIds?: string[]) => {
+    const allowed = allowedWordIds ? new Set(allowedWordIds) : null;
     const ids = reviews
-      .filter((review) => reviewStatus(review) === 'due')
+      .filter((review) => reviewStatus(review) === 'due' && (!allowed || allowed.has(review.wordId)))
       .sort((a, b) => a.dueAt - b.dueAt)
       .map((review) => review.wordId);
     const first = words.find((item) => item.id === ids[0]);
@@ -178,7 +213,10 @@ export function App() {
   const openNewSession = async (cefr?: string, allowedWordIds?: string[]) => {
     const studied = new Set(reviews.filter((review) => review.reps > 0).map((review) => review.wordId));
     const allowed = allowedWordIds ? new Set(allowedWordIds) : null;
-    const chosen = words.filter((item) => !studied.has(item.id) && (!cefr || item.cefr === cefr) && (!allowed || allowed.has(item.id))).slice(0, 10);
+    const chosen = words
+      .filter((item) => !studied.has(item.id) && (!cefr || item.cefr === cefr) && (!allowed || allowed.has(item.id)))
+      .sort((left, right) => (CEFR_RANK[left.cefr] ?? 9) - (CEFR_RANK[right.cefr] ?? 9) || left.lemma.localeCompare(right.lemma, 'en', { sensitivity: 'base' }))
+      .slice(0, 10);
     if (!chosen[0]) return;
     setSession(createReviewSession(chosen.map((item) => item.id), 'learn'));
     setWord(chosen[0]);
@@ -200,6 +238,8 @@ export function App() {
         setRevealed={setRevealed}
         session={session}
         currentReview={reviews.find((item) => item.wordId === word.id)}
+        keyBindings={keyBindings}
+        learnThisWord={() => setSession(createReviewSession([word.id], 'learn'))}
         rate={rate}
         speak={speak}
         detail={detail}
@@ -213,7 +253,7 @@ export function App() {
           }
         }}
         skip={() => void advance()}
-        exit={() => setSession(null)}
+        exit={() => { setSession(null); setRevealed(false); setDetail(null); }}
       />
     );
 
@@ -239,7 +279,7 @@ export function App() {
           );
           setDictationLesson(null);
           setScreen("catalogue");
-          openWord(selected);
+          openWord(selected, 'learn');
         }}
       />
     );
@@ -306,6 +346,12 @@ export function App() {
             ◐
           </button>
         </header>
+        {!loaded && (
+          <div className="loading-banner" role="status">
+            <span className="spinner" aria-hidden="true" />
+            Đang chuẩn bị kho từ… Lần mở đầu tiên có thể mất vài giây.
+          </div>
+        )}
         {screen === "catalogue" && (
           <Catalogue
             words={words}
@@ -318,7 +364,6 @@ export function App() {
             reviewNow={openReviewSession}
             learnNew={openNewSession}
             deckMemberships={deckMemberships}
-            onRefreshWords={refreshWords}
           />
         )}
         {screen === "home" && (
@@ -329,7 +374,7 @@ export function App() {
               <p>{nextReview ? `Từ tiếp theo đến hạn lúc ${new Date(nextReview.dueAt).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}.` : "Học một nhóm từ mới để bắt đầu lịch ôn FSRS."}</p>
               <button
                 className="solid-button"
-                onClick={openReviewSession}
+                onClick={() => openReviewSession()}
                 disabled={!availableReviews.length}
               >
                 Ôn ngay →
@@ -337,8 +382,8 @@ export function App() {
             </article>
             <article className="card mini-card">
               <span className="eyebrow">TIẾN ĐỘ</span>
-              <b>7 ngày</b>
-              <p>Chuỗi học hiện tại</p>
+              <b>{streak} ngày</b>
+              <p>{streak ? "Chuỗi ngày học liên tiếp" : "Ôn một thẻ hôm nay để bắt đầu chuỗi"}</p>
             </article>
           </section>
         )}
@@ -348,7 +393,7 @@ export function App() {
             <h2>Một buổi sáng mùa đông</h2>
             <p>
               Mùa đông, chúng tôi đã có một{" "}
-              <button onClick={() => word && openWord(word)}>snowball</button>{" "}
+              <button onClick={() => { const snowball = words.find((item) => item.lemma.toLowerCase() === "snowball"); if (snowball) openWord(snowball); }}>snowball</button>{" "}
               fight trong công viên.
             </p>
           </article>
@@ -371,10 +416,14 @@ export function App() {
               }}
             />
             <AiSettingsPanel />
-            <article className="card settings-card">
-              <h2>Dữ liệu trên thiết bị</h2>
-              <p>Tiến độ và cấu hình được lưu cục bộ trong trình duyệt.</p>
-            </article>
+            <BackupCard onRestored={() => window.location.reload()} />
+            {SHOW_DEV_TOOLS && (
+              <details className="card dev-tools">
+                <summary>Công cụ nội dung (chỉ khi chạy dev)</summary>
+                <CambridgeCrawlPanel onRefresh={refreshWords} />
+                <CambridgeEnrichmentPanel candidates={words} allWords={words} onRefresh={refreshWords} />
+              </details>
+            )}
           </div>
         )}
       </section>
@@ -390,6 +439,8 @@ function FlashcardSession({
   setRevealed,
   session,
   currentReview,
+  keyBindings,
+  learnThisWord,
   rate,
   speak,
   detail,
@@ -405,6 +456,8 @@ function FlashcardSession({
   setRevealed: (value: boolean) => void;
   session: ReviewSession;
   currentReview?: Review;
+  keyBindings: Record<string, string>;
+  learnThisWord: () => void;
   rate: (rating: Rating) => Promise<void>;
   speak: (lang: "en-GB" | "en-US") => void;
   detail: Detail;
@@ -414,8 +467,11 @@ function FlashcardSession({
   exit: () => void;
 }) {
   if (!session.queue.length) {
-    return <SessionSummary session={session} exit={exit} />;
+    return <SessionSummary session={session} dark={dark} exit={exit} />;
   }
+  const intervals = previewIntervals(currentReview);
+  const browsing = session.mode === 'browse';
+  const deckLabel = word.source === 'Oxford 3000' || word.id.startsWith('oxford-') ? 'Oxford 3000' : 'Từ bài nghe';
   const current = session.completed + 1;
   const progress = session.total ? Math.round((session.completed / session.total) * 100) : 0;
   return (
@@ -430,7 +486,7 @@ function FlashcardSession({
             ×
           </button>
           <div>
-            <b>Ôn thẻ · Oxford 3000</b>
+            <b>Ôn thẻ · {deckLabel}</b>
             <span>{session.mode === 'learn' ? 'Học từ mới' : session.mode === 'review' ? 'Ôn đến hạn' : 'Xem thẻ'} · Phiên tập trung</span>
           </div>
           <div className="session-progress">
@@ -455,7 +511,7 @@ function FlashcardSession({
                 <span className="pill pill-brand">
                   {word.cefr} · {word.pos}
                 </span>
-                <span className="muted">Oxford 3000</span>
+                <span className="muted">{deckLabel}</span>
               </div>
           <h1 className="word-title">{wordLabel(word.lemma, word.pos)}</h1>
               <div className="pronunciation">
@@ -470,7 +526,7 @@ function FlashcardSession({
                   <button onClick={() => speak("en-US")} aria-label="Nghe US" title="Nghe US">🔊</button>
                 </span>
               </div>
-              <div className="image-slot">
+              <div className={word.visualUrl ? "image-slot" : "image-slot is-empty"}>
                 {word.visualUrl ? <img src={word.visualUrl} alt={word.visualAlt || `Minh hoạ cho ${word.lemma}`} /> : <div><span>▧</span><b>Minh hoạ cho “{word.lemma}”</b><small>Thêm ảnh hoặc GIF để tạo gợi ý thị giác</small></div>}
               </div>
               <div className="card-back">
@@ -488,7 +544,6 @@ function FlashcardSession({
                 </div>
                 <ExampleCarousel word={word} />
                 <div className="card-actions">
-                  <span className="coming-soon" title="Đang chờ nguồn subtitle/video phù hợp">▶ Video dùng thực tế · Coming soon</span>
                   <button
                     onClick={() =>
                       setDetail(detail === "visual" ? null : "visual")
@@ -506,8 +561,14 @@ function FlashcardSession({
               </button>
             </article>
             {detail && <InlineDetail detail={detail} word={word} saveVisual={saveVisual} />}
-            {revealed && (
-              <>
+            {revealed && browsing && (
+              <div className="browse-note">
+                <span>Đang xem thẻ — không ảnh hưởng lịch ôn.</span>
+                <button className="outline-button" onClick={learnThisWord}>Học từ này →</button>
+              </div>
+            )}
+            {revealed && !browsing && (
+              <div className="rating-dock">
                 <div className="rating-grid">
                   {ratings.map((rating, index) => (
                     <button
@@ -516,18 +577,15 @@ function FlashcardSession({
                       onClick={() => void rate(rating.id)}
                     >
                       <b>{rating.label}</b>
-                      <span>{rating.interval}</span>
-                      <kbd>{index + 1}</kbd>
+                      <span>~{formatInterval(intervals[rating.id])}</span>
+                      <kbd>{displayBinding(keyBindings[`review.rate${index + 1}`])}</kbd>
                     </button>
                   ))}
                 </div>
                 <div className="key-hint">
-                  <kbd>1</kbd>
-                  <kbd>2</kbd>
-                  <kbd>3</kbd>
-                  <kbd>4</kbd> để đánh giá · <kbd>Space</kbd> lật thẻ
+                  {[1, 2, 3, 4].map((index) => <kbd key={index}>{displayBinding(keyBindings[`review.rate${index}`])}</kbd>)} để đánh giá · <kbd>{displayBinding(keyBindings["review.reveal"])}</kbd> lật thẻ
                 </div>
-              </>
+              </div>
             )}
           </div>
           <SessionStats session={session} review={currentReview} />
@@ -639,9 +697,6 @@ function SessionStats({ session, review }: { session: ReviewSession; review?: Re
             <dd>{review?.fsrs?.difficulty ? `${review.fsrs.difficulty.toFixed(1)} / 10` : '—'}</dd>
           </div>
         </dl>
-        <div className="thin-bar">
-          <i />
-        </div>
       </section>
       <section className="streak-note">
         ♨{" "}
@@ -653,15 +708,23 @@ function SessionStats({ session, review }: { session: ReviewSession; review?: Re
   );
 }
 
-function SessionSummary({ session, exit }: { session: ReviewSession; exit: () => void }) {
-  const elapsed = Math.max(1, Math.round((Date.now() - session.startedAt) / 60_000));
+function formatElapsed(ms: number): string {
+  const seconds = Math.max(1, Math.round(ms / 1000));
+  if (seconds < 60) return `${seconds} giây`;
+  const minutes = Math.floor(seconds / 60);
+  const rest = seconds % 60;
+  return rest ? `${minutes} phút ${rest} giây` : `${minutes} phút`;
+}
+
+function SessionSummary({ session, dark, exit }: { session: ReviewSession; dark: boolean; exit: () => void }) {
+  const elapsed = formatElapsed(Date.now() - session.startedAt);
   return (
-    <main className="study-app">
+    <main className={dark ? "study-app dark" : "study-app"}>
       <section className="session-summary card">
         <span className="eyebrow">HOÀN THÀNH PHIÊN</span>
         <h1>Đã xử lý {session.completed} thẻ</h1>
-        <p>{session.again} lần chọn Lại · {session.skipped} thẻ bỏ qua · {elapsed} phút.</p>
-        <button className="solid-button" onClick={exit}>Về kho từ</button>
+        <p>{session.again} lần chọn Lại · {session.skipped} thẻ bỏ qua · {elapsed}.</p>
+        <button className="solid-button" onClick={exit} autoFocus>Xong</button>
       </section>
     </main>
   );
@@ -678,7 +741,6 @@ function Catalogue({
   reviewNow,
   learnNew,
   deckMemberships,
-  onRefreshWords,
 }: {
   words: Word[];
   query: string;
@@ -687,10 +749,9 @@ function Catalogue({
   setLevel: (value: string) => void;
   select: (word: Word) => void;
   reviews: Review[];
-  reviewNow: () => void;
+  reviewNow: (allowedWordIds?: string[]) => void;
   learnNew: (cefr?: string, allowedWordIds?: string[]) => Promise<void>;
   deckMemberships: DeckMembership[];
-  onRefreshWords: () => Promise<void>,
 }) {
   const [page, setPage] = useState(0);
   const [status, setStatus] = useState("all");
@@ -704,10 +765,6 @@ function Catalogue({
   const deckWords = useMemo(
     () => words.filter((word) => deckWordIds.has(word.id)),
     [deckWordIds, words],
-  );
-  const levelCandidates = useMemo(
-    () => deckWords.filter((word) => level === "All" || word.cefr === level),
-    [deckWords, level],
   );
   const reviewByWord = new Map(reviews.map((review) => [review.wordId, review]));
   const statusFor = (word: Word) => {
@@ -728,9 +785,9 @@ function Catalogue({
   useEffect(() => setPage(0), [query, level, status, deckId]);
   const pages = Math.max(1, Math.ceil(found.length / size));
   const visible = found.slice(page * size, (page + 1) * size);
-  const due = reviews.filter((review) => reviewStatus(review, now) === 'due').length;
+  const due = reviews.filter((review) => deckWordIds.has(review.wordId) && reviewStatus(review, now) === 'due').length;
   const newCount = deckWords.filter((word) => statusFor(word) === 'new' && (level === "All" || word.cefr === level)).length;
-  const nextReview = reviews.filter((review) => review.reps > 0 && review.dueAt > now).sort((a, b) => a.dueAt - b.dueAt)[0];
+  const nextReview = reviews.filter((review) => deckWordIds.has(review.wordId) && review.reps > 0 && review.dueAt > now).sort((a, b) => a.dueAt - b.dueAt)[0];
   return (
     <>
       <section className="deck-switcher" aria-label="Bộ từ">
@@ -765,7 +822,7 @@ function Catalogue({
           <span className="eyebrow">ÔN NGAY</span>
           <h2>{due ? `${due} từ sẵn sàng` : "Không có từ đến hạn"}</h2>
           <p>{nextReview ? `Từ tiếp theo: ${new Date(nextReview.dueAt).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}.` : "Khi một từ đến hạn, nó sẽ xuất hiện ở đây."}</p>
-          <button className="solid-button" disabled={!due} onClick={reviewNow}>Ôn ngay →</button>
+          <button className="solid-button" disabled={!due} onClick={() => reviewNow([...deckWordIds])}>Ôn ngay →</button>
         </article>
         <article className="study-inbox new-inbox">
           <span className="eyebrow">HỌC MỚI</span>
@@ -813,12 +870,6 @@ function Catalogue({
           {[['all', 'Tất cả'], ['new', 'Chưa học'], ['learning', 'Đang học'], ['due', 'Ôn ngay'], ['scheduled', 'Đã lên lịch']].map(([id, label]) => <button className={status === id ? "active" : ""} key={id} onClick={() => setStatus(id)}>{label}</button>)}
         </div>
       </section>
-      <CambridgeCrawlPanel onRefresh={onRefreshWords} />
-      <CambridgeEnrichmentPanel
-        candidates={levelCandidates}
-        allWords={words}
-        onRefresh={onRefreshWords}
-      />
       <section className="catalogue-list card">
         <div className="catalogue-list-head">
           <span>{found.length.toLocaleString("vi-VN")} kết quả</span>
@@ -864,5 +915,58 @@ function Catalogue({
         </footer>
       </section>
     </>
+  );
+}
+
+function BackupCard({ onRestored }: { onRestored: () => void }) {
+  const [message, setMessage] = useState('');
+  const [busy, setBusy] = useState(false);
+  const download = async () => {
+    setBusy(true);
+    try {
+      const backup = await exportBackup();
+      const blob = new Blob([JSON.stringify(backup)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `vocab-study-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      link.click();
+      URL.revokeObjectURL(url);
+      setMessage(`Đã xuất ${backup.reviews.length} lịch ôn và ${backup.words.length} mục từ.`);
+    } catch (reason) {
+      setMessage(reason instanceof Error ? reason.message : 'Không thể xuất dữ liệu.');
+    } finally {
+      setBusy(false);
+    }
+  };
+  const restore = async (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    event.target.value = '';
+    if (!file) return;
+    if (!window.confirm('Khôi phục sẽ thay toàn bộ tiến độ hiện tại bằng dữ liệu trong file. Tiếp tục?')) return;
+    setBusy(true);
+    try {
+      await importBackup(parseBackup(JSON.parse(await file.text())));
+      setMessage('Đã khôi phục dữ liệu. Đang tải lại…');
+      onRestored();
+    } catch (reason) {
+      setMessage(reason instanceof Error ? reason.message : 'File sao lưu không hợp lệ.');
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <article className="card settings-card backup-card">
+      <h2>Dữ liệu trên thiết bị</h2>
+      <p>Tiến độ và cấu hình được lưu cục bộ trong trình duyệt. Xuất file định kỳ để không mất tiến độ khi xoá dữ liệu trình duyệt hoặc đổi máy.</p>
+      <div className="backup-actions">
+        <button className="solid-button" disabled={busy} onClick={() => void download()}>Xuất dữ liệu</button>
+        <label className={busy ? "outline-button is-disabled" : "outline-button"}>
+          Khôi phục từ file
+          <input type="file" accept="application/json,.json" disabled={busy} onChange={(event) => void restore(event)} hidden />
+        </label>
+      </div>
+      {message && <small role="status">{message}</small>}
+    </article>
   );
 }

@@ -73,8 +73,9 @@ export function DictationTrainer({
     () => keyBindings ?? loadKeyBindings(),
     [keyBindings],
   );
+  const [savedProgress] = useState(() => loadDictationProgress(lesson));
   const [session, setSession] = useState(() => {
-    const saved = loadDictationProgress(lesson);
+    const saved = savedProgress;
     if (
       saved &&
       saved.segmentIndex >= 0 &&
@@ -90,7 +91,7 @@ export function DictationTrainer({
     return createDictationSession(lesson.segments.length);
   });
   const [settings, setSettings] = useState<DictationSettings>(defaultSettings);
-  const [order, setOrder] = useState<number[] | null>(null);
+  const [order, setOrder] = useState<number[] | null>(() => savedProgress?.order ?? null);
   const [practiceMode, setPracticeMode] = useState<PracticeMode>("sentence");
   const [answer, setAnswer] = useState("");
   const [slotAnswer, setSlotAnswer] = useState<string[]>([]);
@@ -240,8 +241,8 @@ export function DictationTrainer({
   );
 
   useEffect(() => {
-    saveDictationProgress(lesson, session);
-  }, [lesson, session]);
+    saveDictationProgress(lesson, order ? { ...session, order } : session);
+  }, [lesson, session, order]);
 
   const focusAttemptInput = () => {
     if (answerLocked) return;
@@ -590,6 +591,11 @@ export function DictationTrainer({
         ),
       );
     } else {
+      // Stay on the sentence being practised instead of jumping to the same position in natural order.
+      if (order) {
+        const current = order[session.segmentIndex];
+        setSession((value) => ({ ...value, segmentIndex: current }));
+      }
       setOrder(null);
     }
   };
@@ -695,7 +701,7 @@ export function DictationTrainer({
             {session.segmentIndex + 1} / {lesson.segments.length}
           </span>
           <span className="pill dictation-source-pill">
-            {lesson.title} · segment {session.segmentIndex + 1}
+            {lesson.title} · câu {session.segmentIndex + 1}
           </span>
           <div className="seg dictation-order">
             <button
@@ -1389,7 +1395,7 @@ export function DictationTrainer({
                       className="quiet-button"
                       onClick={() => setRevealed(true)}
                     >
-                      Bỏ qua segment này
+                      Xem đáp án
                     </button>
                   )}
                   <span className="keyboard-hint">
@@ -1409,7 +1415,7 @@ export function DictationTrainer({
                 >
                   <div className="result-summary">
                     <div className="score-ring"><span>{checked?.correct ? "100%" : "—"}</span></div>
-                    <div><h2>{checked?.correct ? "Chính xác!" : revealed && !checked ? "Đã hiện đáp án" : "Gần đúng — còn lỗi"}</h2><p>{checked?.correct ? "Câu khớp hoàn toàn với phụ đề." : checked ? `Thiếu ${checked.missing.length} từ · thừa ${checked.unexpected.length} từ` : "Đọc lại câu trước khi chuyển sang segment tiếp theo."}</p></div>
+                    <div><h2>{checked?.correct ? "Chính xác!" : revealed && !checked ? "Đã hiện đáp án" : "Gần đúng — còn lỗi"}</h2><p>{checked?.correct ? "Câu khớp hoàn toàn với phụ đề." : checked ? `Thiếu ${checked.missing.length} từ · thừa ${checked.unexpected.length} từ` : "Đọc lại câu trước khi chuyển sang câu tiếp theo."}</p></div>
                   </div>
                   {(revealed || checked?.correct) && (
                     <>
@@ -1694,13 +1700,6 @@ export function DictationTrainer({
                       </div>
                     </div>
                   )}
-                </div>
-                <div className="translation-coming-soon" title="Sẽ hỗ trợ endpoint OpenAI-compatible ở phiên bản sau">
-                  <span aria-hidden="true">✦</span>
-                  <div>
-                    <b>Tự động bằng OpenAI-compatible</b>
-                    <small>Coming soon</small>
-                  </div>
                 </div>
                 </>}
               </article>

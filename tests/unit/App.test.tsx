@@ -58,6 +58,7 @@ vi.mock("../../src/repositories/db", () => ({
 vi.mock("../../src/features/review/reviewRepository", () => ({
   recordReview: reviewMocks.record,
   saveVisual: reviewMocks.saveVisual,
+  reviewTimestamps: vi.fn(async () => []),
 }));
 
 vi.mock("../../src/repositories/keybindingRepository", () => ({
@@ -176,5 +177,48 @@ describe("App review keybindings", () => {
       expect(screen.queryByText("Ôn thẻ · Oxford 3000")).not.toBeInTheDocument(),
     );
     expect(screen.getByRole("button", { name: /Ôn ngay/ })).toBeInTheDocument();
+  });
+
+  it("does not trigger review shortcuts while typing in a field", async () => {
+    bindingMocks.load.mockReturnValue(defaultKeyBindings());
+    const { container } = render(<App />);
+    fireEvent.click(await screen.findByRole("button", { name: /Ôn ngay/ }));
+    await screen.findByText("Ôn thẻ · Oxford 3000");
+    const flashcard = container.querySelector(".flashcard") as HTMLElement;
+    press({ key: " " });
+    fireEvent.click(screen.getByRole("button", { name: "+ Thêm ảnh/GIF" }));
+    const search = screen.getByLabelText("Tìm ảnh trên web");
+
+    const space = fireEvent.keyDown(search, { key: " " });
+    fireEvent.keyDown(search, { key: "3" });
+    fireEvent.keyDown(search, { key: "Escape" });
+
+    expect(space).toBe(true);
+    expect(flashcard).toHaveClass("is-flipped");
+    expect(reviewMocks.record).not.toHaveBeenCalled();
+    expect(screen.getByText("Ôn thẻ · Oxford 3000")).toBeInTheDocument();
+  });
+
+  it("records a single review when the rating key is pressed twice quickly", async () => {
+    bindingMocks.load.mockReturnValue(defaultKeyBindings());
+    await startReview();
+    press({ key: " " });
+    press({ key: "3" });
+    press({ key: "3" });
+    await waitFor(() => expect(reviewMocks.record).toHaveBeenCalledTimes(1));
+  });
+
+  it("opens snowball from the reading screen in browse mode without ratings", async () => {
+    bindingMocks.load.mockReturnValue(defaultKeyBindings());
+    render(<App />);
+    fireEvent.click(await screen.findByRole("button", { name: /Đọc/ }));
+    fireEvent.click(await screen.findByRole("button", { name: "snowball" }));
+    expect(await screen.findByRole("heading", { name: /snowball/ })).toBeInTheDocument();
+    await screen.findByText(/Xem thẻ/);
+    press({ key: " " });
+    press({ key: "3" });
+    expect(screen.queryByRole("button", { name: /Được/ })).not.toBeInTheDocument();
+    expect(screen.getByText(/không ảnh hưởng lịch ôn/)).toBeInTheDocument();
+    expect(reviewMocks.record).not.toHaveBeenCalled();
   });
 });

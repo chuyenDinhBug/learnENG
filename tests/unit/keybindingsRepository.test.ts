@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { defaultKeyBindings } from "../../src/domain/keybindings";
+import { DEFAULT_REPLAY_BINDING, defaultKeyBindings } from "../../src/domain/keybindings";
 import {
   loadKeyBindings,
   saveKeyBindings,
@@ -46,7 +46,7 @@ describe("keybindingRepository", () => {
       storage,
     );
     const loaded = loadKeyBindings(storage);
-    expect(loaded["dictation.replaySegment"]).toBe("Meta+r");
+    expect(loaded["dictation.replaySegment"]).toBe(DEFAULT_REPLAY_BINDING);
     expect(loaded["ghost.action"]).toBeUndefined();
   });
 
@@ -57,5 +57,13 @@ describe("keybindingRepository", () => {
       removeItem: () => undefined,
     };
     expect(loadKeyBindings(storage)).toEqual(defaultKeyBindings());
+  });
+});
+
+describe("retired default bindings", () => {
+  it("replaces the old Cmd+R replay default with the new default", () => {
+    const store = new Map<string, string>([["vocab-study:keybindings", JSON.stringify({ "dictation.replaySegment": "Meta+r" })]]);
+    const loaded = loadKeyBindings({ getItem: (key: string) => store.get(key) ?? null });
+    expect(loaded["dictation.replaySegment"]).toBe(DEFAULT_REPLAY_BINDING);
   });
 });

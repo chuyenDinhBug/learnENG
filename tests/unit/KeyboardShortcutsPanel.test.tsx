@@ -11,7 +11,7 @@ describe("KeyboardShortcutsPanel", () => {
     const onChange = vi.fn();
     render(<KeyboardShortcutsPanel bindings={bindings} onChange={onChange} />);
     fireEvent.click(
-      screen.getByRole("button", { name: "Gán phím Kiểm tra / sang segment kế tiếp" }),
+      screen.getByRole("button", { name: "Gán phím Kiểm tra / sang câu kế tiếp" }),
     );
     fireEvent.keyDown(document, { key: "q", altKey: true });
     expect(onChange).toHaveBeenCalledWith({ ...bindings, "dictation.proceed": "Alt+q" });
@@ -22,7 +22,7 @@ describe("KeyboardShortcutsPanel", () => {
     const onChange = vi.fn();
     render(<KeyboardShortcutsPanel bindings={bindings} onChange={onChange} />);
     fireEvent.click(
-      screen.getByRole("button", { name: "Gán phím Kiểm tra / sang segment kế tiếp" }),
+      screen.getByRole("button", { name: "Gán phím Kiểm tra / sang câu kế tiếp" }),
     );
     fireEvent.keyDown(document, { key: "x", altKey: true });
     expect(onChange).not.toHaveBeenCalled();
@@ -34,7 +34,7 @@ describe("KeyboardShortcutsPanel", () => {
     const onChange = vi.fn();
     render(<KeyboardShortcutsPanel bindings={bindings} onChange={onChange} />);
     fireEvent.click(
-      screen.getByRole("button", { name: "Gán phím Kiểm tra / sang segment kế tiếp" }),
+      screen.getByRole("button", { name: "Gán phím Kiểm tra / sang câu kế tiếp" }),
     );
     fireEvent.keyDown(document, { key: "x", altKey: true });
     expect(onChange).toHaveBeenCalledWith({ ...bindings, "dictation.proceed": "Alt+x" });
@@ -45,7 +45,7 @@ describe("KeyboardShortcutsPanel", () => {
     const onChange = vi.fn();
     render(<KeyboardShortcutsPanel bindings={bindings} onChange={onChange} />);
     fireEvent.click(
-      screen.getByRole("button", { name: "Gán phím Kiểm tra / sang segment kế tiếp" }),
+      screen.getByRole("button", { name: "Gán phím Kiểm tra / sang câu kế tiếp" }),
     );
     fireEvent.keyDown(document, { key: "q" });
     expect(onChange).not.toHaveBeenCalled();
@@ -67,7 +67,7 @@ describe("KeyboardShortcutsPanel", () => {
     const onChange = vi.fn();
     render(<KeyboardShortcutsPanel bindings={defaultKeyBindings()} onChange={onChange} />);
     fireEvent.click(
-      screen.getByRole("button", { name: "Gán phím Kiểm tra / sang segment kế tiếp" }),
+      screen.getByRole("button", { name: "Gán phím Kiểm tra / sang câu kế tiếp" }),
     );
     fireEvent.keyDown(document, { key: "Escape" });
     expect(onChange).not.toHaveBeenCalled();
@@ -78,7 +78,7 @@ describe("KeyboardShortcutsPanel", () => {
     const onChange = vi.fn();
     render(<KeyboardShortcutsPanel bindings={bindings} onChange={onChange} />);
     fireEvent.click(
-      screen.getByRole("button", { name: "Đặt lại Kiểm tra / sang segment kế tiếp" }),
+      screen.getByRole("button", { name: "Đặt lại Kiểm tra / sang câu kế tiếp" }),
     );
     expect(onChange).toHaveBeenCalledWith({ ...bindings, "dictation.proceed": "Enter" });
   });

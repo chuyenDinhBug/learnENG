@@ -2,6 +2,7 @@ import {
   KEYBINDING_ACTIONS,
   defaultKeyBindings,
   normalizeBinding,
+  RETIRED_DEFAULT_BINDINGS,
 } from "../domain/keybindings";
 
 const KEYBINDINGS_STORAGE_KEY = "vocab-study:keybindings";
@@ -21,6 +22,7 @@ export function loadKeyBindings(
       if (!KEYBINDING_ACTIONS.some((action) => action.id === id)) continue;
       const normalized = normalizeBinding(value);
       if (!normalized) continue;
+      if (RETIRED_DEFAULT_BINDINGS[id] === normalized) continue;
       result[id] = normalized;
     }
     return result;
