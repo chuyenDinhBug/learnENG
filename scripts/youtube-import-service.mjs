@@ -96,6 +96,23 @@ const isSpeech = (text) =>
 // [Music], [Applause] and music notes are annotations, never speech; drop them from segments that also contain real words.
 const stripCues = (text) => text.replace(/\[[^\]]*\]/g, ' ').replace(/[♪♫]+/g, ' ').replace(/\s+/g, ' ').trim();
 
+// YouTube reports the duration in whole seconds and caption tracks often run past the real end of the video, so the last
+// segments can sit outside it. Keep what can actually be played: cut a segment that overruns and drop one that starts
+// at (or too close to) the end, instead of rejecting the whole import.
+const MIN_SEGMENT_SECONDS = 0.3;
+export function clampSegmentsToDuration(segments, durationSeconds) {
+  const kept = [];
+  for (const segment of segments) {
+    if (segment.endSeconds <= durationSeconds) {
+      kept.push(segment);
+      continue;
+    }
+    if (durationSeconds - segment.startSeconds < MIN_SEGMENT_SECONDS) continue;
+    kept.push({ ...segment, endSeconds: durationSeconds });
+  }
+  return kept;
+}
+
 function normalizeSegments(rawSegments) {
   const segments = rawSegments
     .filter((segment) => typeof segment?.text === 'string' && isSpeech(segment.text))
@@ -206,7 +223,8 @@ export async function importYoutubeUrl(value, dependencies = {}) {
     } else {
       rawSegments = segmentWordTimedVtt(vtt);
     }
-    const segments = normalizeSegments(rawSegments);
+    const segments = clampSegmentsToDuration(normalizeSegments(rawSegments), durationSeconds);
+    if (!segments.length) throw importError('INVALID_CAPTIONS', 'Phụ đề tiếng Anh nằm ngoài thời lượng video.');
     const title = typeof metadata.title === 'string' && metadata.title.trim()
       ? metadata.title.trim()
       : 'Bài nghe YouTube';

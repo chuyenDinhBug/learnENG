@@ -37,6 +37,7 @@ import { dictionaryAudioUrl } from "../../domain/dictionaryAudio";
 import {
   dictationPositionalWordDiff,
   dictationWordDiff,
+  groupComparisonCells,
 } from "../../domain/dictationWordDiff";
 import { matchesBinding, displayBinding } from "../../domain/keybindings";
 import { loadKeyBindings } from "../../repositories/keybindingRepository";
@@ -345,6 +346,8 @@ export function DictationTrainer({
     settings.ignorePunctuation,
     settings.mode,
     answerLocked,
+    checked,
+    revealed,
   ]);
 
   const playerCommand = (func: string, args: unknown[] = []) =>
@@ -512,6 +515,11 @@ export function DictationTrainer({
     resetAttempt();
     replaySegment();
   };
+  // Back from the answer to the typing card with what was typed still in it.
+  const retryTyping = () => {
+    setChecked(null);
+    setRevealed(false);
+  };
   // Quick fixes to the current sentence's subtitle (see SegmentEditor). Stored beside the lesson, never in it.
   const editing = editingSegmentId === segment.id;
   const originalSegment = baseLesson.segments[segmentIndex];
@@ -551,9 +559,16 @@ export function DictationTrainer({
         linkNeighbours,
       ),
     );
+  // Fixing the text clears the typed attempt (its words no longer line up), but a learner who was looking at the answer
+  // keeps looking at it: the answer card stays open and now shows the corrected sentence.
+  const restartAttemptKeepingAnswer = () => {
+    const keepAnswer = revealed || Boolean(checked);
+    resetAttempt();
+    if (keepAnswer) setRevealed(true);
+  };
   const saveSegmentText = (text: string) => {
     commitSegmentEdit({ text, startSeconds: segment.startSeconds, endSeconds: segment.endSeconds });
-    resetAttempt();
+    restartAttemptKeepingAnswer();
   };
   const resetSegmentEdit = () => {
     // Give back a boundary that was dragged along with this sentence, but only where it still touches it.
@@ -564,7 +579,7 @@ export function DictationTrainer({
     if (linkNeighbours && after && Math.abs(after.startSeconds - segment.endSeconds) < 0.011)
       commitTimingAt(segmentIndex + 1, { startSeconds: baseLesson.segments[segmentIndex + 1].startSeconds });
     setLessonEdits(saveSegmentEdit(baseLesson.id, originalSegment.id, {}));
-    resetAttempt();
+    restartAttemptKeepingAnswer();
   };
   const segmentEditor = editing ? (
     <SegmentEditor
@@ -890,6 +905,11 @@ export function DictationTrainer({
       if (selectedWord || editing) return;
       event.preventDefault();
       event.stopPropagation();
+      // A wrong answer shows the answer first; only the next Enter moves on, so it is never skipped unseen.
+      if (checked && !checked.correct && !revealed) {
+        setRevealed(true);
+        return;
+      }
       continueLessonRef.current(!checked?.correct);
     };
     document.addEventListener("keydown", advanceOnEnter, true);
@@ -1085,6 +1105,8 @@ export function DictationTrainer({
                   </button>
                 </div>
               </article>
+              {/* The typing card and the answer card take turns in the same place, so nothing needs scrolling. */}
+              {!(checked || revealed) && (
               <article className="card dictation-attempt-card">
                 <div className="practice-head">
                   <span className="label">
@@ -1725,6 +1747,7 @@ export function DictationTrainer({
                 </div>
                 {!checked && !revealed && segmentEditor}
               </article>
+              )}
               {(checked || revealed) && (
                 <article
                   className={
@@ -1745,30 +1768,41 @@ export function DictationTrainer({
                       </span>
                       {practiceMode === "sentence" ? (
                         <div className="comparison-text dictation-word-comparison">
-                          {(checked
-                            ? positionalAttemptSlots
-                              ? dictationPositionalWordDiff(
-                                  positionalAttemptSlots,
-                                  segment.text,
-                                )
-                              : dictationWordDiff(attempt, segment.text)
-                            : (segment.text.match(/[A-Za-z]+(?:'[A-Za-z]+)?/g) ?? []).map(
-                                (value) => ({ kind: "correct" as const, value }),
-                              )
-                          ).map((part, index) => (
-                            <button
-                              type="button"
-                              className={`comparison-word is-${part.kind}${showGloss && glosses[part.value.toLowerCase()] ? " has-gloss" : ""}`}
-                              aria-label={showGloss && glosses[part.value.toLowerCase()] ? glossLabel(part.value, glosses[part.value.toLowerCase()]!) : undefined}
-                              data-pos={showGloss ? glosses[part.value.toLowerCase()]?.posKey || undefined : undefined}
-                              key={`${part.kind}-${part.value}-${index}`}
-                              onClick={() => void openWordLookup(part.value)}
-                            >
-                              {showGloss && glosses[part.value.toLowerCase()] ? (
-                                <WordGlossBody value={part.value} gloss={glosses[part.value.toLowerCase()]!} />
-                              ) : part.value}
-                            </button>
-                          ))}
+                          {groupComparisonCells(
+                            checked
+                              ? positionalAttemptSlots
+                                ? dictationPositionalWordDiff(
+                                    positionalAttemptSlots,
+                                    segment.text,
+                                  )
+                                : dictationWordDiff(attempt, segment.text)
+                              : (segment.text.match(/[A-Za-z]+(?:'[A-Za-z]+)?/g) ?? []).map(
+                                  (value) => ({ kind: "correct" as const, value }),
+                                ),
+                          ).map((cell, index) => {
+                            // Part of speech colours the word chip; how the learner did is a separate line above it.
+                            const gloss = showGloss && cell.kind !== "unexpected" ? glosses[cell.value.toLowerCase()] : undefined;
+                            return (
+                              <span className={`comparison-cell is-${cell.kind}`} key={`${cell.kind}-${cell.value}-${index}`}>
+                                {cell.kind === "missing" && <small className="comparison-note">thiếu</small>}
+                                {cell.kind === "unexpected" && <small className="comparison-note">thừa</small>}
+                                {cell.kind === "correction" && (
+                                  <small className="comparison-note">
+                                    gõ: <s>{cell.typed}</s>
+                                  </small>
+                                )}
+                                <button
+                                  type="button"
+                                  className={`comparison-word is-${cell.kind}${gloss ? " has-gloss" : ""}`}
+                                  aria-label={gloss ? glossLabel(cell.value, gloss) : undefined}
+                                  data-pos={gloss?.posKey || undefined}
+                                  onClick={() => void openWordLookup(cell.value)}
+                                >
+                                  {gloss ? <WordGlossBody value={cell.value} gloss={gloss} /> : cell.value}
+                                </button>
+                              </span>
+                            );
+                          })}
                           <span aria-hidden="true">
                             {segment.text.match(/[^A-Za-z']+$/)?.[0] ?? ""}
                           </span>
@@ -1818,6 +1852,11 @@ export function DictationTrainer({
                     >
                       Nghe lại
                     </button>
+                    {!checked?.correct && (
+                      <button className="outline-button" onClick={retryTyping}>
+                        ↺ Gõ lại
+                      </button>
+                    )}
                     {editToggle}
                     {checked && !checked.correct && (
                       <>

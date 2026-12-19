@@ -3,6 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
+  clampSegmentsToDuration,
   importYoutubeUrl,
   parseYoutubeUrl,
   selectEnglishCaption,
@@ -295,5 +296,23 @@ describe('YouTube import orchestration', () => {
     } finally {
       await rm(requestDirectory, { recursive: true, force: true });
     }
+  });
+});
+
+describe('clampSegmentsToDuration', () => {
+  const seg = (id: string, startSeconds: number, endSeconds: number) => ({ id, startSeconds, endSeconds, text: id });
+
+  it('keeps segments inside the video untouched', () => {
+    const segments = [seg('a', 0, 2), seg('b', 2, 5)];
+    expect(clampSegmentsToDuration(segments, 5)).toEqual(segments);
+  });
+
+  it('cuts a segment that runs past the end and drops ones that start at or after it', () => {
+    const result = clampSegmentsToDuration([seg('a', 0, 2), seg('b', 2, 6.4), seg('c', 6.4, 9), seg('d', 9.9, 12)], 6);
+    expect(result.map((s) => [s.id, s.endSeconds])).toEqual([['a', 2], ['b', 6]]);
+  });
+
+  it('drops a sliver shorter than the minimum length instead of keeping a near-empty segment', () => {
+    expect(clampSegmentsToDuration([seg('a', 0, 2), seg('b', 5.9, 7)], 6).map((s) => s.id)).toEqual(['a']);
   });
 });

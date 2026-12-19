@@ -121,11 +121,19 @@ export function SegmentEditor({
         )}
       </div>
       <div className="segment-editor-hint">
-        Chữ sai thì sửa trong ô. Chữ thuộc câu trước hoặc câu sau lọt vào đoạn nghe thì dịch mốc thời gian cho đoạn nghe khớp với đúng câu đang gõ.
+        Chữ sai thì sửa trong ô rồi bấm "Lưu và đóng". Chữ thuộc câu trước hoặc câu sau lọt vào đoạn nghe thì kéo mốc thời gian, mốc giờ được lưu ngay khi bạn kéo.
       </div>
       <div className="segment-editor-actions">
-        <button type="button" className="solid-button" disabled={!changed || empty} onClick={() => onSaveText(draft.trim())}>
-          Lưu chữ
+        <button
+          type="button"
+          className="solid-button"
+          disabled={changed && empty}
+          onClick={() => {
+            if (changed) onSaveText(draft.trim());
+            onClose();
+          }}
+        >
+          Lưu và đóng
         </button>
         <button type="button" className="outline-button" onClick={onPreview}>
           Nghe thử
@@ -136,7 +144,7 @@ export function SegmentEditor({
           </button>
         )}
         <button type="button" className="text-button" onClick={onClose}>
-          Đóng
+          Hủy chữ đang sửa
         </button>
       </div>
     </section>

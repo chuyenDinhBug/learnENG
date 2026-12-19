@@ -103,3 +103,30 @@ export function dictationPositionalWordDiff(
 
   return result;
 }
+
+export type DictationComparisonCell = {
+  kind: DictationWordDiffPart['kind'];
+  /** The expected word for correct, missing and correction cells; the typed word for an extra (unexpected) cell. */
+  value: string;
+  /** For a correction, what the learner typed in place of `value`. */
+  typed?: string;
+};
+
+/**
+ * Turns the flat diff into one cell per expected word for display: a wrong word the learner typed is attached to the
+ * word it should have been, so it can be shown beside that word instead of as a separate stray chip.
+ */
+export function groupComparisonCells(parts: DictationWordDiffPart[]): DictationComparisonCell[] {
+  const cells: DictationComparisonCell[] = [];
+  for (let index = 0; index < parts.length; index += 1) {
+    const part = parts[index];
+    const following = parts[index + 1];
+    if (part.kind === 'unexpected' && following?.kind === 'correction') {
+      cells.push({ kind: 'correction', value: following.value, typed: part.value });
+      index += 1;
+    } else {
+      cells.push({ kind: part.kind, value: part.value });
+    }
+  }
+  return cells;
+}

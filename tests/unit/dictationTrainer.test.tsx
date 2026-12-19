@@ -556,10 +556,10 @@ describe("DictationTrainer", () => {
     const comparison = Array.from(
       container.querySelectorAll<HTMLButtonElement>(".comparison-word"),
     );
-    expect(comparison[0]).toHaveTextContent("a");
-    expect(comparison[0]).toHaveClass("is-unexpected");
-    expect(comparison[1]).toHaveTextContent("Its");
-    expect(comparison[1]).toHaveClass("is-correction");
+    // The wrong word typed in slot 1 sits in a note above the word it should have been, not as its own chip.
+    expect(comparison[0]).toHaveTextContent("Its");
+    expect(comparison[0]).toHaveClass("is-correction");
+    expect(comparison[0].closest(".comparison-cell")).toHaveTextContent("gõ: a");
     expect(
       comparison.some(
         (word) => word.textContent === "a" && word.classList.contains("is-missing"),
@@ -649,7 +649,7 @@ describe("DictationTrainer", () => {
     expect(screen.queryByText("Chính xác!")).toBeNull();
   });
 
-  it("advances with a second Enter after an incorrect check", async () => {
+  it("shows the answer with the second Enter after an incorrect check, then advances with the third", async () => {
     render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
     fireEvent.click(screen.getByRole("button", { name: "Tự do" }));
     fireEvent.change(screen.getByLabelText("Câu bạn nghe được"), {
@@ -659,6 +659,12 @@ describe("DictationTrainer", () => {
       key: "Enter",
     });
     expect(await screen.findByText(/Gần đúng/)).toBeInTheDocument();
+    expect(document.querySelector(".dictation-word-comparison")).toBeNull();
+
+    fireEvent.keyDown(document, { key: "Enter" });
+    await waitFor(() => expect(document.querySelector(".dictation-word-comparison")).not.toBeNull());
+    expect(screen.getByText("1 / 2")).toBeInTheDocument();
+
     fireEvent.keyDown(document, { key: "Enter" });
     expect(screen.getByText("2 / 2")).toBeInTheDocument();
   });
@@ -781,55 +787,59 @@ describe("DictationTrainer", () => {
     expect(screen.getByText("2 / 2")).toBeInTheDocument();
   });
 
-  it("locks a revealed free-form answer until replaying and retrying", async () => {
+  it("swaps the typing card for the answer card and back, keeping what was typed", async () => {
     render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
     fireEvent.click(screen.getByRole("button", { name: "Tự do" }));
-    const input = screen.getByLabelText("Câu bạn nghe được");
-    fireEvent.change(input, { target: { value: "Wrong answer" } });
+    fireEvent.change(screen.getByLabelText("Câu bạn nghe được"), { target: { value: "Wrong answer" } });
     fireEvent.click(screen.getByRole("button", { name: /Kiểm tra/ }));
     fireEvent.click(screen.getByRole("button", { name: "Xem đáp án" }));
 
-    expect(input).toBeDisabled();
-    fireEvent.click(screen.getByRole("button", { name: "Nghe lại" }));
-    expect(input).toBeDisabled();
-    expect(input).toHaveValue("Wrong answer");
+    // Only the answer is on screen: no typing field next to it.
+    expect(screen.queryByLabelText("Câu bạn nghe được")).toBeNull();
+    expect(screen.getByRole("button", { name: /Câu tiếp theo/ })).toBeInTheDocument();
 
-    fireEvent.click(
-      screen.getByRole("button", { name: "Nghe lại & gõ lại" }),
-    );
-    await waitFor(() => expect(input).toBeEnabled());
+    fireEvent.click(screen.getByRole("button", { name: /Gõ lại/ }));
+    const input = await screen.findByLabelText("Câu bạn nghe được");
+    expect(input).toBeEnabled();
+    expect(input).toHaveValue("Wrong answer");
+    expect(screen.queryByRole("button", { name: /Câu tiếp theo/ })).toBeNull();
+  });
+
+  it("clears the attempt when replaying and retrying from the answer", async () => {
+    render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
+    fireEvent.click(screen.getByRole("button", { name: "Tự do" }));
+    fireEvent.change(screen.getByLabelText("Câu bạn nghe được"), { target: { value: "Wrong answer" } });
+    fireEvent.click(screen.getByRole("button", { name: /Kiểm tra/ }));
+    fireEvent.click(screen.getByRole("button", { name: "Xem đáp án" }));
+
+    fireEvent.click(screen.getByRole("button", { name: "Nghe lại & gõ lại" }));
+    const input = await screen.findByLabelText("Câu bạn nghe được");
+    await waitFor(() => expect(input).toHaveFocus());
     expect(input).toHaveValue("");
-    expect(input).toHaveFocus();
     expect(screen.queryByRole("status")).toBeNull();
   });
 
-  it("locks word-frame inputs after revealing the answer", () => {
+  it("hides the word-frame inputs while the answer shows and restores them on retry", async () => {
     render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
-    fireEvent.change(screen.getByLabelText("Từ 1"), {
-      target: { value: "Wrong" },
-    });
+    fireEvent.change(screen.getByLabelText("Từ 1"), { target: { value: "Wrong" } });
     fireEvent.click(screen.getByRole("button", { name: /Kiểm tra/ }));
     fireEvent.click(screen.getByRole("button", { name: "Xem đáp án" }));
 
-    expect(screen.getByLabelText("Từ 1")).toBeDisabled();
-    expect(
-      screen.getByRole("button", { name: "Chuyển đến từ 2" }),
-    ).toBeDisabled();
+    expect(screen.queryByLabelText("Từ 1")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: /Gõ lại/ }));
+    expect(await screen.findByLabelText("Từ 1")).toHaveValue("Wrong");
   });
 
-  it("locks first-letter inputs after revealing the answer", () => {
+  it("hides the first-letter inputs while the answer shows and restores them on retry", async () => {
     render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
     fireEvent.click(screen.getByRole("button", { name: "Chữ đầu" }));
-    fireEvent.change(screen.getByLabelText("Phần còn lại của từ 1"), {
-      target: { value: "rong" },
-    });
+    fireEvent.change(screen.getByLabelText("Phần còn lại của từ 1"), { target: { value: "rong" } });
     fireEvent.click(screen.getByRole("button", { name: /Kiểm tra/ }));
     fireEvent.click(screen.getByRole("button", { name: "Xem đáp án" }));
 
-    expect(screen.getByLabelText("Phần còn lại của từ 1")).toBeDisabled();
-    expect(
-      screen.getByRole("button", { name: "Chuyển đến từ 2" }),
-    ).toBeDisabled();
+    expect(screen.queryByLabelText("Phần còn lại của từ 1")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: /Gõ lại/ }));
+    expect(await screen.findByLabelText("Phần còn lại của từ 1")).toHaveValue("rong");
   });
 
   it("opens a word lookup from the sentence comparison and saves it to the listening deck", async () => {

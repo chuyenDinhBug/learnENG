@@ -46,8 +46,9 @@ describe('SegmentEditor', () => {
     fireEvent.click(screen.getByLabelText('Kết thúc +0.5 giây'));
     expect(p.onNudge).toHaveBeenCalledWith('end', 0.5);
     fireEvent.change(screen.getByLabelText(/Câu đang gõ/), { target: { value: 'Welcome to the video.' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Lưu chữ' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Lưu và đóng' }));
     expect(p.onSaveText).toHaveBeenCalledWith('Welcome to the video.');
+    expect(p.onClose).toHaveBeenCalled();
   });
 
   it('lets the learner turn off following the neighbouring sentence boundary', () => {
@@ -55,5 +56,25 @@ describe('SegmentEditor', () => {
     render(<SegmentEditor {...p} />);
     fireEvent.click(screen.getByLabelText(/Kéo theo ranh giới/));
     expect(p.onLinkedChange).toHaveBeenCalledWith(false);
+  });
+
+  it('saves and closes even when only the timing changed or nothing changed', () => {
+    const p = props();
+    render(<SegmentEditor {...p} />);
+    const save = screen.getByRole('button', { name: 'Lưu và đóng' });
+    expect(save).toBeEnabled();
+    fireEvent.click(save);
+    expect(p.onSaveText).not.toHaveBeenCalled();
+    expect(p.onClose).toHaveBeenCalledTimes(1);
+  });
+
+  it('refuses to save a text with no words but still lets the learner cancel', () => {
+    const p = props();
+    render(<SegmentEditor {...p} />);
+    fireEvent.change(screen.getByLabelText(/Câu đang gõ/), { target: { value: '  ' } });
+    expect(screen.getByRole('button', { name: 'Lưu và đóng' })).toBeDisabled();
+    fireEvent.click(screen.getByRole('button', { name: 'Hủy chữ đang sửa' }));
+    expect(p.onSaveText).not.toHaveBeenCalled();
+    expect(p.onClose).toHaveBeenCalled();
   });
 });

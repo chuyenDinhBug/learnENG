@@ -3757,3 +3757,33 @@ button {
 .segment-range-handle.is-dragging .segment-range-badge { background: var(--brand); }
 .segment-range-handle:focus-visible::before { outline: 3px solid var(--brand); outline-offset: 2px; }
 .segment-range-help { margin: 0; font-size: 0.78rem; color: var(--muted); }
+
+
+/* Answer comparison: a cell is [note line] + [word chip]. The chip carries the part of speech; the note carries how the
+   learner did (missing, wrong word typed, extra word), so the two colour systems never fight over one box. */
+.dictation-word-comparison { align-items: flex-end; }
+.comparison-cell {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.comparison-note {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #b9342e;
+  white-space: nowrap;
+}
+.comparison-note s { text-decoration-thickness: 2px; }
+.comparison-cell.is-correction .comparison-note { color: #a8531a; }
+/* Chips keep their normal ink; only the border style hints at the state. */
+.comparison-word.has-gloss.is-missing,
+.comparison-word.has-gloss.is-correction { color: var(--text); font-weight: inherit; background: var(--surface2); }
+.comparison-word.has-gloss.is-missing { border-style: dashed; border-color: var(--strong); }
+.comparison-word.has-gloss.is-correction { border-color: var(--strong); }
+.comparison-word.has-gloss.is-missing[data-pos] { border-color: var(--pos); }
+.comparison-word.has-gloss.is-correction[data-pos] { background: var(--pos-bg); border-color: var(--pos); }
+.comparison-word.has-gloss.is-correction[data-pos] .gloss-vi,
+.comparison-word.has-gloss.is-missing[data-pos] .gloss-vi { color: var(--pos); }
+.comparison-word.has-gloss.is-missing .gloss-word { color: var(--text); }

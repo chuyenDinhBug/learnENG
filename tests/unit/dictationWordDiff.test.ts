@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   dictationPositionalWordDiff,
   dictationWordDiff,
+  groupComparisonCells,
 } from '../../src/domain/dictationWordDiff';
 import { lemmaCandidates, normalizeLookupToken } from '../../src/features/dictation/dictationVocabularyRepository';
 
@@ -72,5 +73,27 @@ describe('dictation lemma candidates', () => {
     expect(lemmaCandidates('studied')).toContain('study');
     expect(lemmaCandidates('running')).toContain('run');
     expect(lemmaCandidates('children')).toContain('child');
+  });
+});
+
+describe('groupComparisonCells', () => {
+  it('attaches a wrongly typed word to the word it should have been', () => {
+    const cells = groupComparisonCells(dictationWordDiff('I have a cet', 'I have a cat'));
+    expect(cells).toEqual([
+      { kind: 'correct', value: 'I' },
+      { kind: 'correct', value: 'have' },
+      { kind: 'correct', value: 'a' },
+      { kind: 'correction', value: 'cat', typed: 'cet' },
+    ]);
+  });
+
+  it('keeps missing words and extra words as their own cells', () => {
+    const missing = groupComparisonCells(dictationWordDiff('I have cat', 'I have a cat'));
+    expect(missing.map((cell) => cell.kind)).toEqual(['correct', 'correct', 'missing', 'correct']);
+    expect(missing[2].value).toBe('a');
+
+    const extra = groupComparisonCells(dictationWordDiff('I have a big cat', 'I have a cat'));
+    expect(extra.map((cell) => cell.kind)).toEqual(['correct', 'correct', 'correct', 'unexpected', 'correct']);
+    expect(extra[3].value).toBe('big');
   });
 });

@@ -69,7 +69,7 @@ export const KEYBINDING_ACTIONS: readonly KeyBindingAction[] = [
   {
     id: "dictation.proceed",
     label: "Kiểm tra / sang câu kế tiếp",
-    description: "Khi gõ: kiểm tra câu trả lời. Khi kết quả hiển thị: chuyển sang câu tiếp theo.",
+    description: "Khi gõ: kiểm tra câu trả lời. Khi gõ sai: hiện đáp án. Khi đã có đáp án hoặc gõ đúng: chuyển sang câu tiếp theo.",
     group: "dictation",
     default: "Enter",
   },
