@@ -55,6 +55,8 @@ import {
 } from "../../domain/subtitleTranslation";
 import { translateSegments } from "../ai/subtitleTranslation";
 import { TranslationProgress } from "./TranslationProgress";
+import { SegmentEditor } from "./SegmentEditor";
+import { applyLessonEdits, diffSegment, loadLessonEdits, nudgeLinked, saveSegmentEdit } from "./lessonEdits";
 import { loadCambridgeLookups, mergeCambridgeGloss, lookupCambridge, saveCambridgeLookup } from "./cambridgeLookup";
 import { chatGptWebChat } from "../ai/chatgptWebClient";
 import { isAiConfigured, loadAiConfig } from "../../domain/aiConfig";
@@ -93,7 +95,7 @@ function WordGlossBody({ value, gloss }: { value: string; gloss: WordGloss }) {
 }
 
 export function DictationTrainer({
-  lesson,
+  lesson: baseLesson,
   onExit,
   onStudyWord,
   onVocabularyChanged,
@@ -109,7 +111,13 @@ export function DictationTrainer({
     () => keyBindings ?? loadKeyBindings(),
     [keyBindings],
   );
-  const [savedProgress] = useState(() => loadDictationProgress(lesson));
+  // The learner's own fixes to subtitle text and timing, applied on top of the lesson. Progress stays keyed to the
+  // original lesson so a fix never resets it.
+  const [lessonEdits, setLessonEdits] = useState(() => loadLessonEdits(baseLesson.id));
+  const lesson = useMemo(() => applyLessonEdits(baseLesson, lessonEdits), [baseLesson, lessonEdits]);
+  const [editingSegmentId, setEditingSegmentId] = useState<string | null>(null);
+  const [linkNeighbours, setLinkNeighbours] = useState(true);
+  const [savedProgress] = useState(() => loadDictationProgress(baseLesson));
   const [session, setSession] = useState(() => {
     const saved = savedProgress;
     if (
@@ -314,8 +322,8 @@ export function DictationTrainer({
   );
 
   useEffect(() => {
-    saveDictationProgress(lesson, order ? { ...session, order } : session);
-  }, [lesson, session, order]);
+    saveDictationProgress(baseLesson, order ? { ...session, order } : session);
+  }, [baseLesson, session, order]);
 
   const focusAttemptInput = () => {
     if (answerLocked) return;
@@ -504,6 +512,89 @@ export function DictationTrainer({
     resetAttempt();
     replaySegment();
   };
+  // Quick fixes to the current sentence's subtitle (see SegmentEditor). Stored beside the lesson, never in it.
+  const editing = editingSegmentId === segment.id;
+  const originalSegment = baseLesson.segments[segmentIndex];
+  const commitSegmentEdit = (next: { text: string; startSeconds: number; endSeconds: number }) => {
+    try {
+      setLessonEdits(saveSegmentEdit(baseLesson.id, originalSegment.id, diffSegment(originalSegment, next)));
+      setTranslationError("");
+    } catch (reason) {
+      setTranslationError(reason instanceof Error ? reason.message : "Không lưu được chỉnh sửa.");
+    }
+  };
+  const previewRange = (start: number, end: number) =>
+    playSegmentAt(Math.max(0, start - SEGMENT_LEAD_IN_SECONDS), end + SEGMENT_TAIL_SECONDS);
+  // Saves new timing for any sentence of the lesson, keeping whatever text edit it already has.
+  const commitTimingAt = (index: number, range: { startSeconds?: number; endSeconds?: number }) => {
+    const original = baseLesson.segments[index];
+    const current = lesson.segments[index];
+    try {
+      setLessonEdits(saveSegmentEdit(baseLesson.id, original.id, diffSegment(original, { ...current, ...range })));
+    } catch (reason) {
+      setTranslationError(reason instanceof Error ? reason.message : "Không lưu được chỉnh sửa.");
+    }
+  };
+  const applyTimingMove = (moved: { current: { startSeconds: number; endSeconds: number }; previous?: { endSeconds: number }; next?: { startSeconds: number } }) => {
+    commitTimingAt(segmentIndex, moved.current);
+    if (moved.previous) commitTimingAt(segmentIndex - 1, { endSeconds: moved.previous.endSeconds });
+    if (moved.next) commitTimingAt(segmentIndex + 1, { startSeconds: moved.next.startSeconds });
+    previewRange(moved.current.startSeconds, moved.current.endSeconds);
+  };
+  const nudgeSegment = (edge: "start" | "end", delta: number) =>
+    applyTimingMove(
+      nudgeLinked(
+        segment,
+        edge,
+        delta,
+        { previous: lesson.segments[segmentIndex - 1], next: lesson.segments[segmentIndex + 1] },
+        linkNeighbours,
+      ),
+    );
+  const saveSegmentText = (text: string) => {
+    commitSegmentEdit({ text, startSeconds: segment.startSeconds, endSeconds: segment.endSeconds });
+    resetAttempt();
+  };
+  const resetSegmentEdit = () => {
+    // Give back a boundary that was dragged along with this sentence, but only where it still touches it.
+    const before = lesson.segments[segmentIndex - 1];
+    const after = lesson.segments[segmentIndex + 1];
+    if (linkNeighbours && before && Math.abs(before.endSeconds - segment.startSeconds) < 0.011)
+      commitTimingAt(segmentIndex - 1, { endSeconds: baseLesson.segments[segmentIndex - 1].endSeconds });
+    if (linkNeighbours && after && Math.abs(after.startSeconds - segment.endSeconds) < 0.011)
+      commitTimingAt(segmentIndex + 1, { startSeconds: baseLesson.segments[segmentIndex + 1].startSeconds });
+    setLessonEdits(saveSegmentEdit(baseLesson.id, originalSegment.id, {}));
+    resetAttempt();
+  };
+  const segmentEditor = editing ? (
+    <SegmentEditor
+      key={segment.id}
+      text={segment.text}
+      startSeconds={segment.startSeconds}
+      endSeconds={segment.endSeconds}
+      edited={Boolean(lessonEdits[segment.id])}
+      previous={lesson.segments[segmentIndex - 1]}
+      next={lesson.segments[segmentIndex + 1]}
+      linked={linkNeighbours}
+      onLinkedChange={setLinkNeighbours}
+      onSaveText={saveSegmentText}
+      onNudge={nudgeSegment}
+      onMove={applyTimingMove}
+      onPreview={() => previewRange(segment.startSeconds, segment.endSeconds)}
+      onReset={resetSegmentEdit}
+      onClose={() => setEditingSegmentId(null)}
+    />
+  ) : null;
+  const editToggle = (
+    <button
+      type="button"
+      className="quiet-button"
+      aria-pressed={editing}
+      onClick={() => setEditingSegmentId(editing ? null : segment.id)}
+    >
+      ✎ {lessonEdits[segment.id] ? "Đã chỉnh · " : ""}Chỉnh câu
+    </button>
+  );
   // Annotate the revealed answer from the local library (offline). Cheap: one indexed lookup per distinct word.
   const answerRevealed = revealed || Boolean(checked?.correct);
   const [lookupVersion, setLookupVersion] = useState(0);
@@ -796,14 +887,14 @@ export function DictationTrainer({
     const advanceOnEnter = (event: KeyboardEvent) => {
       if (!matchesBinding(bindings["dictation.proceed"], event)) return;
       if (!checked && !revealed) return;
-      if (selectedWord) return;
+      if (selectedWord || editing) return;
       event.preventDefault();
       event.stopPropagation();
       continueLessonRef.current(!checked?.correct);
     };
     document.addEventListener("keydown", advanceOnEnter, true);
     return () => document.removeEventListener("keydown", advanceOnEnter, true);
-  }, [checked, revealed, selectedWord, bindings]);
+  }, [checked, revealed, selectedWord, editing, bindings]);
 
   const replaySegmentRef = useRef(replaySegment);
   useEffect(() => {
@@ -813,14 +904,14 @@ export function DictationTrainer({
   useEffect(() => {
     const replayOnShortcut = (event: KeyboardEvent) => {
       if (!matchesBinding(bindings["dictation.replaySegment"], event)) return;
-      if (finished) return;
+      if (finished || editing) return;
       event.preventDefault();
       event.stopPropagation();
       replaySegmentRef.current();
     };
     document.addEventListener("keydown", replayOnShortcut, true);
     return () => document.removeEventListener("keydown", replayOnShortcut, true);
-  }, [bindings, finished]);
+  }, [bindings, finished, editing]);
   const hint =
     settings.mode === "free"
       ? null
@@ -1626,11 +1717,13 @@ export function DictationTrainer({
                       Xem đáp án
                     </button>
                   )}
+                  {!checked && !revealed && editToggle}
                   <span className="keyboard-hint">
                     <kbd>{displayBinding(bindings["dictation.proceed"])}</kbd> để kiểm tra ·{" "}
                     <kbd>{displayBinding(bindings["dictation.replaySegment"])}</kbd> để nghe lại
                   </span>
                 </div>
+                {!checked && !revealed && segmentEditor}
               </article>
               {(checked || revealed) && (
                 <article
@@ -1725,6 +1818,7 @@ export function DictationTrainer({
                     >
                       Nghe lại
                     </button>
+                    {editToggle}
                     {checked && !checked.correct && (
                       <>
                         <button
@@ -1744,6 +1838,7 @@ export function DictationTrainer({
                       </>
                     )}
                   </div>
+                  {segmentEditor}
                 </article>
               )}
             </div>
