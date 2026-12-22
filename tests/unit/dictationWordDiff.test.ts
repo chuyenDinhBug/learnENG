@@ -3,6 +3,7 @@ import {
   dictationPositionalWordDiff,
   dictationWordDiff,
   groupComparisonCells,
+  withAnchoredTokens,
 } from '../../src/domain/dictationWordDiff';
 import { lemmaCandidates, normalizeLookupToken } from '../../src/features/dictation/dictationVocabularyRepository';
 
@@ -95,5 +96,21 @@ describe('groupComparisonCells', () => {
     const extra = groupComparisonCells(dictationWordDiff('I have a big cat', 'I have a cat'));
     expect(extra.map((cell) => cell.kind)).toEqual(['correct', 'correct', 'correct', 'unexpected', 'correct']);
     expect(extra[3].value).toBe('big');
+  });
+});
+
+describe('withAnchoredTokens', () => {
+  it('puts a pre-filled number back at its place in the answer', () => {
+    const sentence = 'We sold 3000 cats today';
+    const cells = withAnchoredTokens(groupComparisonCells(dictationWordDiff('We sold cats today', sentence)), sentence);
+    expect(cells.map((cell) => cell.value)).toEqual(['We', 'sold', '3000', 'cats', 'today']);
+    expect(cells[2]).toMatchObject({ kind: 'correct', anchor: true });
+  });
+
+  it('keeps extra typed words where they were and leaves plain punctuation out', () => {
+    const sentence = 'It cost $5, really.';
+    const cells = withAnchoredTokens(groupComparisonCells(dictationWordDiff('It really cost really', sentence)), sentence);
+    expect(cells.map((cell) => cell.value)).toContain('$5,');
+    expect(cells.filter((cell) => cell.anchor)).toHaveLength(1);
   });
 });

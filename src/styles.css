@@ -2812,6 +2812,30 @@ button {
   grid-template-columns: minmax(0, 1fr) clamp(270px, 17vw, 310px);
 }
 
+/* Without the side column the practice area takes the freed width. */
+.dictation-workspace--wide.is-aside-hidden {
+  max-width: none;
+  grid-template-columns: minmax(0, 1fr);
+}
+/* Side by side: video pinned on the left, typing and answer cards on the right. Wide screens only. */
+@media (min-width: 1100px) {
+  .dictation-workspace--wide.is-aside-hidden.is-horizontal .dictation-layout {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 16px 22px;
+    align-items: start;
+  }
+  .dictation-workspace--wide.is-aside-hidden.is-horizontal .dictation-layout > .dictation-player-card {
+    grid-column: 1;
+    grid-row: 1 / span 8;
+    position: sticky;
+    top: 84px;
+  }
+  .dictation-workspace--wide.is-aside-hidden.is-horizontal .dictation-layout > :not(.dictation-player-card) {
+    grid-column: 2;
+  }
+}
+.icon-button.active { background: var(--brand-tint); box-shadow: inset 0 0 0 1px var(--brand-border); }
+
 @media (max-width: 1080px) {
   .dictation-workspace--wide {
     max-width: 780px;
@@ -3761,7 +3785,39 @@ button {
 
 /* Answer comparison: a cell is [note line] + [word chip]. The chip carries the part of speech; the note carries how the
    learner did (missing, wrong word typed, extra word), so the two colour systems never fight over one box. */
-.dictation-word-comparison { align-items: flex-end; }
+.dictation-word-comparison { align-items: stretch; }
+/* With word cards on screen, words that have no card content (numbers, names) become same-height cards, text centred. */
+.dictation-word-comparison:has(.comparison-word.has-gloss) .comparison-word:not(.has-gloss) {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 52px;
+  padding: 3px 10px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface2);
+}
+/* Extra words are not part of the answer: small struck-through text centred on the row, not a card. */
+.comparison-cell.is-unexpected { align-self: center; }
+.dictation-word-comparison .comparison-word.is-unexpected,
+.dictation-word-comparison:has(.comparison-word.has-gloss) .comparison-word.is-unexpected:not(.has-gloss) {
+  flex: none;
+  min-width: 0;
+  padding: 1px 7px;
+  border: 0;
+  border-radius: 6px;
+  background: #fde6e3;
+  font-size: 16px;
+}
+.dictation-word-comparison > span[aria-hidden="true"] { align-self: center; }
+.dictation-word-comparison .comparison-word.has-gloss { flex: 1; }
+/* When a word carries the typed-word note, give the others an empty note line so all chips sit on one row. */
+.dictation-word-comparison:has(.comparison-cell.is-correction, .comparison-cell.is-missing) .comparison-cell:is(.is-correct, .is-unexpected)::before {
+  content: "\00a0";
+  font-size: 15px;
+  line-height: 1.25;
+}
 .comparison-cell {
   display: inline-flex;
   flex-direction: column;
@@ -3769,14 +3825,16 @@ button {
   gap: 2px;
 }
 .comparison-note {
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.25;
   color: #b9342e;
   white-space: nowrap;
 }
 .comparison-note s { text-decoration-thickness: 2px; }
 .comparison-cell.is-correction .comparison-note { color: #a8531a; }
+.comparison-word.is-anchor { cursor: default; }
+.comparison-note.is-icon { font-size: 15px; font-weight: 800; }
 /* Chips keep their normal ink; only the border style hints at the state. */
 .comparison-word.has-gloss.is-missing,
 .comparison-word.has-gloss.is-correction { color: var(--text); font-weight: inherit; background: var(--surface2); }
@@ -3787,3 +3845,40 @@ button {
 .comparison-word.has-gloss.is-correction[data-pos] .gloss-vi,
 .comparison-word.has-gloss.is-missing[data-pos] .gloss-vi { color: var(--pos); }
 .comparison-word.has-gloss.is-missing .gloss-word { color: var(--text); }
+
+/* Sentence playback speed */
+.speed-control {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.speed-control button {
+  padding: 7px 11px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.speed-control button + button { border-left: 1px solid var(--border); }
+.speed-control button:hover { background: var(--sunken); color: var(--text); }
+.speed-control button.active { background: var(--brand-tint); color: var(--text); box-shadow: inset 0 0 0 1px var(--brand-border); }
+.dictation-word-comparison:has(.comparison-word.has-gloss) .comparison-word.is-missing:not(.has-gloss) {
+  color: var(--text);
+  font-weight: 700;
+  border-style: dashed;
+  border-color: var(--strong);
+}
+
+/* Narrow cards (side-by-side layout): keep button labels whole, wrap the row, and put the key hint on its own line. */
+.action-row { flex-wrap: wrap; align-items: center; }
+.action-row button { white-space: nowrap; }
+.action-row .keyboard-hint { flex-wrap: wrap; white-space: normal; }
+@container (max-width: 560px) {
+  .action-row .keyboard-hint { flex-basis: 100%; margin-left: 0; }
+}
+.dictation-attempt-card { container-type: inline-size; }

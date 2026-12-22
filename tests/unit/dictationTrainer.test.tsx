@@ -559,12 +559,49 @@ describe("DictationTrainer", () => {
     // The wrong word typed in slot 1 sits in a note above the word it should have been, not as its own chip.
     expect(comparison[0]).toHaveTextContent("Its");
     expect(comparison[0]).toHaveClass("is-correction");
-    expect(comparison[0].closest(".comparison-cell")).toHaveTextContent("gõ: a");
+    expect(comparison[0].closest(".comparison-cell")).toHaveTextContent("a");
+    // A word that was never typed is marked with an icon above its card.
+    expect(screen.getAllByLabelText("Chưa gõ từ này").length).toBeGreaterThan(0);
     expect(
       comparison.some(
         (word) => word.textContent === "a" && word.classList.contains("is-missing"),
       ),
     ).toBe(true);
+  });
+
+  it("keeps a pre-filled number in the answer of the word frame", () => {
+    const numberLesson = {
+      ...lesson,
+      segments: [{ id: "n", startSeconds: 1, endSeconds: 5, text: "We sold 3000 cats today." }],
+    };
+    const { container } = render(<DictationTrainer lesson={numberLesson} onExit={() => undefined} />);
+    fireEvent.click(screen.getByRole("button", { name: "Xem đáp án" }));
+    const shown = Array.from(container.querySelectorAll(".dictation-word-comparison .comparison-word")).map((el) => el.textContent);
+    expect(shown).toEqual(["We", "sold", "3000", "cats", "today"]);
+  });
+
+  it("hides and shows the side column with the gear button", () => {
+    const { container } = render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
+    expect(container.querySelector(".dictation-aside")).not.toBeNull();
+
+    fireEvent.click(screen.getByRole("button", { name: "Ẩn cài đặt và bản dịch" }));
+    expect(container.querySelector(".dictation-aside")).toBeNull();
+    expect(container.querySelector(".is-aside-hidden")).not.toBeNull();
+
+    fireEvent.click(screen.getByRole("button", { name: "Hiện cài đặt và bản dịch" }));
+    expect(container.querySelector(".dictation-aside")).not.toBeNull();
+  });
+
+  it("offers a vertical or side-by-side layout only while the side column is hidden", () => {
+    const { container } = render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
+    expect(screen.queryByRole("button", { name: /Xếp ngang/ })).toBeNull();
+
+    fireEvent.click(screen.getByRole("button", { name: "Ẩn cài đặt và bản dịch" }));
+    fireEvent.click(screen.getByRole("button", { name: /Xếp ngang/ }));
+    expect(container.querySelector(".is-horizontal")).not.toBeNull();
+
+    fireEvent.click(screen.getByRole("button", { name: /Xếp dọc/ }));
+    expect(container.querySelector(".is-horizontal")).toBeNull();
   });
 
   it("uses word-frame inputs for hidden fill words", () => {
@@ -667,6 +704,21 @@ describe("DictationTrainer", () => {
 
     fireEvent.keyDown(document, { key: "Enter" });
     expect(screen.getByText("2 / 2")).toBeInTheDocument();
+  });
+
+  it("shows the answer when Enter is pressed with nothing typed (free-form)", async () => {
+    render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
+    fireEvent.click(screen.getByRole("button", { name: "Tự do" }));
+    fireEvent.keyDown(screen.getByLabelText("Câu bạn nghe được"), { key: "Enter" });
+    await waitFor(() => expect(document.querySelector(".dictation-word-comparison")).not.toBeNull());
+    expect(screen.getByText("1 / 2")).toBeInTheDocument();
+  });
+
+  it("shows the answer when Enter is pressed with nothing typed (word frame)", async () => {
+    render(<DictationTrainer lesson={lesson} onExit={() => undefined} />);
+    fireEvent.keyDown(screen.getByLabelText("Từ 1"), { key: "Enter" });
+    await waitFor(() => expect(document.querySelector(".dictation-word-comparison")).not.toBeNull());
+    expect(screen.getByText("1 / 2")).toBeInTheDocument();
   });
 
   it("does not advance with Enter before checking", () => {

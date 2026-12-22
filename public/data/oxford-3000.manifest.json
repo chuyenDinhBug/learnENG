@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "source": "Oxford official Oxford 3000 PDF",
+  "declaredHeadwordCount": 3000,
+  "sourceEntryCount": 3002,
+  "note": "The official PDF contains 3,002 printed lexical entries because it distinguishes several homographs; no entries were silently dropped.",
+  "sha256": "85f2f54ca6b6d4f8298202078bd8c11489eabb585bb360b2a3d27ab13117b471"
+}

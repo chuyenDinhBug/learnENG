@@ -38,6 +38,7 @@ import {
   dictationPositionalWordDiff,
   dictationWordDiff,
   groupComparisonCells,
+  withAnchoredTokens,
 } from "../../domain/dictationWordDiff";
 import { matchesBinding, displayBinding } from "../../domain/keybindings";
 import { loadKeyBindings } from "../../repositories/keybindingRepository";
@@ -57,6 +58,12 @@ import {
 import { translateSegments } from "../ai/subtitleTranslation";
 import { TranslationProgress } from "./TranslationProgress";
 import { SegmentEditor } from "./SegmentEditor";
+import {
+  PLAYBACK_SPEEDS,
+  loadPlaybackSpeed,
+  savePlaybackSpeed,
+  speedLabel,
+} from "./playbackSpeed";
 import { applyLessonEdits, diffSegment, loadLessonEdits, nudgeLinked, saveSegmentEdit } from "./lessonEdits";
 import { loadCambridgeLookups, mergeCambridgeGloss, lookupCambridge, saveCambridgeLookup } from "./cambridgeLookup";
 import { chatGptWebChat } from "../ai/chatgptWebClient";
@@ -82,6 +89,8 @@ const glossLabel = (value: string, gloss: WordGloss) =>
   [value, gloss.pos.join(" / "), gloss.vi].filter(Boolean).join(", ");
 
 const GLOSS_KEY = "vocab-study:dictation-gloss";
+const ASIDE_KEY = "vocab-study:dictation-aside";
+const LAYOUT_KEY = "vocab-study:dictation-layout";
 
 function WordGlossBody({ value, gloss }: { value: string; gloss: WordGloss }) {
   return (
@@ -150,6 +159,8 @@ export function DictationTrainer({
   const [revealed, setRevealed] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [captionsEnabled, setCaptionsEnabled] = useState(false);
+  const [playbackSpeed, setPlaybackSpeed] = useState(loadPlaybackSpeed);
+  const playbackSpeedRef = useRef(playbackSpeed);
   const [selectedWord, setSelectedWord] = useState<{
     token: string;
     word?: Word;
@@ -164,6 +175,28 @@ export function DictationTrainer({
   const [translationPromptCopied, setTranslationPromptCopied] = useState(false);
   const [translationPasteOpen, setTranslationPasteOpen] = useState(false);
   const [translationJson, setTranslationJson] = useState("");
+  // The right-hand column (settings, translation, session stats) is only needed now and then, so the gear hides it.
+  const [asideVisible, setAsideVisible] = useState(() => {
+    try { return window.localStorage.getItem(ASIDE_KEY) !== "0"; } catch { return true; }
+  });
+  const toggleAside = () => {
+    setAsideVisible((value) => {
+      try { window.localStorage.setItem(ASIDE_KEY, value ? "0" : "1"); } catch { /* optional */ }
+      return !value;
+    });
+    focusAttemptInput();
+  };
+  // With the side column hidden there is room to put the video beside the typing area instead of above it.
+  const [sideBySide, setSideBySide] = useState(() => {
+    try { return window.localStorage.getItem(LAYOUT_KEY) === "horizontal"; } catch { return false; }
+  });
+  const toggleLayout = () => {
+    setSideBySide((value) => {
+      try { window.localStorage.setItem(LAYOUT_KEY, value ? "vertical" : "horizontal"); } catch { /* optional */ }
+      return !value;
+    });
+    focusAttemptInput();
+  };
   const [settingsPanelOpen, setSettingsPanelOpen] = useState(true);
   const [translationPanelOpen, setTranslationPanelOpen] = useState(true);
   const playerCardRef = useRef<HTMLElement>(null);
@@ -382,9 +415,10 @@ export function DictationTrainer({
   };
   const armStopTimer = (currentTime: number) => {
     clearStopTimer();
+    // Slower playback takes proportionally longer to reach the end of the sentence.
     const remainingMs = Math.max(
       250,
-      (playbackEndRef.current - currentTime) * 1000,
+      ((playbackEndRef.current - currentTime) * 1000) / playbackSpeedRef.current,
     );
     stopTimerRef.current = window.setTimeout(stopSegment, remainingMs + 900);
   };
@@ -400,10 +434,15 @@ export function DictationTrainer({
     );
     playerCommand("seekTo", [targetStart, true]);
     syncCaptions(captionsEnabled);
+    playerCommand("setPlaybackRate", [playbackSpeedRef.current]);
     playerCommand("playVideo");
     playerCommand("getCurrentTime");
+    // YouTube can drop the rate while the iframe is still starting, so apply it again shortly after.
     captionSyncTimersRef.current = [1100, 1700].map((delay) =>
-      window.setTimeout(() => syncCaptions(captionsEnabled), delay),
+      window.setTimeout(() => {
+        syncCaptions(captionsEnabled);
+        playerCommand("setPlaybackRate", [playbackSpeedRef.current]);
+      }, delay),
     );
     setPlaying(true);
     focusAttemptInput();
@@ -416,6 +455,13 @@ export function DictationTrainer({
       block: "start",
     });
     playSegment();
+  };
+  const chooseSpeed = (speed: number) => {
+    playbackSpeedRef.current = speed;
+    setPlaybackSpeed(speed);
+    savePlaybackSpeed(speed);
+    playerCommand("setPlaybackRate", [speed]);
+    focusAttemptInput();
   };
   const toggleCaptions = () => {
     const enabled = !captionsEnabled;
@@ -478,6 +524,11 @@ export function DictationTrainer({
 
   useEffect(() => () => clearPlaybackTimers(), [segment.id]);
 
+  // Enter with nothing typed means "I could not catch it": show the answer rather than doing nothing.
+  const submitAttempt = () => {
+    if (hasAttempt) check();
+    else setRevealed(true);
+  };
   const check = () => {
     if (!positionalAttemptSlots) {
       setChecked(evaluateDictation(attempt, segment.text, settings));
@@ -1000,12 +1051,31 @@ export function DictationTrainer({
               Ngẫu nhiên
             </button>
           </div>
-          <button className="icon-button" aria-label="Cài đặt bài nghe">
+          {!asideVisible && (
+            <button
+              className={`icon-button${sideBySide ? " active" : ""}`}
+              type="button"
+              aria-label={sideBySide ? "Xếp dọc: video phía trên" : "Xếp ngang: video bên trái"}
+              aria-pressed={sideBySide}
+              title={sideBySide ? "Chuyển sang xếp dọc" : "Chuyển sang xếp ngang (video bên trái)"}
+              onClick={toggleLayout}
+            >
+              ◫
+            </button>
+          )}
+          <button
+            className={`icon-button${asideVisible ? " active" : ""}`}
+            type="button"
+            aria-label={asideVisible ? "Ẩn cài đặt và bản dịch" : "Hiện cài đặt và bản dịch"}
+            aria-pressed={asideVisible}
+            title={asideVisible ? "Ẩn cột cài đặt, bản dịch" : "Hiện cột cài đặt, bản dịch"}
+            onClick={toggleAside}
+          >
             ⚙
           </button>
         </div>
         <div className="session-body dictation-session-body">
-          <div className="dictation-workspace dictation-workspace--wide">
+          <div className={`dictation-workspace dictation-workspace--wide${asideVisible ? "" : " is-aside-hidden"}${!asideVisible && sideBySide ? " is-horizontal" : ""}`}>
             <div className="dictation-layout">
               <article
                 ref={playerCardRef}
@@ -1070,6 +1140,19 @@ export function DictationTrainer({
                   <button className="outline-button" onClick={playSegment}>
                     {playing ? "↻ Nghe lại câu này" : "▶ Nghe câu này"}
                   </button>
+                  <div className="speed-control" role="group" aria-label="Tốc độ phát">
+                    {PLAYBACK_SPEEDS.map((speed) => (
+                      <button
+                        key={speed}
+                        type="button"
+                        className={playbackSpeed === speed ? "active" : ""}
+                        aria-pressed={playbackSpeed === speed}
+                        onClick={() => chooseSpeed(speed)}
+                      >
+                        {speedLabel(speed)}
+                      </button>
+                    ))}
+                  </div>
                   <button
                     className={`caption-toggle mask-toggle${mask.enabled ? " active" : ""}`}
                     type="button"
@@ -1131,11 +1214,10 @@ export function DictationTrainer({
                           }}
                           onKeyDown={(event) => {
                             if (
-                              matchesBinding(bindings["dictation.proceed"], event) &&
-                              hasAttempt
+                              matchesBinding(bindings["dictation.proceed"], event)
                             ) {
                               event.preventDefault();
-                              check();
+                              submitAttempt();
                             }
                           }}
                           placeholder="Gõ lại câu tiếng Anh bạn nghe được…"
@@ -1235,11 +1317,10 @@ export function DictationTrainer({
                                   }}
                                   onKeyDown={(event) => {
                                     if (
-                                      matchesBinding(bindings["dictation.proceed"], event) &&
-                                      hasAttempt
+                                      matchesBinding(bindings["dictation.proceed"], event)
                                     ) {
                                       event.preventDefault();
-                                      check();
+                                      submitAttempt();
                                     } else if (
                                       matchesBinding(bindings["dictation.nextSlot"], event) &&
                                       !(event.key === " " && value.trim())
@@ -1468,11 +1549,10 @@ export function DictationTrainer({
                                   }}
                                   onKeyDown={(event) => {
                                     if (
-                                      matchesBinding(bindings["dictation.proceed"], event) &&
-                                      hasAttempt
+                                      matchesBinding(bindings["dictation.proceed"], event)
                                     ) {
                                       event.preventDefault();
-                                      check();
+                                      submitAttempt();
                                     } else if (
                                       matchesBinding(bindings["dictation.nextSlot"], event)
                                     ) {
@@ -1641,11 +1721,10 @@ export function DictationTrainer({
                                 }}
                                 onKeyDown={(event) => {
                                   if (
-                                    matchesBinding(bindings["dictation.proceed"], event) &&
-                                    hasAttempt
+                                    matchesBinding(bindings["dictation.proceed"], event)
                                   ) {
                                     event.preventDefault();
-                                    check();
+                                    submitAttempt();
                                   } else if (
                                     matchesBinding(bindings["dictation.nextSlot"], event) &&
                                     !(event.key === " " && value.trim())
@@ -1768,7 +1847,7 @@ export function DictationTrainer({
                       </span>
                       {practiceMode === "sentence" ? (
                         <div className="comparison-text dictation-word-comparison">
-                          {groupComparisonCells(
+                          {withAnchoredTokens(groupComparisonCells(
                             checked
                               ? positionalAttemptSlots
                                 ? dictationPositionalWordDiff(
@@ -1779,16 +1858,25 @@ export function DictationTrainer({
                               : (segment.text.match(/[A-Za-z]+(?:'[A-Za-z]+)?/g) ?? []).map(
                                   (value) => ({ kind: "correct" as const, value }),
                                 ),
-                          ).map((cell, index) => {
+                          ), segment.text).map((cell, index) => {
+                            if (cell.anchor)
+                              return (
+                                <span className="comparison-cell is-correct" key={`anchor-${cell.value}-${index}`}>
+                                  <span className="comparison-word is-correct is-anchor">{cell.value}</span>
+                                </span>
+                              );
                             // Part of speech colours the word chip; how the learner did is a separate line above it.
                             const gloss = showGloss && cell.kind !== "unexpected" ? glosses[cell.value.toLowerCase()] : undefined;
                             return (
                               <span className={`comparison-cell is-${cell.kind}`} key={`${cell.kind}-${cell.value}-${index}`}>
-                                {cell.kind === "missing" && <small className="comparison-note">thiếu</small>}
-                                {cell.kind === "unexpected" && <small className="comparison-note">thừa</small>}
+                                {cell.kind === "missing" && (
+                                  <small className="comparison-note is-icon" role="img" aria-label="Chưa gõ từ này" title="Chưa gõ từ này">
+                                    ✕
+                                  </small>
+                                )}
                                 {cell.kind === "correction" && (
                                   <small className="comparison-note">
-                                    gõ: <s>{cell.typed}</s>
+                                    <s>{cell.typed}</s>
                                   </small>
                                 )}
                                 <button
@@ -1881,7 +1969,7 @@ export function DictationTrainer({
                 </article>
               )}
             </div>
-            <aside className="dictation-aside">
+            {asideVisible && <aside className="dictation-aside">
               <article className={`card dictation-settings-card${settingsPanelOpen ? "" : " is-collapsed"}`}>
                 <button
                   type="button"
@@ -2158,7 +2246,7 @@ export function DictationTrainer({
                   Bỏ qua câu này
                 </button>
               </article>
-            </aside>
+            </aside>}
           </div>
         </div>
         {selectedWord && (

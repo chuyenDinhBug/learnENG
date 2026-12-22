@@ -110,6 +110,8 @@ export type DictationComparisonCell = {
   value: string;
   /** For a correction, what the learner typed in place of `value`. */
   typed?: string;
+  /** A number or symbol that the sentence shows pre-filled; it is never typed, so it is always correct. */
+  anchor?: boolean;
 };
 
 /**
@@ -129,4 +131,31 @@ export function groupComparisonCells(parts: DictationWordDiffPart[]): DictationC
     }
   }
   return cells;
+}
+
+/**
+ * Numbers and symbols (\"3000\", \"$5\", \"10%\") are shown pre-filled in the word frame and are not part of the typed
+ * words, so the word diff never contains them. Put them back at their place in the sentence so the answer is complete.
+ */
+export function withAnchoredTokens(
+  cells: DictationComparisonCell[],
+  sentence: string,
+): DictationComparisonCell[] {
+  const tokens = sentence.match(/[A-Za-z]+(?:'[A-Za-z]+)?|[^\sA-Za-z]+/g) ?? [];
+  const result: DictationComparisonCell[] = [];
+  let next = 0;
+  for (const token of tokens) {
+    if (/^[A-Za-z]/.test(token)) {
+      // Take the cells up to and including the next one that stands for an expected word.
+      while (next < cells.length) {
+        const cell = cells[next++];
+        result.push(cell);
+        if (cell.kind !== 'unexpected') break;
+      }
+    } else if (/[0-9]/.test(token)) {
+      result.push({ kind: 'correct', value: token, anchor: true });
+    }
+  }
+  result.push(...cells.slice(next));
+  return result;
 }

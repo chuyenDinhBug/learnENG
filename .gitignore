@@ -7,3 +7,11 @@ coverage/
 /storage/
 playwright-report/
 test-results/
+
+# local tooling and generated output
+*.tsbuildinfo
+/cambridge-gd2-output/
+/references/
+/.agents/
+/.specify/
+/.claude/

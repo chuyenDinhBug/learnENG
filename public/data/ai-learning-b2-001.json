@@ -1,0 +1,377 @@
+[
+  {
+    "id": "oxford-additional",
+    "aiLearning": {
+      "vi": "thêm, bổ sung",
+      "usage": "Dùng trước danh từ để nói về người, vật hoặc thông tin được thêm vào ngoài phần đã có.",
+      "context": "Thường gặp trong công việc, mua sắm, dịch vụ và hướng dẫn.",
+      "examples": [
+        { "en": "We need additional chairs for the meeting.", "vi": "Chúng ta cần thêm ghế cho cuộc họp." },
+        { "en": "The hotel charges an additional fee for breakfast.", "vi": "Khách sạn thu thêm phí cho bữa sáng." },
+        { "en": "Please provide additional information about your experience.", "vi": "Vui lòng cung cấp thêm thông tin về kinh nghiệm của bạn." },
+        { "en": "She took an additional course to improve her writing.", "vi": "Cô ấy học thêm một khóa để cải thiện kỹ năng viết." },
+        { "en": "Additional staff will be hired during the holiday season.", "vi": "Nhân viên bổ sung sẽ được tuyển trong mùa lễ hội." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-administration",
+    "aiLearning": {
+      "vi": "sự quản lý; ban quản trị; chính quyền",
+      "usage": "Chỉ hoạt động điều hành một tổ chức, bộ phận phụ trách điều hành, hoặc chính quyền đang cầm quyền.",
+      "context": "Dùng trong doanh nghiệp, trường học, bệnh viện và chính trị.",
+      "examples": [
+        { "en": "She works in the university administration.", "vi": "Cô ấy làm việc trong bộ phận hành chính của trường đại học." },
+        { "en": "The new administration promised to reduce taxes.", "vi": "Chính quyền mới hứa sẽ giảm thuế." },
+        { "en": "Good administration keeps the clinic running smoothly.", "vi": "Công tác quản lý tốt giúp phòng khám vận hành trôi chảy." },
+        { "en": "Contact the administration if you lose your ID card.", "vi": "Hãy liên hệ ban quản trị nếu bạn làm mất thẻ căn cước." },
+        { "en": "He has ten years of experience in business administration.", "vi": "Anh ấy có mười năm kinh nghiệm trong quản trị kinh doanh." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-adopt",
+    "aiLearning": {
+      "vi": "nhận nuôi; áp dụng, tiếp nhận",
+      "usage": "Dùng khi chính thức nhận một đứa trẻ hoặc con vật về nuôi, hoặc bắt đầu dùng một phương pháp hay chính sách.",
+      "context": "Phổ biến trong gia đình, bảo vệ động vật, công việc và chính sách.",
+      "examples": [
+        { "en": "They decided to adopt a child.", "vi": "Họ quyết định nhận nuôi một đứa trẻ." },
+        { "en": "We adopted a dog from the local shelter.", "vi": "Chúng tôi nhận nuôi một chú chó từ trạm cứu hộ địa phương." },
+        { "en": "The company has adopted a flexible working policy.", "vi": "Công ty đã áp dụng chính sách làm việc linh hoạt." },
+        { "en": "You should adopt a healthier lifestyle.", "vi": "Bạn nên hình thành một lối sống lành mạnh hơn." },
+        { "en": "The committee adopted the proposal unanimously.", "vi": "Ủy ban đã nhất trí thông qua đề xuất." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-advance",
+    "aiLearning": {
+      "vi": "sự tiến bộ; tiến lên; ứng trước",
+      "usage": "Có thể là danh từ hoặc động từ, diễn tả sự phát triển, chuyển về phía trước hoặc cung cấp tiền trước thời hạn.",
+      "context": "Dùng trong công nghệ, sự nghiệp, di chuyển, quân sự và tài chính.",
+      "examples": [
+        { "en": "Medical advances have saved many lives.", "vi": "Những tiến bộ y học đã cứu sống nhiều người." },
+        { "en": "The team advanced to the final round.", "vi": "Đội đã tiến vào vòng chung kết." },
+        { "en": "Book your tickets well in advance.", "vi": "Hãy đặt vé trước từ sớm." },
+        { "en": "Her career advanced quickly after the promotion.", "vi": "Sự nghiệp của cô ấy tiến triển nhanh sau lần thăng chức." },
+        { "en": "The employer gave him an advance on his salary.", "vi": "Người sử dụng lao động đã ứng trước lương cho anh ấy." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-affair",
+    "aiLearning": {
+      "vi": "vấn đề, sự việc; vụ ngoại tình",
+      "usage": "Chỉ một sự việc đáng quan tâm, thường trong cụm public affairs, hoặc một mối quan hệ tình cảm bí mật.",
+      "context": "Thường xuất hiện trong tin tức, chính trị, đời sống cá nhân và các sự kiện.",
+      "examples": [
+        { "en": "The minister refused to discuss the affair.", "vi": "Bộ trưởng từ chối thảo luận về vụ việc." },
+        { "en": "Managing your finances is your own affair.", "vi": "Quản lý tài chính là việc riêng của bạn." },
+        { "en": "She follows current affairs every morning.", "vi": "Cô ấy theo dõi thời sự mỗi sáng." },
+        { "en": "Their wedding was a small family affair.", "vi": "Đám cưới của họ là một buổi lễ gia đình nhỏ." },
+        { "en": "He admitted having an affair with a colleague.", "vi": "Anh ấy thừa nhận có quan hệ tình cảm ngoài luồng với một đồng nghiệp." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-afterwards",
+    "aiLearning": {
+      "vi": "sau đó, về sau",
+      "usage": "Trạng từ chỉ một việc xảy ra sau một sự kiện hoặc thời điểm vừa được nhắc đến.",
+      "context": "Dùng tự nhiên khi kể lại trình tự các hoạt động và sự kiện.",
+      "examples": [
+        { "en": "We had dinner and went for a walk afterwards.", "vi": "Chúng tôi ăn tối rồi sau đó đi dạo." },
+        { "en": "She apologized shortly afterwards.", "vi": "Cô ấy đã xin lỗi ngay sau đó." },
+        { "en": "I felt tired for several days afterwards.", "vi": "Tôi cảm thấy mệt trong vài ngày sau đó." },
+        { "en": "Let's finish the report and talk afterwards.", "vi": "Hãy hoàn thành báo cáo rồi nói chuyện sau." },
+        { "en": "He graduated in June and moved abroad soon afterwards.", "vi": "Anh ấy tốt nghiệp vào tháng Sáu và chẳng bao lâu sau thì chuyển ra nước ngoài." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-agency",
+    "aiLearning": {
+      "vi": "cơ quan; đại lý, công ty dịch vụ",
+      "usage": "Chỉ một tổ chức cung cấp dịch vụ chuyên biệt hoặc một cơ quan chính thức của chính phủ.",
+      "context": "Gặp trong tuyển dụng, du lịch, quảng cáo, bất động sản và hành chính công.",
+      "examples": [
+        { "en": "I found the job through a recruitment agency.", "vi": "Tôi tìm được việc qua một công ty tuyển dụng." },
+        { "en": "The travel agency arranged our flights and hotel.", "vi": "Đại lý du lịch đã sắp xếp chuyến bay và khách sạn cho chúng tôi." },
+        { "en": "The environmental agency is testing the river water.", "vi": "Cơ quan môi trường đang kiểm tra nước sông." },
+        { "en": "They hired an agency to design the campaign.", "vi": "Họ thuê một công ty dịch vụ để thiết kế chiến dịch." },
+        { "en": "Call the estate agency to arrange a viewing.", "vi": "Hãy gọi cho công ty môi giới bất động sản để sắp xếp xem nhà." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-agenda",
+    "aiLearning": {
+      "vi": "chương trình nghị sự; danh sách việc cần bàn",
+      "usage": "Chỉ danh sách chủ đề cần thảo luận trong cuộc họp; đôi khi chỉ mục tiêu hoặc động cơ ngầm.",
+      "context": "Dùng nhiều trong cuộc họp, hội nghị, chính trị và quản lý công việc.",
+      "examples": [
+        { "en": "Budget planning is the first item on the agenda.", "vi": "Lập kế hoạch ngân sách là mục đầu tiên trong chương trình nghị sự." },
+        { "en": "I'll send everyone the meeting agenda this afternoon.", "vi": "Chiều nay tôi sẽ gửi chương trình cuộc họp cho mọi người." },
+        { "en": "Can we add customer feedback to the agenda?", "vi": "Chúng ta có thể thêm phản hồi của khách hàng vào nội dung cần bàn không?" },
+        { "en": "The issue remains high on the government's agenda.", "vi": "Vấn đề này vẫn được chính phủ ưu tiên cao." },
+        { "en": "He accused the group of having a hidden agenda.", "vi": "Anh ấy cáo buộc nhóm đó có mục đích ngầm." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-aggressive",
+    "aiLearning": {
+      "vi": "hung hăng; quyết liệt",
+      "usage": "Mô tả hành vi sẵn sàng tấn công hoặc tranh cãi; cũng có thể chỉ cách hành động rất mạnh mẽ để đạt mục tiêu.",
+      "context": "Dùng khi nói về hành vi, thể thao, bán hàng, chiến lược và bệnh tật.",
+      "examples": [
+        { "en": "The dog becomes aggressive around strangers.", "vi": "Con chó trở nên hung dữ khi ở gần người lạ." },
+        { "en": "His aggressive tone made everyone uncomfortable.", "vi": "Giọng điệu hung hăng của anh ấy khiến mọi người khó chịu." },
+        { "en": "The company launched an aggressive marketing campaign.", "vi": "Công ty đã phát động một chiến dịch tiếp thị mạnh mẽ." },
+        { "en": "She is an aggressive player who attacks every ball.", "vi": "Cô ấy là một vận động viên thi đấu quyết liệt, tấn công mọi đường bóng." },
+        { "en": "Doctors recommended aggressive treatment for the disease.", "vi": "Các bác sĩ đề nghị điều trị tích cực căn bệnh này." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-aid",
+    "aiLearning": {
+      "vi": "sự giúp đỡ, viện trợ; hỗ trợ",
+      "usage": "Là danh từ hoặc động từ, nói về sự trợ giúp thiết thực, đặc biệt trong y tế, thiên tai hoặc phát triển.",
+      "context": "Thường gặp trong cứu trợ, giáo dục, y tế và các tình huống khẩn cấp.",
+      "examples": [
+        { "en": "International aid arrived after the earthquake.", "vi": "Viện trợ quốc tế đã đến sau trận động đất." },
+        { "en": "A passer-by came to the injured cyclist's aid.", "vi": "Một người qua đường đã đến giúp người đi xe đạp bị thương." },
+        { "en": "This app is designed to aid language learning.", "vi": "Ứng dụng này được thiết kế để hỗ trợ việc học ngôn ngữ." },
+        { "en": "Every office should have a first-aid kit.", "vi": "Mỗi văn phòng nên có một bộ sơ cứu." },
+        { "en": "She applied for financial aid to pay her tuition.", "vi": "Cô ấy đã xin hỗ trợ tài chính để đóng học phí." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-aircraft",
+    "aiLearning": {
+      "vi": "máy bay, tàu bay",
+      "usage": "Danh từ chỉ mọi phương tiện có thể bay; dạng số ít và số nhiều đều là aircraft.",
+      "context": "Dùng trong hàng không, quân sự, du lịch và tin tức giao thông.",
+      "examples": [
+        { "en": "The aircraft landed safely despite the strong wind.", "vi": "Máy bay đã hạ cánh an toàn bất chấp gió mạnh." },
+        { "en": "Passengers began boarding the aircraft at noon.", "vi": "Hành khách bắt đầu lên máy bay vào buổi trưa." },
+        { "en": "The airline has ordered ten new aircraft.", "vi": "Hãng hàng không đã đặt mua mười chiếc máy bay mới." },
+        { "en": "Small aircraft use this airport mainly at weekends.", "vi": "Máy bay cỡ nhỏ chủ yếu sử dụng sân bay này vào cuối tuần." },
+        { "en": "Engineers inspected the aircraft before takeoff.", "vi": "Các kỹ sư đã kiểm tra máy bay trước khi cất cánh." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-alter",
+    "aiLearning": {
+      "vi": "thay đổi, chỉnh sửa",
+      "usage": "Diễn tả việc làm cho một thứ khác đi, thường chỉ thay đổi một phần chứ không thay thế hoàn toàn.",
+      "context": "Dùng với kế hoạch, quần áo, thiết kế, hành vi và hoàn cảnh.",
+      "examples": [
+        { "en": "We had to alter our plans because of the rain.", "vi": "Chúng tôi phải thay đổi kế hoạch vì trời mưa." },
+        { "en": "The tailor altered the dress to fit me better.", "vi": "Thợ may đã sửa chiếc váy để vừa với tôi hơn." },
+        { "en": "This discovery could alter our understanding of history.", "vi": "Khám phá này có thể thay đổi hiểu biết của chúng ta về lịch sử." },
+        { "en": "Please don't alter any settings on this computer.", "vi": "Vui lòng không thay đổi bất kỳ cài đặt nào trên máy tính này." },
+        { "en": "Moving abroad significantly altered her daily routine.", "vi": "Việc chuyển ra nước ngoài đã làm thay đổi đáng kể thói quen hằng ngày của cô ấy." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-anger",
+    "aiLearning": {
+      "vi": "sự tức giận; làm tức giận",
+      "usage": "Là danh từ chỉ cảm xúc tức giận mạnh, hoặc động từ chỉ việc khiến ai đó nổi giận.",
+      "context": "Dùng trong giao tiếp, quan hệ cá nhân, công việc và tin tức.",
+      "examples": [
+        { "en": "He struggled to control his anger.", "vi": "Anh ấy cố gắng kiềm chế cơn giận của mình." },
+        { "en": "She walked out of the room in anger.", "vi": "Cô ấy tức giận bước ra khỏi phòng." },
+        { "en": "The sudden price increase angered many customers.", "vi": "Việc tăng giá đột ngột đã khiến nhiều khách hàng tức giận." },
+        { "en": "His anger faded after they talked calmly.", "vi": "Cơn giận của anh ấy nguôi đi sau khi họ bình tĩnh nói chuyện." },
+        { "en": "Public anger grew over the long delays.", "vi": "Sự phẫn nộ của công chúng gia tăng vì tình trạng chậm trễ kéo dài." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-angle",
+    "aiLearning": {
+      "vi": "góc; góc nhìn, khía cạnh",
+      "usage": "Chỉ khoảng giữa hai đường hoặc bề mặt; cũng chỉ cách nhìn nhận hay tiếp cận một vấn đề.",
+      "context": "Dùng trong toán học, nhiếp ảnh, thiết kế, báo chí và thảo luận.",
+      "examples": [
+        { "en": "Hold the camera at a lower angle.", "vi": "Hãy giữ máy ảnh ở một góc thấp hơn." },
+        { "en": "The two roads meet at a sharp angle.", "vi": "Hai con đường giao nhau tạo thành một góc nhọn." },
+        { "en": "Let's look at the problem from another angle.", "vi": "Hãy nhìn vấn đề từ một góc độ khác." },
+        { "en": "The article explores the story from a local angle.", "vi": "Bài viết khai thác câu chuyện từ góc nhìn địa phương." },
+        { "en": "Adjust the angle of your chair to support your back.", "vi": "Hãy điều chỉnh góc ghế để nâng đỡ lưng của bạn." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-anniversary",
+    "aiLearning": {
+      "vi": "ngày kỷ niệm",
+      "usage": "Chỉ ngày một sự kiện quan trọng đã xảy ra vào cùng ngày trong một năm trước đó.",
+      "context": "Dùng cho hôn nhân, thành lập tổ chức, sự kiện lịch sử và cột mốc cá nhân.",
+      "examples": [
+        { "en": "We celebrated our tenth wedding anniversary in Rome.", "vi": "Chúng tôi kỷ niệm mười năm ngày cưới ở Rome." },
+        { "en": "The museum opened an exhibition for its anniversary.", "vi": "Bảo tàng đã mở một triển lãm nhân dịp kỷ niệm thành lập." },
+        { "en": "Today marks the anniversary of the historic agreement.", "vi": "Hôm nay đánh dấu ngày kỷ niệm của thỏa thuận lịch sử." },
+        { "en": "He bought her flowers for their anniversary.", "vi": "Anh ấy mua hoa tặng cô ấy nhân ngày kỷ niệm của hai người." },
+        { "en": "The company is planning a special anniversary event.", "vi": "Công ty đang lên kế hoạch cho một sự kiện kỷ niệm đặc biệt." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-annual",
+    "aiLearning": {
+      "vi": "hằng năm; tính theo năm",
+      "usage": "Tính từ mô tả sự việc xảy ra mỗi năm một lần hoặc số liệu được tính cho cả năm.",
+      "context": "Thường dùng với sự kiện, báo cáo, thu nhập, chi phí và kỳ nghỉ.",
+      "examples": [
+        { "en": "The school holds an annual sports day in May.", "vi": "Trường tổ chức ngày hội thể thao hằng năm vào tháng Năm." },
+        { "en": "Our annual meeting will take place next Friday.", "vi": "Cuộc họp thường niên của chúng ta sẽ diễn ra vào thứ Sáu tới." },
+        { "en": "The report shows a rise in annual sales.", "vi": "Báo cáo cho thấy doanh số hằng năm tăng lên." },
+        { "en": "Employees receive twenty days of annual leave.", "vi": "Nhân viên được nghỉ phép hằng năm hai mươi ngày." },
+        { "en": "The membership has an annual fee of fifty dollars.", "vi": "Gói thành viên có phí hằng năm là năm mươi đô la." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-anxious",
+    "aiLearning": {
+      "vi": "lo lắng; mong mỏi",
+      "usage": "Mô tả cảm giác lo âu về điều có thể xảy ra; anxious to do something còn có nghĩa là rất mong muốn làm gì.",
+      "context": "Dùng khi nói về sức khỏe tinh thần, kỳ thi, công việc, chờ đợi và mong muốn.",
+      "examples": [
+        { "en": "I felt anxious before the job interview.", "vi": "Tôi cảm thấy lo lắng trước buổi phỏng vấn xin việc." },
+        { "en": "Parents are anxious about their children's safety.", "vi": "Các bậc cha mẹ lo lắng về sự an toàn của con mình." },
+        { "en": "She became anxious when he didn't call.", "vi": "Cô ấy trở nên lo lắng khi anh ấy không gọi điện." },
+        { "en": "He is anxious to prove that he can lead the team.", "vi": "Anh ấy rất mong chứng minh rằng mình có thể dẫn dắt đội." },
+        { "en": "Waiting for the test results made me anxious.", "vi": "Việc chờ kết quả xét nghiệm khiến tôi lo âu." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-apparent",
+    "aiLearning": {
+      "vi": "rõ ràng, dễ nhận thấy; có vẻ như",
+      "usage": "Mô tả điều có thể thấy hoặc hiểu rõ; đôi khi nói về vẻ bề ngoài chưa chắc phản ánh sự thật.",
+      "context": "Dùng trong mô tả, phân tích, báo cáo và suy luận từ dấu hiệu.",
+      "examples": [
+        { "en": "It soon became apparent that we needed more time.", "vi": "Chẳng bao lâu sau, rõ ràng là chúng tôi cần thêm thời gian." },
+        { "en": "There was no apparent damage to the car.", "vi": "Chiếc xe không có hư hại nào dễ nhận thấy." },
+        { "en": "Her disappointment was apparent from her expression.", "vi": "Sự thất vọng của cô ấy hiện rõ qua nét mặt." },
+        { "en": "The apparent simplicity of the task is misleading.", "vi": "Vẻ đơn giản bề ngoài của nhiệm vụ này dễ gây hiểu lầm." },
+        { "en": "For no apparent reason, the screen went blank.", "vi": "Không vì lý do rõ ràng nào, màn hình bỗng tối đen." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-apparently",
+    "aiLearning": {
+      "vi": "hình như, có vẻ như; theo như được biết",
+      "usage": "Trạng từ dùng khi thông tin có vẻ đúng dựa trên điều nghe thấy hoặc quan sát được nhưng chưa hoàn toàn chắc chắn.",
+      "context": "Phổ biến trong hội thoại, kể chuyện, tin tức và suy đoán.",
+      "examples": [
+        { "en": "Apparently, the train has been delayed again.", "vi": "Hình như chuyến tàu lại bị hoãn." },
+        { "en": "She was apparently unaware of the new rule.", "vi": "Có vẻ như cô ấy không biết về quy định mới." },
+        { "en": "The restaurant is apparently very popular with locals.", "vi": "Theo như được biết, nhà hàng này rất được người dân địa phương ưa chuộng." },
+        { "en": "He left early because he was apparently feeling ill.", "vi": "Anh ấy về sớm vì hình như cảm thấy không khỏe." },
+        { "en": "Apparently, they met while studying in Canada.", "vi": "Nghe nói họ gặp nhau khi đang học ở Canada." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-appeal",
+    "aiLearning": {
+      "vi": "sự hấp dẫn; lời kêu gọi; kháng cáo",
+      "usage": "Là danh từ hoặc động từ, chỉ sức thu hút, lời đề nghị công khai giúp đỡ, hoặc yêu cầu xem xét lại quyết định pháp lý.",
+      "context": "Dùng trong quảng cáo, từ thiện, pháp luật và mô tả sở thích.",
+      "examples": [
+        { "en": "The old town has great appeal for tourists.", "vi": "Khu phố cổ có sức hấp dẫn lớn đối với du khách." },
+        { "en": "The charity launched an appeal for winter clothing.", "vi": "Tổ chức từ thiện đã phát động lời kêu gọi quyên góp quần áo mùa đông." },
+        { "en": "The lawyer plans to appeal the court's decision.", "vi": "Luật sư dự định kháng cáo quyết định của tòa án." },
+        { "en": "This simple design appeals to younger customers.", "vi": "Thiết kế đơn giản này thu hút khách hàng trẻ tuổi." },
+        { "en": "Police appealed to witnesses to come forward.", "vi": "Cảnh sát kêu gọi các nhân chứng ra trình báo." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-approach",
+    "aiLearning": {
+      "vi": "cách tiếp cận; đến gần, tiếp cận",
+      "usage": "Là danh từ chỉ phương pháp xử lý vấn đề, hoặc động từ chỉ việc đến gần người, nơi chốn hay thời điểm.",
+      "context": "Dùng trong giải quyết vấn đề, giao tiếp, giáo dục, công việc và di chuyển.",
+      "examples": [
+        { "en": "We need a different approach to this problem.", "vi": "Chúng ta cần một cách tiếp cận khác cho vấn đề này." },
+        { "en": "A stranger approached me at the station.", "vi": "Một người lạ đã đến gần tôi ở nhà ga." },
+        { "en": "As winter approaches, the days get shorter.", "vi": "Khi mùa đông đến gần, ban ngày trở nên ngắn hơn." },
+        { "en": "Her practical approach saved us a lot of time.", "vi": "Cách tiếp cận thực tế của cô ấy đã giúp chúng tôi tiết kiệm nhiều thời gian." },
+        { "en": "I approached my manager about working from home.", "vi": "Tôi đã trao đổi với quản lý về việc làm việc tại nhà." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-appropriate",
+    "aiLearning": {
+      "vi": "phù hợp, thích hợp",
+      "usage": "Mô tả điều đúng hoặc phù hợp với một hoàn cảnh, mục đích hay đối tượng cụ thể.",
+      "context": "Dùng với trang phục, hành vi, ngôn ngữ, phương pháp và quyết định.",
+      "examples": [
+        { "en": "Wear appropriate shoes for the hike.", "vi": "Hãy mang giày phù hợp cho chuyến đi bộ đường dài." },
+        { "en": "That joke wasn't appropriate for a work meeting.", "vi": "Trò đùa đó không phù hợp với một cuộc họp công việc." },
+        { "en": "Choose a gift that is appropriate for her age.", "vi": "Hãy chọn một món quà phù hợp với độ tuổi của cô ấy." },
+        { "en": "The doctor will recommend the most appropriate treatment.", "vi": "Bác sĩ sẽ đề xuất phương pháp điều trị phù hợp nhất." },
+        { "en": "Please respond in an appropriate manner.", "vi": "Vui lòng phản hồi theo cách thích hợp." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-approval",
+    "aiLearning": {
+      "vi": "sự chấp thuận, phê duyệt; sự tán thành",
+      "usage": "Chỉ sự đồng ý chính thức cho phép việc gì diễn ra hoặc thái độ đồng tình với ai hay điều gì.",
+      "context": "Dùng trong quy trình công việc, tài chính, xây dựng và quan hệ cá nhân.",
+      "examples": [
+        { "en": "The project is waiting for final approval.", "vi": "Dự án đang chờ phê duyệt cuối cùng." },
+        { "en": "You need your manager's approval before buying new equipment.", "vi": "Bạn cần sự chấp thuận của quản lý trước khi mua thiết bị mới." },
+        { "en": "The plans received approval from the city council.", "vi": "Các kế hoạch đã được hội đồng thành phố phê duyệt." },
+        { "en": "She nodded in approval after reading the proposal.", "vi": "Cô ấy gật đầu tán thành sau khi đọc đề xuất." },
+        { "en": "The loan was approved subject to credit approval.", "vi": "Khoản vay được chấp thuận với điều kiện hồ sơ tín dụng được phê duyệt." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-approve",
+    "aiLearning": {
+      "vi": "phê duyệt, chấp thuận; tán thành",
+      "usage": "Động từ chỉ việc chính thức đồng ý cho phép điều gì hoặc có ý kiến tích cực về người hay hành động.",
+      "context": "Dùng trong công việc, hành chính, tài chính và quan hệ gia đình.",
+      "examples": [
+        { "en": "The board approved the new budget yesterday.", "vi": "Hội đồng đã phê duyệt ngân sách mới hôm qua." },
+        { "en": "My parents don't approve of smoking.", "vi": "Cha mẹ tôi không tán thành việc hút thuốc." },
+        { "en": "Your supervisor must approve this request.", "vi": "Người giám sát của bạn phải phê duyệt yêu cầu này." },
+        { "en": "The bank approved our mortgage application.", "vi": "Ngân hàng đã chấp thuận hồ sơ vay mua nhà của chúng tôi." },
+        { "en": "I approve of the way she handled the complaint.", "vi": "Tôi tán thành cách cô ấy xử lý lời phàn nàn." }
+      ]
+    }
+  },
+  {
+    "id": "oxford-arise",
+    "aiLearning": {
+      "vi": "phát sinh, nảy sinh; xuất hiện",
+      "usage": "Động từ bất quy tắc arise–arose–arisen, dùng khi vấn đề, nhu cầu hoặc tình huống bắt đầu tồn tại.",
+      "context": "Thường gặp trong công việc, hợp đồng, dịch vụ và cách diễn đạt trang trọng.",
+      "examples": [
+        { "en": "Please contact me if any problems arise.", "vi": "Vui lòng liên hệ với tôi nếu có vấn đề phát sinh." },
+        { "en": "A misunderstanding arose during the meeting.", "vi": "Một sự hiểu lầm đã nảy sinh trong cuộc họp." },
+        { "en": "New opportunities may arise from this partnership.", "vi": "Những cơ hội mới có thể xuất hiện từ mối quan hệ hợp tác này." },
+        { "en": "The need for extra staff arose unexpectedly.", "vi": "Nhu cầu bổ sung nhân viên phát sinh ngoài dự kiến." },
+        { "en": "Most complaints arise from poor communication.", "vi": "Phần lớn khiếu nại bắt nguồn từ việc giao tiếp kém." }
+      ]
+    }
+  }
+]
