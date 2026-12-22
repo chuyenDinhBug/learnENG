@@ -1,0 +1,199 @@
+{
+ "id": "oxford-prospect",
+ "lemma": "prospect",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈprɒs.pekt/",
+  "us": "/ˈprɑː.spekt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the possibility that something, usually something good, might happen in the future:",
+   "ipa": {
+    "uk": "ˈprɒs.pekt",
+    "us": "ˈprɑː.spekt"
+   },
+   "examples": [
+    "realistic prospect",
+    "exciting prospect",
+    "prospect of Is there any prospect of the weather improving?"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the possibility of being successful, especially at work:",
+   "ipa": {
+    "uk": "ˈprɒs.pekt",
+    "us": "ˈprɑː.spekt"
+   },
+   "examples": [
+    "good prospects"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "the idea of something that will or might happen in the future:",
+   "ipa": {
+    "uk": "ˈprɒs.pekt",
+    "us": "ˈprɑː.spekt"
+   },
+   "examples": [
+    "prospect of The prospect of spending three whole days with her fills me with horror.",
+    "at the prospect of I'm very excited at the prospect of seeing her again.",
+    "face the prospect of We face the prospect of having to start all over again."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person who might be chosen, for example as an employee:",
+   "ipa": {
+    "uk": "ˈprɒs.pekt",
+    "us": "ˈprɑː.spekt"
+   },
+   "examples": [
+    "We'll be interviewing four more prospects for the jobs this afternoon."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a good view of a large land area or of a city:",
+   "ipa": {
+    "uk": "ˈprɒs.pekt",
+    "us": "ˈprɑː.spekt"
+   },
+   "examples": [
+    "prospect of From the restaurant there was a marvellous prospect of the valley and the mountains beyond.",
+    "prospect over The villa possessed a fine prospect over the sea."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to search for gold, oil, or other valuable substances on or under the surface of the earth:",
+   "ipa": {
+    "uk": "ˈprɒs.pekt",
+    "us": "ˈprɑː.spekt"
+   },
+   "examples": [
+    "prospect for Several foreign exploration groups are prospecting for oil in the region."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the possibility or likelihood that something will happen:",
+   "ipa": null,
+   "examples": [
+    "[ C ] Losing the elections is a prospect that still appears unlikely.",
+    "[ U ] She smiled at the prospect of seeing him again.",
+    "[ pl ] Prospects (= Chances for success) in the computer industry are excellent."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to search for gold, oil, or other valuable substances on or under the surface of the earth",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the possibility that something might happen in the future, especially something good:",
+   "ipa": null,
+   "examples": [
+    "there is little/no prospect of sth There is little prospect of the trade embargo being lifted this year.",
+    "Is there any prospect that serious change in the administration's economic policies could emerge from this session?"
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the possibility of being successful in the future:",
+   "ipa": null,
+   "examples": [
+    "The market remains sceptical about the bank's prospects.",
+    "prospects for sth Investors are becoming increasingly excited about prospects for the new drug.",
+    "The growth prospects of the medical and health care equipment industry are promising."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "likely to happen in future:",
+   "ipa": null,
+   "examples": [
+    "Another rise in interest rates is in prospect."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the fact that something might or will happen in the future:",
+   "ipa": null,
+   "examples": [
+    "The company faces the prospect of a new competitor entering the market with a better offer.",
+    "These sanctions raise the prospect of a damaging Pacific trade war."
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a possible future customer:",
+   "ipa": null,
+   "examples": [
+    "Frequently, a salesperson has only a limited amount of time for contact with customers and prospects."
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person who might be chosen as an employee:",
+   "ipa": null,
+   "examples": [
+    "a prospect for sth We will interview four more prospects for the post this afternoon."
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone or something that is likely to succeed in the future:",
+   "ipa": null,
+   "examples": [
+    "This product was clearly a better prospect for advertisers."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to try to achieve, create, or find something:",
+   "ipa": null,
+   "examples": [
+    "prospect for sth The internet promises one of the cheapest methods of prospecting for new clients."
+   ]
+  }
+ ]
+}

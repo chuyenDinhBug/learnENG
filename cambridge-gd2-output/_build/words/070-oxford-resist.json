@@ -1,0 +1,105 @@
+{
+ "id": "oxford-resist",
+ "lemma": "resist",
+ "cefr": "B2",
+ "pos": "phrasal verb",
+ "ipa": {
+  "uk": "/rɪˈzɪst/",
+  "us": "/rɪˈzɪst/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "phrasal verb",
+   "senseEn": "to fight against something or someone that is attacking you:",
+   "ipa": {
+    "uk": "rɪˈzɪst",
+    "us": "rɪˈzɪst"
+   },
+   "examples": [
+    "The soldiers resisted (the enemy attacks) for two days."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "to refuse to accept or be changed by something:",
+   "ipa": {
+    "uk": "rɪˈzɪst",
+    "us": "rɪˈzɪst"
+   },
+   "examples": [
+    "The party leader resisted demands for his resignation.",
+    "He tried to run away from the police and was charged with resisting arrest.",
+    "The new hybrid crops are much better at resisting disease."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "to stop yourself from doing something that you want to do:",
+   "ipa": {
+    "uk": "rɪˈzɪst",
+    "us": "rɪˈzɪst"
+   },
+   "examples": [
+    "I can never resist temptation/chocolate/the urge to laugh.",
+    "[ + -ing verb ] She couldn't resist laughing at him in those clothes."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to fight against or oppose something or someone:",
+   "ipa": null,
+   "examples": [
+    "[ T ] Students want to discover the truth themselves, and they resist having conclusions forced upon them."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "To resist is also to keep or stop yourself from doing something:",
+   "ipa": null,
+   "examples": [
+    "[ T ] I couldn’t resist laughing at him."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to fight against something or someone:",
+   "ipa": null,
+   "examples": [
+    "The group resisted for several weeks.",
+    "The computers resisted the virus."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to refuse to accept or be changed by something:",
+   "ipa": null,
+   "examples": [
+    "The party resisted the spending cuts."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to stop yourself from doing something that you want to do:",
+   "ipa": null,
+   "examples": [
+    "Resisting the temptation to tuck into pension income early is vital."
+   ]
+  }
+ ]
+}

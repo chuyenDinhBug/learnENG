@@ -1,0 +1,4699 @@
+[
+  {
+    "id": "oxford-efficient",
+    "senses": [
+      {
+        "vi": "làm việc hoặc hoạt động một cách nhanh chóng, hiệu quả và có tổ chức",
+        "examples": [
+          "Hệ thống giao thông của thành phố này là một trong những hệ thống hiệu quả nhất châu Âu.",
+          "Chúng tôi cần một người thực sự năng suất, có thể tổ chức văn phòng và khiến mọi việc vận hành trơn tru."
+        ]
+      },
+      {
+        "vi": "làm việc theo cách không lãng phí tài nguyên (= thứ có giá trị như nhiên liệu, nước hoặc tiền bạc)",
+        "examples": [
+          "Động cơ ô tô hiện đại tiết kiệm nhiên liệu hơn nhiều.",
+          "Hãy thử thay những bóng đèn của bạn bằng những bóng đèn tiết kiệm hơn."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-elderly",
+    "senses": [
+      {
+        "vi": "từ lịch sự chỉ người già; cao tuổi",
+        "examples": [
+          "họ hàng/cha mẹ cao tuổi"
+        ]
+      },
+      {
+        "vi": "những người cao tuổi được xem như một nhóm",
+        "examples": [
+          "Thành phố đang xây nhà ở mới cho người cao tuổi."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-elect",
+    "senses": [
+      {
+        "vi": "quyết định hoặc lựa chọn, đặc biệt là chọn một người cho một công việc cụ thể bằng cách bỏ phiếu; bầu cử",
+        "examples": [
+          "Tổng thống được bầu với nhiệm kỳ bốn năm.",
+          "Chúng tôi đã bầu anh ấy làm đại diện của chúng tôi.",
+          "Bà ấy được bầu làm Chủ tịch Hội đồng quản trị."
+        ]
+      },
+      {
+        "vi": "chọn làm một việc cụ thể nào đó",
+        "examples": [
+          "Cô ấy đã chọn nghỉ hưu sớm thay vì chuyển đến địa điểm làm việc mới."
+        ]
+      },
+      {
+        "vi": "trong Kinh Thánh, những người được Chúa chọn",
+        "examples": []
+      },
+      {
+        "vi": "bất kỳ nhóm người nào được tuyển chọn đặc biệt vì những phẩm chất riêng của họ",
+        "examples": []
+      },
+      {
+        "vi": "người được bầu làm tổng thống, thủ tướng, v.v. nhưng chưa bắt đầu công việc; người đắc cử",
+        "examples": [
+          "Tổng thống đắc cử đã và đang chuẩn bị nhậm chức vào tháng Một."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-elsewhere",
+    "senses": [
+      {
+        "vi": "ở, trong, từ hoặc đến một nơi khác hay những nơi khác; bất cứ nơi nào hoặc một nơi nào đó khác; nơi khác",
+        "examples": [
+          "Báo cáo xem xét tăng trưởng kinh tế ở châu Âu và các nơi khác.",
+          "Họ không tìm được thứ mình muốn nên quyết định tìm ở nơi khác."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-emerge",
+    "senses": [
+      {
+        "vi": "xuất hiện bằng cách đi ra từ thứ gì đó hoặc từ phía sau thứ gì đó",
+        "examples": [
+          "Cô ấy bước ra từ biển, tím tái vì lạnh."
+        ]
+      },
+      {
+        "vi": "đi tới hồi kết của một giai đoạn hoặc trải nghiệm khó khăn; thoát ra, vượt qua",
+        "examples": [
+          "Hoàng tử đã thoát ra khỏi vụ bê bối mà không hề hấn gì."
+        ]
+      },
+      {
+        "vi": "trở nên được biết đến, đặc biệt là nhờ xem xét hoặc đặt câu hỏi về điều đó; được phanh phui, lộ ra, nổi lên",
+        "examples": [
+          "Sự thật đằng sau vụ bê bối cuối cùng chắc chắn sẽ được phanh phui.",
+          "Một điều đã được tiết lộ là các cuộc đàm phán bí mật đã diễn ra giữa hai công ty trước khi thương vụ mua lại được công bố.",
+          "Cô ấy là ca sĩ người Anh mới nổi đầy hứa hẹn nhất trên làng nhạc pop trong một thập kỷ qua."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-emotional",
+    "senses": [
+      {
+        "vi": "thuộc về cảm xúc",
+        "examples": [
+          "Bác sĩ tôi nói vấn đề thuộc về mặt tâm lý nhiều hơn là thể chất.",
+          "sự kết nối cảm xúc",
+          "sự đau khổ về tinh thần"
+        ]
+      },
+      {
+        "vi": "có và thể hiện những cảm xúc mạnh mẽ; xúc động, đầy cảm xúc",
+        "examples": [
+          "Tôi đã rất xúc động trong buổi lễ cưới.",
+          "Anh ấy trở nên rất xúc động khi tôi nói cho anh ấy biết tôi đang mang thai.",
+          "Tổng thống đã đưa ra lời kêu gọi đầy cảm xúc để chấm dứt các vụ giết người."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-emphasis",
+    "senses": [
+      {
+        "vi": "tầm quan trọng hoặc sự chú ý đặc biệt dành cho điều gì đó; sự nhấn mạnh, sự coi trọng",
+        "examples": [
+          "Tôi nghĩ chúng ta nên nhấn mạnh vào việc phòng bệnh nhiều như nhấn mạnh vào việc chữa bệnh.",
+          "Các trường học ở đây rất coi trọng bài tập viết và ngữ pháp."
+        ]
+      },
+      {
+        "vi": "trọng âm, nhấn giọng khi nói một từ hoặc một phần của từ",
+        "examples": [
+          "Trọng âm rơi vào âm tiết cuối cùng.",
+          "Bạn đặt trọng âm vào đâu trong từ \"controversy\"?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-emphasize",
+    "senses": [
+      {
+        "vi": "cho thấy điều gì đó rất quan trọng hoặc đáng được chú ý; nhấn mạnh",
+        "examples": [
+          "Tôi chỉ muốn nhấn mạnh việc mọi người học ngoại ngữ quan trọng như thế nào.",
+          "Ông ấy nhấn mạnh rằng tất cả những người tham gia nghiên cứu đều là tình nguyện viên.",
+          "Bạn có thể dùng chữ in nghiêng hoặc chữ in hoa để nhấn mạnh một từ trong bài viết."
+        ]
+      },
+      {
+        "vi": "làm cho điều gì đó nổi bật hoặc rõ ràng hơn",
+        "examples": [
+          "Một cách hay để nhấn mạnh sự quan tâm của bạn đến công việc là viết một email tiếp theo sau buổi phỏng vấn."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-enable",
+    "senses": [
+      {
+        "vi": "làm cho ai đó có thể làm điều gì đó, hoặc làm cho điều gì đó có thể xảy ra; giúp cho, tạo điều kiện",
+        "examples": [
+          "Việc tin học hóa sẽ giúp chúng tôi cắt giảm một nửa chi phí sản xuất."
+        ]
+      },
+      {
+        "vi": "cho phép hoặc tạo điều kiện khiến ai đó có hành vi gây hại cho bản thân; tiếp tay",
+        "examples": [
+          "Việc tiếp tay hoặc ủng hộ bất kỳ người nghiện nào tái nghiện một loại ma túy là điều sai trái.",
+          "Các bậc cha mẹ phải luôn tự hỏi liệu mình có đang tiếp tay cho con sử dụng ma túy hay không."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-encounter",
+    "senses": [
+      {
+        "vi": "cuộc gặp gỡ, đặc biệt là tình cờ gặp gỡ",
+        "examples": [
+          "Tôi đã có một cuộc chạm trán đáng sợ với một con lợn rừng.",
+          "Cuộc họp này sẽ là lần gặp gỡ đầu tiên giữa các nhà lãnh đạo đảng kể từ sau cuộc bầu cử."
+        ]
+      },
+      {
+        "vi": "cuộc gặp gỡ ân ái, thường là với người chưa từng quen biết",
+        "examples": []
+      },
+      {
+        "vi": "cuộc chạm trán, đối đầu giữa hai đội trong thi đấu thể thao",
+        "examples": [
+          "Trong cuộc chạm trán gần nhất với Italia, tuyển Anh đã thắng 3–2."
+        ]
+      },
+      {
+        "vi": "tình cờ gặp ai đó; gặp bất ngờ",
+        "examples": [
+          "Trên đường về nhà, họ tình cờ gặp một người phụ nữ bán hoa."
+        ]
+      },
+      {
+        "vi": "trải qua điều gì đó, đặc biệt là điều gì đó khó chịu; gặp phải",
+        "examples": [
+          "Lần đầu tiên bạn gặp phải những khó khăn này là khi nào?",
+          "Quân đội được cho là đang gặp phải sự kháng cự đáng kể."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-engage",
+    "senses": [
+      {
+        "vi": "thuê ai đó làm việc; mướn",
+        "examples": [
+          "Tôi đã thuê một thư ký để xử lý tất cả giấy tờ của mình.",
+          "Chúng tôi đang thuê dịch vụ của một chuyên viên quản trị chuyên nghiệp."
+        ]
+      },
+      {
+        "vi": "thu hút ai đó quan tâm đến điều gì và khiến họ tiếp tục suy nghĩ về nó",
+        "examples": [
+          "Cuộc tranh luận về an toàn thực phẩm đã thu hút sự chú ý của cả nước.",
+          "Nếu một cuốn sách không thu hút được hứng thú của tôi trong vài trang đầu, tôi thường không đọc tiếp."
+        ]
+      },
+      {
+        "vi": "tham gia hoặc tiếp xúc, giao tiếp với ai đó hoặc điều gì đó",
+        "examples": [
+          "Nó là một đứa trẻ thông minh nhưng ở lớp nó không thực sự tham gia.",
+          "Cứ tránh xa anh ta càng nhiều càng tốt, và đừng giao tiếp với anh ta."
+        ]
+      },
+      {
+        "vi": "làm cho một bộ phận của máy ăn khớp và chuyển động cùng với một bộ phận khác của máy",
+        "examples": [
+          "Khi bánh răng lớn ăn khớp với bánh răng nhỏ hơn, cối xay sẽ bắt đầu quay."
+        ]
+      },
+      {
+        "vi": "tấn công hoặc bắt đầu giao chiến với ai đó",
+        "examples": [
+          "Máy bay địch tấn công quân đội khi họ tiến vào vùng núi."
+        ]
+      },
+      {
+        "vi": "dạy ai đó, đặc biệt là một lớp trẻ em, hoặc khiến ai đó bận rộn",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-enhance",
+    "senses": [
+      {
+        "vi": "nâng cao chất lượng, số lượng hoặc sức mạnh của điều gì đó; tăng cường",
+        "examples": [
+          "Những vụ bê bối này sẽ không nâng cao uy tín của tổ chức."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-enquiry",
+    "senses": [
+      {
+        "vi": "→ inquiry (xem inquiry: sự hỏi thăm; sự điều tra)",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-ensure",
+    "senses": [
+      {
+        "vi": "làm cho điều gì đó chắc chắn xảy ra; bảo đảm",
+        "examples": [
+          "Hãng hàng không đang thực hiện các biện pháp để bảo đảm an toàn trên máy bay của mình.",
+          "Vai trò của cảnh sát là bảo đảm luật pháp được tuân thủ.",
+          "Chiến thắng 2–0 hôm nay đã bảo đảm cho đội tuyển Italia một suất vào chung kết Cúp."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-enthusiasm",
+    "senses": [
+      {
+        "vi": "cảm giác hăng hái, say mê một môn học hoặc hoạt động nào đó và mong muốn tham gia vào nó; lòng nhiệt tình",
+        "examples": [
+          "Một trong những điều thú vị khi dạy trẻ nhỏ là sự hào hứng của chúng.",
+          "Sau vụ tai nạn, anh ấy mất hết hứng thú với môn thể thao này.",
+          "Tôi không thể nhen nhóm được chút hứng thú nào cho toàn bộ dự án này."
+        ]
+      },
+      {
+        "vi": "một môn học hoặc hoạt động mà bạn rất quan tâm; niềm đam mê",
+        "examples": [
+          "Một trong những đam mê lớn nhất của ông ấy là yoga."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-enthusiastic",
+    "senses": [
+      {
+        "vi": "thể hiện sự hăng hái, nhiệt tình; hào hứng",
+        "examples": [
+          "Bạn có vẻ không hào hứng lắm với bữa tiệc - tối nay bạn không muốn đi à?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-entire",
+    "senses": [
+      {
+        "vi": "trọn vẹn, không thiếu gì; toàn bộ, cả",
+        "examples": [
+          "Họ cùng nhau ăn trọn một cái bánh.",
+          "Anh ấy đã ngủ suốt cả chuyến đi.",
+          "Họ nhận được một bộ dao nĩa bạc đầy đủ làm quà cưới."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-entirely",
+    "senses": [
+      {
+        "vi": "hoàn toàn",
+        "examples": [
+          "Tôi thừa nhận đó hoàn toàn là lỗi của tôi.",
+          "Công ty gần như hoàn toàn do những người đàn ông trung niên điều hành."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-establish",
+    "senses": [
+      {
+        "vi": "thành lập một công ty hoặc tổ chức có thể tồn tại lâu dài; khai trương, xác lập",
+        "examples": [
+          "Nhà máy bia được thành lập năm 1822.",
+          "Những phương pháp làm việc này được thiết lập vào thế kỷ trước."
+        ]
+      },
+      {
+        "vi": "bắt đầu thiết lập mối quan hệ hoặc giao tiếp với một người, công ty, quốc gia hoặc tổ chức khác",
+        "examples": [
+          "Cần thiết lập các kênh giao tiếp hiệu quả giữa nhân viên, phụ huynh, học sinh và các tổ chức bên ngoài.",
+          "Anh ấy gặp khó khăn trong việc thiết lập mối quan hệ thân thiết với bất kỳ ai."
+        ]
+      },
+      {
+        "vi": "làm cho điều gì đó hoặc ai đó được công nhận hoặc trở nên quen thuộc ở một nơi, vị trí, v.v.; khẳng định, tạo dựng",
+        "examples": [
+          "Tiếng xấu về sự cẩu thả của ông ấy đã được lập nên từ lâu trước khi những vấn đề gần đây phát sinh.",
+          "Ông ấy đã khẳng định mình là một nguồn thông tin đáng tin cậy.",
+          "Sau ba tháng, chúng tôi đã ổn định tốt trong công việc mới."
+        ]
+      },
+      {
+        "vi": "đứng vững ở vị trí thành công trong một thời gian dài; tạo dựng vị thế",
+        "examples": [
+          "Việc tạo dựng vị thế trong một thị trường cạnh tranh như vậy hẳn không hề dễ dàng."
+        ]
+      },
+      {
+        "vi": "xác minh hoặc tìm được bằng chứng về điều gì đó; chứng minh",
+        "examples": [
+          "Trước khi hành động, chúng ta phải xác minh sự thật.",
+          "Bạn có thể xác minh cô ấy đã rời nhà lúc mấy giờ/liệu cô ấy có rời nhà không.",
+          "Chúng tôi đã xác minh rằng bà ấy sinh năm 1900."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-estate",
+    "senses": [
+      {
+        "vi": "khu đất lớn ở vùng quê thuộc sở hữu của một gia đình hoặc tổ chức, thường dùng để trồng trọt hoặc chăn nuôi; điền trang",
+        "examples": [
+          "Đó là một điền trang nông thôn điển hình với ngôi nhà lớn cho chủ sở hữu, các công trình trang trại và nhà ở của nhân công."
+        ]
+      },
+      {
+        "vi": "toàn bộ tài sản mà một người sở hữu khi qua đời; di sản",
+        "examples": [
+          "Bà ấy để lại toàn bộ di sản cho cháu gái."
+        ]
+      },
+      {
+        "vi": "một cụm công trình, thường là nhà ở, được xây dựng theo quy hoạch; khu dân cư, khu quy hoạch",
+        "examples": [
+          "Chúng tôi lớn lên trong cảnh nghèo ở một khu quy hoạch nội đô.",
+          "Họ chuyển vào một căn nhà bốn phòng ngủ trong một khu dân cư mới."
+        ]
+      },
+      {
+        "vi": "xe hơi có nhiều khoảng trống phía sau ghế sau và một cửa phụ phía sau để xếp các vật lớn; xe toa vận tải",
+        "examples": []
+      },
+      {
+        "vi": "một trạng thái tồn tại; cương vị, vị thế",
+        "examples": [
+          "cương vị thiêng liêng của hôn nhân"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-estimate",
+    "senses": [
+      {
+        "vi": "ước tính hoặc ước lượng chi phí, kích thước, giá trị, v.v. của điều gì đó",
+        "examples": [
+          "Các nguồn tin chính phủ ước tính giá vé đường sắt sẽ tăng 50 phần trăm trong dài hạn.",
+          "Họ ước tính chuyến đi sẽ mất ít nhất hai tuần.",
+          "Thật khó để ước tính có bao nhiêu cây đã bị phá hủy."
+        ]
+      },
+      {
+        "vi": "sự ước tính về kích thước, giá trị, số lượng, chi phí, v.v. của điều gì đó; con số ước tính, báo giá",
+        "examples": [
+          "Số người nộp đơn đăng ký khóa học là 120 so với con số ước tính ban đầu từ 50 đến 100.",
+          "Chúng tôi sẽ chấp nhận báo giá thấp nhất trong ba báo giá cho công trình xây dựng.",
+          "Các ước tính thận trọng đưa mức lương của ông ấy vào khoảng 4 triệu đô la một năm."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-ethical",
+    "senses": [
+      {
+        "vi": "thuộc về quan niệm về điều gì đúng và sai về mặt đạo đức; đạo đức",
+        "examples": [
+          "các vấn đề đạo đức và pháp lý",
+          "những tình huống khó xử về đạo đức xung quanh nghiên cứu di truyền"
+        ]
+      },
+      {
+        "vi": "đúng đắn về mặt đạo đức",
+        "examples": [
+          "thực hành/kinh doanh có đạo đức",
+          "một quy trình y tế mà hầu hết mọi người tin là có đạo đức"
+        ]
+      },
+      {
+        "vi": "Một công ty có đạo đức hoạt động theo cách cố gắng không gây hại cho xã hội hoặc môi trường; đầu tư có đạo đức là tiền được đầu tư vào một công ty như vậy; có đạo đức",
+        "examples": [
+          "Chúng tôi cam kết thực hành kinh doanh có đạo đức.",
+          "Bà ấy là một phần của phong trào đang phát triển được gọi là đầu tư có đạo đức.",
+          "Họ tự nhận là nhà tư vấn đầu tư duy nhất ở Anh chuyên xử lý các quỹ xanh và có đạo đức."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-evaluate",
+    "senses": [
+      {
+        "vi": "đánh giá hoặc tính toán chất lượng, tầm quan trọng, số lượng hoặc giá trị của điều gì đó",
+        "examples": [
+          "Không thể đánh giá những kết quả này nếu không biết thêm về các phương pháp nghiên cứu được sử dụng.",
+          "Chúng ta sẽ cần đánh giá xem vật liệu mới chịu được sự hao mòn như thế nào."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-evil",
+    "senses": [
+      {
+        "vi": "xấu xa về mặt đạo đức, độc ác hoặc rất khó chịu",
+        "examples": [
+          "một nhà độc tài độc ác",
+          "Những người này chỉ đơn giản là độc ác."
+        ]
+      },
+      {
+        "vi": "Nếu thời tiết hoặc mùi gì đó được gọi là evil thì nó rất khó chịu",
+        "examples": []
+      },
+      {
+        "vi": "điều gì đó rất xấu và có hại; tệ nạn, tai họa",
+        "examples": [
+          "Mỗi nhà lãnh đạo mới lại đổ lỗi cho người tiền nhiệm về mọi tệ nạn trong quá khứ.",
+          "Nghiện ma túy là một trong những tệ nạn xã hội lớn thời nay.",
+          "Vì nền hòa bình lâu dài, lựa chọn quân sự là phương án ít tệ hại hơn trong hai lựa chọn không hay."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-examination",
+    "senses": [
+      {
+        "vi": "việc xem xét hoặc nghiên cứu kỹ điều gì đó để tìm hiểu, khám phá ra điều gì; sự khám nghiệm, sự kiểm tra",
+        "examples": [
+          "một cuộc khám nghiệm tử thi",
+          "Tôi đã phải kiểm tra y tế khi tham gia chương trình lương hưu.",
+          "Các bằng chứng vẫn đang được xem xét."
+        ]
+      },
+      {
+        "vi": "một kỳ thi; kỳ kiểm tra",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-excuse",
+    "senses": [
+      {
+        "vi": "tha thứ cho ai đó hoặc điều gì đó",
+        "examples": [
+          "Xin lỗi vì tôi đến muộn - xe buýt bị trễ.",
+          "Không có gì có thể tha thứ cho kiểu hành vi đó.",
+          "Không khoản bồi thường tài chính nào có thể tha thứ cho cách công ty thực hiện chính sách của mình."
+        ]
+      },
+      {
+        "vi": "cho phép ai đó không làm hoặc không tham dự việc gì mà bình thường họ phải làm",
+        "examples": [
+          "Tôi đã xin giáo viên cho phép miễn tập khúc côn cầu vì đầu gối tôi vẫn còn đau.",
+          "Xin phép cho tôi rời khỏi phần còn lại của cuộc họp - tôi vừa nhận một cuộc điện thoại cần tôi xử lý ngay.",
+          "Bạn được phép đi rồi."
+        ]
+      },
+      {
+        "vi": "một cách lịch sự để thu hút sự chú ý của ai đó, đặc biệt là người bạn không quen biết; Xin lỗi",
+        "examples": [
+          "Xin lỗi, xe buýt này có đi đến phố Oxford không?"
+        ]
+      },
+      {
+        "vi": "dùng để lịch sự nhờ ai đó tránh đường để bạn đi qua; Xin lỗi (xin qua)",
+        "examples": [
+          "Xin lỗi, cho tôi đi qua được không?"
+        ]
+      },
+      {
+        "vi": "dùng để lịch sự nói với ai đó rằng bạn đang rời đi; Xin phép",
+        "examples": [
+          "Xin phép một chút, tôi sẽ quay lại ngay."
+        ]
+      },
+      {
+        "vi": "dùng để xin lỗi vì điều gì đó bạn vô tình làm; Xin lỗi",
+        "examples": [
+          "Tôi ngồi nhầm chỗ của bạn à? Xin lỗi nhé."
+        ]
+      },
+      {
+        "vi": "nói trước khi phản đối ai đó; Xin lỗi nhưng",
+        "examples": [
+          "Xin lỗi, nhưng anh không đang quên điều gì đó sao?"
+        ]
+      },
+      {
+        "vi": "dùng để lịch sự nhờ ai đó nhắc lại điều họ đã nói vì bạn không nghe rõ; Xin lỗi (vừa nói gì)",
+        "examples": [
+          "Xin lỗi, tôi không nghe rõ điều bạn vừa nói."
+        ]
+      },
+      {
+        "vi": "một lý do bạn đưa ra để giải thích vì sao mình làm điều gì sai",
+        "examples": [
+          "Anh ta nên có một lý do chính đáng cho việc đến muộn.",
+          "Họ nhận xét rằng cô ấy có lý do hợp lệ cho sai sót hành chính đó.",
+          "Tôi chưa bao giờ biết anh ấy bỏ lỡ một cuộc họp - tôi chắc chắn anh ấy sẽ có lý do."
+        ]
+      },
+      {
+        "vi": "một lý do giả vờ bạn đưa ra để giải thích vì sao mình làm điều gì đó",
+        "examples": [
+          "Cô ấy chỉ đang tìm cớ để gọi cho anh ta.",
+          "Mọi lý do đều có thể là cớ để được nghỉ lễ!"
+        ]
+      },
+      {
+        "vi": "giải thích vì sao bạn không thể có mặt ở đâu đó; trình lý do về việc vắng mặt",
+        "examples": [
+          "Xin hãy trình lý do vắng mặt của tôi trong cuộc họp thứ Sáu."
+        ]
+      },
+      {
+        "vi": "đưa ra những lý do không thật vì sao bạn không thể làm điều gì đó",
+        "examples": [
+          "Bạn luôn viện cớ để không giúp tôi."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-executive",
+    "senses": [
+      {
+        "vi": "người ở vị trí cao, đặc biệt trong kinh doanh, người đưa ra quyết định và thực thi chúng; giám đốc điều hành",
+        "examples": [
+          "Bà ấy hiện là giám đốc điều hành cấp cao, đã thăng tiến từng bước trong công ty."
+        ]
+      },
+      {
+        "vi": "cơ quan hành pháp; nhánh hành pháp của chính phủ chịu trách nhiệm bảo đảm các luật và quyết định được thực thi",
+        "examples": []
+      },
+      {
+        "vi": "một nhóm người điều hành một doanh nghiệp hoặc một tổ chức; ban điều hành",
+        "examples": [
+          "Ban điều hành của công đoàn nhân viên y tế đã chấp nhận mức tăng lương đề xuất thay mặt cho các thành viên."
+        ]
+      },
+      {
+        "vi": "thuộc về việc ra quyết định và quản lý doanh nghiệp, hoặc phù hợp với những người có vị trí quan trọng trong kinh doanh; điều hành, dành cho giới quản lý cấp cao",
+        "examples": [
+          "Kỹ năng điều hành của ông ấy sẽ rất hữu ích cho công ty.",
+          "xe hơi dành cho giới điều hành",
+          "một dãy phòng điều hành"
+        ]
+      },
+      {
+        "vi": "thuộc về cơ quan hành pháp của chính phủ chịu trách nhiệm bảo đảm các luật và quyết định được thực thi",
+        "examples": [
+          "nhánh hành pháp"
+        ]
+      },
+      {
+        "vi": "người ở vị trí cao, đặc biệt trong kinh doanh, người đưa ra quyết định và hành động theo chúng",
+        "examples": [
+          "một giám đốc điều hành cấp cao"
+        ]
+      },
+      {
+        "vi": "Nhánh hành pháp của chính phủ Hoa Kỳ, bao gồm tổng thống, nội các và một số bộ, quản lý các nhiệm vụ của chính phủ và luật pháp",
+        "examples": []
+      },
+      {
+        "vi": "người có vị trí quan trọng trong kinh doanh, đưa ra quyết định và thực thi chúng; giám đốc điều hành",
+        "examples": [
+          "Diễn đàn Kinh tế Thế giới là cuộc họp thường niên tại Thụy Sĩ, nơi các nhà lãnh đạo chính trị và giám đốc điều hành doanh nghiệp thảo luận các vấn đề kinh tế.",
+          "một giám đốc điều hành cấp cao/cấp cao nhất",
+          "một giám đốc quảng cáo/tiếp thị/dầu mỏ"
+        ]
+      },
+      {
+        "vi": "một nhóm người điều hành một tổ chức; ban điều hành",
+        "examples": [
+          "Ban điều hành của công đoàn nhân viên y tế đã chấp nhận mức tăng lương đề xuất thay mặt cho các thành viên."
+        ]
+      },
+      {
+        "vi": "cơ quan hành pháp của chính phủ chịu trách nhiệm bảo đảm các luật và quyết định được thực thi, thay vì ban hành luật; nhánh hành pháp",
+        "examples": [
+          "Việc kiểm soát và cân bằng được đảm bảo nhờ sự phân quyền giữa tư pháp, hành pháp và lập pháp."
+        ]
+      },
+      {
+        "vi": "thuộc về việc ra quyết định và quản lý doanh nghiệp hoặc chính phủ; điều hành",
+        "examples": [
+          "Một quyết định điều hành đã được đưa ra để chuyển đến một địa điểm khác.",
+          "Kim tự tháp tổ chức có ban quản lý điều hành ở đỉnh và giám sát viên cùng nhân viên ở đáy."
+        ]
+      },
+      {
+        "vi": "có hoặc liên quan đến quyền hành động đối với các quyết định; chấp hành, hành pháp",
+        "examples": [
+          "Việc định hình lại văn hóa doanh nghiệp xoay quanh nhu cầu của toàn bộ tổ chức đòi hỏi sự lãnh đạo điều hành.",
+          "IMF chịu trách nhiệm đầy đủ trước các thành viên của mình thông qua hội đồng điều hành gồm 24 thành viên."
+        ]
+      },
+      {
+        "vi": "thuộc về các giám đốc điều hành (= người quan trọng trong công ty chuyên đưa ra quyết định)",
+        "examples": [
+          "một cuộc bổ nhiệm/công việc/vị trí điều hành",
+          "tiền thưởng/mức lương cho giới điều hành",
+          "Họ bổ nhiệm một nhân viên định cư ở cấp điều hành."
+        ]
+      },
+      {
+        "vi": "phù hợp cho những người có vị trí quan trọng trong kinh doanh; dành cho giới điều hành",
+        "examples": [
+          "một chiếc máy bay phản lực dành cho giới điều hành",
+          "Ông ấy uống một ly đồ uống tại phòng chờ ở sân bay dành cho giới điều hành trước khi lên máy bay.",
+          "Ông ấy làm việc trong khu văn phòng điều hành của Hãng hàng không Northwest."
+        ]
+      },
+      {
+        "vi": "đắt tiền và có chất lượng cao; hạng sang",
+        "examples": [
+          "một chiếc xe hơi/căn hộ/ngôi nhà hạng sang"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-existence",
+    "senses": [
+      {
+        "vi": "thực tế rằng điều gì đó hoặc ai đó đang tồn tại",
+        "examples": [
+          "Nhiều người đặt câu hỏi về sự tồn tại của Chúa.",
+          "Vũ trụ học hiện đại tin rằng vũ trụ hình thành cách đây khoảng 15 tỷ năm.",
+          "Công ty kịch mà họ lập ra vẫn còn tồn tại cho đến ngày nay."
+        ]
+      },
+      {
+        "vi": "một cách sống cụ thể; cuộc sống, sự sinh tồn",
+        "examples": [
+          "Cô ấy sống một cuộc đời khốn khổ trong khi sống cùng anh ta."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-expectation",
+    "senses": [
+      {
+        "vi": "cảm giác rằng những điều tốt đẹp sẽ xảy ra trong tương lai; kỳ vọng",
+        "examples": [
+          "Kỳ nghỉ đã đáp ứng mọi kỳ vọng của chúng tôi.",
+          "Tôi nghe nói cô ấy là một quản lý xuất sắc nên tôi có kỳ vọng cao.",
+          "Kỳ vọng của bạn cho công việc này là gì?"
+        ]
+      },
+      {
+        "vi": "cảm giác mong đợi điều gì đó sẽ xảy ra; sự mong đợi",
+        "examples": [
+          "Chúng tôi kỳ vọng rằng Vương quốc Anh sẽ hạ lãi suất.",
+          "Có kỳ vọng nào về sự thay đổi ở thời điểm này không?",
+          "Họ dự định tổ chức một cuộc phản đối với kỳ vọng sẽ bị bắt."
+        ]
+      },
+      {
+        "vi": "khác với điều được mong đợi",
+        "examples": [
+          "Trái với mọi dự đoán, cô ấy đã được học viện chấp nhận."
+        ]
+      },
+      {
+        "vi": "cố gắng khuyến khích người khác mong đợi một kết quả tồi tệ, để họ không bị thất vọng và có thể vui bất ngờ",
+        "examples": [
+          "Dự đoán thua lỗ nặng, chiến dịch của ông ấy đã bắt đầu định hướng kỳ vọng.",
+          "Khi chờ đợi quyết định của hội đồng, những người ủng hộ mỗi bên cố gắng định hướng kỳ vọng.",
+          "Với hy vọng định hướng kỳ vọng, công ty đang nói công khai rằng mục tiêu duy nhất của họ là đạt được kết quả của quý trước."
+        ]
+      },
+      {
+        "vi": "cảm giác hoặc niềm tin rằng điều gì đó sẽ hoặc nên xảy ra; sự kỳ vọng",
+        "examples": [
+          "Xét theo điểm số của cậu ấy, có rất ít hy vọng cậu ấy vào được trường y.",
+          "Các dự đoán năm ngoái đã thấp hơn một chút so với kỳ vọng."
+        ]
+      },
+      {
+        "vi": "điều bạn tin hoặc hy vọng sẽ xảy ra trong tương lai; kỳ vọng",
+        "examples": [
+          "Giờ đây kỳ vọng chỉ là 81 xu mỗi cổ phiếu, theo một cuộc khảo sát với hơn chục nhà phân tích.",
+          "Các ngân hàng hỗ trợ chính phủ với kỳ vọng rằng các đặc quyền sẽ được đền đáp theo thời gian.",
+          "Công ty cho biết doanh thu năm nay sẽ thấp hơn 500.000 đô la so với kỳ vọng trước đó."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-expense",
+    "senses": [
+      {
+        "vi": "việc sử dụng tiền, thời gian hoặc công sức; sự chi phí",
+        "examples": [
+          "Việc mua một chiếc ô tô lớn hơn đã được chứng minh là đáng với số tiền bỏ ra.",
+          "Chúng tôi vừa xây một nhà để xe mới với chi phí lớn.",
+          "Chúng tôi đi nghỉ bằng chi phí của bố tôi."
+        ]
+      },
+      {
+        "vi": "điều gì đó khiến bạn phải tiêu tiền; khoản chi phí",
+        "examples": [
+          "Khoản chi lớn nhất của chúng tôi năm nay là kỳ nghỉ hè.",
+          "Chúng ta cần cắt giảm chi phí."
+        ]
+      },
+      {
+        "vi": "số tiền bạn chi khi đang làm công việc và người chủ sẽ hoàn lại cho bạn; chi phí công tác",
+        "examples": [
+          "Tôi cần được duyệt chi phí của mình."
+        ]
+      },
+      {
+        "vi": "số tiền cần thiết hoặc được sử dụng để làm hoặc mua điều gì đó; chi phí, giá cả",
+        "examples": [
+          "Chúng ta phải bắt đầu cắt giảm chi phí.",
+          "Ngôi nhà được trang trí lại với chi phí lớn."
+        ]
+      },
+      {
+        "vi": "số tiền mà một người hoặc doanh nghiệp chi ra để làm điều gì đó; chi phí",
+        "examples": [
+          "Xử lý rác thải là một chi phí lớn đối với chúng tôi.",
+          "Chúng ta cần cắt giảm chi phí.",
+          "Ông ấy nói doanh nghiệp cần vay để trang trải các chi phí trong tương lai."
+        ]
+      },
+      {
+        "vi": "số tiền lớn mà điều gì đó tốn kém; giá cả, phí tổn",
+        "examples": [
+          "Việc mua một chiếc ô tô lớn hơn đã được chứng minh là đáng với số tiền bỏ ra.",
+          "Anh ấy vừa cho tu sửa lại văn phòng của mình với chi phí lớn.",
+          "Đã bỏ ra chi phí lớn để thuê một gian triển lãm, bạn cần tận dụng tối đa cơ hội bán hàng."
+        ]
+      },
+      {
+        "vi": "số tiền bạn chi khi đang làm công việc mà người chủ hoặc tổ chức khác hoàn lại cho bạn; chi phí công tác",
+        "examples": [
+          "Cô ấy được mời phát biểu tại hội nghị, cùng với đề nghị thanh toán mọi chi phí của cô ấy.",
+          "chi phí đi lại/định cư/sinh hoạt",
+          "Hướng dẫn chi tiết về cách thanh toán chi phí có thể được tìm thấy trên trang web."
+        ]
+      },
+      {
+        "vi": "nếu điều gì đó là all expenses paid, bạn không phải tự trả bất cứ khoản nào; mọi chi phí được chi trả",
+        "examples": [
+          "Cô ấy sẽ đi dự một hội nghị ở Tokyo, mọi chi phí đều được thanh toán.",
+          "một chuyến đi New York với mọi chi phí được chi trả"
+        ]
+      },
+      {
+        "vi": "do ai đó trả tiền; bằng chi phí của",
+        "examples": [
+          "Họ đang sống một lối sống xa hoa bằng chi phí của người nộp thuế.",
+          "Nếu bạn làm mất vé, bạn sẽ phải mua vé khác bằng chính tiền của mình."
+        ]
+      },
+      {
+        "vi": "sử dụng số tiền sẽ được người chủ hoàn lại; tính vào chi phí công tác",
+        "examples": [
+          "Anh ấy đưa tôi đi ăn trưa tính vào chi phí công tác.",
+          "Tôi thường đi hạng tiêu chuẩn trên tàu, ngay cả khi tính vào chi phí công tác."
+        ]
+      },
+      {
+        "vi": "chi rất nhiều tiền để làm cho điều gì đó vô cùng tuyệt hảo; không tiếc chi phí",
+        "examples": [
+          "Không có chi phí nào được tiếc trong việc thiết kế lại văn phòng của chủ tịch."
+        ]
+      },
+      {
+        "vi": "thể hiện toàn bộ số tiền trả cho một thứ như một khoản chi phí trong sổ sách của công ty, thay vì thể hiện nó như một khoản giảm dần theo thời gian; hạch toán vào chi phí",
+        "examples": [
+          "Quy tắc kế toán cho phép chi phí nghiên cứu và phát triển được hạch toán ngay lập tức hoặc trừ vào lợi nhuận."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-exploration",
+    "senses": [
+      {
+        "vi": "hoạt động đi đến và khám phá một nơi, đặc biệt là nơi bạn chưa từng đến hoặc hiếm người đến, để tìm hiểu thêm về nơi đó; sự thám hiểm",
+        "examples": [
+          "Livingstone là người châu Âu đầu tiên thám hiểm sông Zambezi.",
+          "Liệu việc thám hiểm vũ trụ có bao giờ vượt ra ngoài hệ Mặt Trời của chúng ta?",
+          "Đây là những điều kiện lạnh giá nhất từng phải chịu đựng trong các chuyến thám hiểm vùng cực."
+        ]
+      },
+      {
+        "vi": "hoạt động tìm kiếm ở một nơi để tìm một thứ cụ thể, thường là thứ có giá trị; sự thăm dò, tìm kiếm",
+        "examples": [
+          "Ông ấy muốn cho phép thăm dò dầu khí nhiều hơn.",
+          "Chuyến đi bộ của chúng tôi đã phô bày vẻ lộng lẫy của khu vực cũng như thiệt hại do thăm dò dầu khí gây ra.",
+          "Họ đã được phép tiến hành thăm dò khoáng sản."
+        ]
+      },
+      {
+        "vi": "hoạt động xem xét kỹ điều gì đó để tìm hiểu thêm về nó, hoặc một bài viết, bộ phim, v.v. xem xét điều gì đó theo cách này; sự nghiên cứu, khảo sát",
+        "examples": [
+          "Chúng ta cần tiến hành một cuộc khảo sát toàn diện về mọi phương án.",
+          "Giả thuyết của cô ấy là hợp lý và đáng được nghiên cứu.",
+          "Cuốn sách là một cuộc khảo sát sâu sắc, kích thích suy nghĩ về chủng tộc, quyền lực và tham nhũng chính trị trong văn hóa Mỹ."
+        ]
+      },
+      {
+        "vi": "hành động đi đến một nơi hoặc tìm kiếm một nơi để tìm hiểu về nó; sự thám hiểm",
+        "examples": [
+          "thăm dò dầu khí",
+          "thám hiểm vũ trụ"
+        ]
+      },
+      {
+        "vi": "hành động tìm kiếm một thứ gì đó",
+        "examples": [
+          "thăm dò dầu khí/khoáng sản"
+        ]
+      },
+      {
+        "vi": "hành động đi đến một nơi để tìm hiểu về nó",
+        "examples": [
+          "thám hiểm không gian/biển/Bắc Cực"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-expose",
+    "senses": [
+      {
+        "vi": "gỡ bỏ thứ đang che phủ để nó có thể được nhìn thấy; phơi ra, để lộ",
+        "examples": [
+          "Lớp thạch cao trên tường đã được gỡ bỏ để lộ ra những viên gạch nguyên bản bên dưới.",
+          "Chân anh ấy bị thương nặng trong vụ tai nạn đến mức lộ cả xương."
+        ]
+      },
+      {
+        "vi": "cho phép ánh sáng chiếu vào phim ảnh, như một phần của việc tạo ra hình ảnh hoặc theo cách phá hủy hình ảnh; phơi sáng",
+        "examples": [
+          "Tùy thuộc vào độ sáng của bầu trời và loại hiệu ứng bạn muốn đạt được, bạn có thể phơi phim từ một phút đến 10 phút.",
+          "Cảnh sát đã buộc những du khách đã chụp ảnh vụ việc phải phơi hết phim của họ."
+        ]
+      },
+      {
+        "vi": "Nếu một người đàn ông exposes himself, anh ta phô bày bộ phận sinh dục ở nơi công cộng trước những người anh ta không quen; phô bày cơ thể (tục)",
+        "examples": []
+      },
+      {
+        "vi": "đặt ai đó vào nguy cơ gặp phải điều gì có hại hoặc khó chịu; khiến phải chịu, phải tiếp xúc",
+        "examples": [
+          "Người ta lo ngại rằng những người sống gần nhà máy điện có thể đã bị nhiễm phóng xạ.",
+          "Những bình luận của ông ấy trong cuộc phỏng vấn có thể khiến ông ấy bị buộc tội khai man.",
+          "Đã có một đợt bùng phát virus và các nhân viên y tế đã bị phơi nhiễm."
+        ]
+      },
+      {
+        "vi": "phơi bày điều gì đó xấu hoặc không trung thực ra công chúng; vạch trần",
+        "examples": [
+          "Cuộc điều tra đã vạch trần nạn tham nhũng lan rộng trong lực lượng cảnh sát.",
+          "Bài báo đã vạch trần ông ta là một kẻ nói dối."
+        ]
+      },
+      {
+        "vi": "một bản báo cáo công khai về các sự kiện của một tình huống, đặc biệt là điều gây sốc hoặc được giữ bí mật; bài phơi bày",
+        "examples": [
+          "Tờ báo hôm nay có một bài phơi bày sâu cay về nạn tham nhũng cảnh sát.",
+          "Để biết những sự thật gây sốc về vụ án, hãy đọc cuốn sách mới nhất của cô ấy, một bài phơi bày xuất sắc.",
+          "Ông ấy đang lên kế hoạch một bài phơi bày trên tạp chí của mình, nêu chi tiết mức độ bóc lột trẻ em trong nước."
+        ]
+      },
+      {
+        "vi": "làm cho thứ đang che phủ hoặc ẩn giấu có thể nhìn thấy được; phơi, để lộ",
+        "examples": [
+          "Lớp thạch cao đã được gỡ bỏ để lộ bức tường gạch nguyên bản."
+        ]
+      },
+      {
+        "vi": "chứng minh công khai rằng ai đó hoặc điều gì đó xấu hoặc không trung thực; vạch trần",
+        "examples": [
+          "Ông ta bị vạch trần là kẻ lừa đảo và nói dối."
+        ]
+      },
+      {
+        "vi": "tạo ra một tình huống hoặc điều kiện khiến ai đó có khả năng bị tổn hại; khiến phải chịu",
+        "examples": [
+          "Hành vi của ông ấy trên diễn đàn Thượng viện khiến ông ấy bị chế giễu.",
+          "Hãy chắc chắn con bạn bôi kem chống nắng bất cứ khi nào tiếp xúc với ánh nắng."
+        ]
+      },
+      {
+        "vi": "tạo điều kiện cho ai đó có cơ hội học hỏi hoặc trải nghiệm những điều mới; cho tiếp xúc",
+        "examples": [
+          "Kate được tiếp xúc với những ý tưởng mới khi cô ấy lên đại học."
+        ]
+      },
+      {
+        "vi": "một bản báo cáo công khai về một tình huống gây sốc hoặc được giữ bí mật",
+        "examples": []
+      },
+      {
+        "vi": "tạo điều kiện cho ai đó có cơ hội làm, học hoặc trải nghiệm điều gì đó; tạo điều kiện tiếp xúc",
+        "examples": [
+          "Một số người chỉ tiếp xúc gián tiếp với thị trường cổ phiếu, thông qua bảo hiểm và các kế hoạch hưu trí."
+        ]
+      },
+      {
+        "vi": "đặt điều gì đó ở nơi dễ nhìn thấy; trưng bày",
+        "examples": [
+          "Hãy đảm bảo những mẫu mới được trưng bày trong cửa sổ."
+        ]
+      },
+      {
+        "vi": "một bản báo cáo công khai về các sự kiện của một tình huống, đặc biệt là điều gây sốc hoặc được giữ bí mật; bài phơi bày",
+        "examples": [
+          "Tờ báo hôm nay có một bài phơi bày sâu cay về giao dịch nội gián."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-extend",
+    "senses": [
+      {
+        "vi": "thêm vào điều gì đó để làm cho nó to hơn hoặc dài hơn; mở rộng",
+        "examples": [
+          "Chúng tôi có kế hoạch mở rộng ngôi nhà của mình.",
+          "Chính phủ đã sản xuất một loạt tờ rơi nhằm nâng cao nhận thức của công chúng về sự nguy hiểm của bệnh AIDS.",
+          "Chúng tôi đang dự định mở rộng việc xuất bản sách thiếu nhi."
+        ]
+      },
+      {
+        "vi": "làm cho điều gì đó kéo dài lâu hơn; gia hạn",
+        "examples": [
+          "Quán bar gần đây đã kéo dài giờ mở cửa.",
+          "Tôi cần gia hạn visa của mình."
+        ]
+      },
+      {
+        "vi": "duỗi thứ gì đó ra; vươn ra",
+        "examples": [
+          "Chúng tôi đã căng một dây phơi quần áo giữa hai cái cây trong vườn.",
+          "Anh ấy đưa tay ra như một lời chào."
+        ]
+      },
+      {
+        "vi": "với tới, trải dài hoặc tiếp tục; kéo dài",
+        "examples": [
+          "Sa mạc Sahara trải dài hàng dặm.",
+          "Con đường kéo dài vượt ra khỏi cuối con phố.",
+          "Mưa dự kiến sẽ lan đến mọi miền của đất nước vào tối nay."
+        ]
+      },
+      {
+        "vi": "đưa ra hoặc tặng điều gì đó cho ai đó; gửi lời",
+        "examples": [
+          "gửi lời mời",
+          "gửi lời chia buồn",
+          "bày tỏ sự chia buồn"
+        ]
+      },
+      {
+        "vi": "bao gồm hoặc ảnh hưởng đến ai đó hoặc điều gì đó; mở rộng cho",
+        "examples": [
+          "Các hạn chế về đỗ xe không áp dụng cho người khuyết tật.",
+          "Lời mời không bao gồm các thành viên trong gia đình."
+        ]
+      },
+      {
+        "vi": "khiến ai đó dùng hết khả năng của mình; thử thách",
+        "examples": [
+          "Cô ấy cảm thấy công việc của mình không thử thách mình đủ."
+        ]
+      },
+      {
+        "vi": "với tới, tiếp tục hoặc trải dài",
+        "examples": [
+          "Đất nông nghiệp trải dài hàng dặm về mọi hướng.",
+          "Cuộc họp kéo dài đến tận khuya.",
+          "Anh ấy đưa tay ra để chào tôi."
+        ]
+      },
+      {
+        "vi": "với tới, tiếp tục hoặc trải dài; tăng",
+        "examples": [
+          "Cửa hàng gần đây đã kéo dài giờ làm việc.",
+          "Tôi có thể đã mở rộng bài tiểu luận này để bao gồm nhiều thông tin hơn."
+        ]
+      },
+      {
+        "vi": "Mở rộng điều gì đó cũng có nghĩa là tăng phạm vi của nó để bao gồm nhiều hơn; mở rộng đến",
+        "examples": [
+          "Luật đề xuất sẽ mở rộng bảo hiểm y tế cho tất cả trẻ em."
+        ]
+      },
+      {
+        "vi": "đưa ra hoặc trao; gửi, truyền",
+        "examples": [
+          "Tôi xin gửi lời cảm ơn tới mọi người vì đã làm cho buổi tối hôm nay thành công.",
+          "Chúng tôi xin gửi lời chia buồn đến gia đình."
+        ]
+      },
+      {
+        "vi": "tăng thời gian mà điều gì đó có hiệu lực, hoặc kéo dài trong một khoảng thời gian cụ thể; gia hạn",
+        "examples": [
+          "Hiện tại họ chỉ mở cửa bốn ngày một tuần nhưng họ dự định kéo dài giờ làm việc.",
+          "gia hạn thỏa thuận/hợp đồng/hạn chót",
+          "Theo đề xuất, nhiệm kỳ tổng thống sẽ được kéo dài từ năm lên sáu năm."
+        ]
+      },
+      {
+        "vi": "trao tặng hoặc đề nghị điều gì đó cho ai đó; mở rộng, trao",
+        "examples": [
+          "Đề xuất sẽ mở rộng phạm vi bảo hiểm y tế cho 95% dân số, bao gồm cả trẻ em.",
+          "Bằng cách mua và chuyển gói các khoản thế chấp, Wall Street đã cho phép các bên cho vay mở rộng tín dụng ngay cả khi nguy cơ trong thị trường nhà ở gia tăng."
+        ]
+      },
+      {
+        "vi": "tăng kích thước hoặc phạm vi của điều gì đó; mở rộng",
+        "examples": [
+          "Cơ sở của công ty đã được mở rộng.",
+          "Dòng sản phẩm mang nhãn hiệu riêng của công ty đã được mở rộng để bao gồm cả dòng đồ ăn.",
+          "Hai nhà giáo dục chịu trách nhiệm mở rộng các chương trình kinh doanh của trường đại học ra ngoài lớp học."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-extent",
+    "senses": [
+      {
+        "vi": "diện tích hoặc chiều dài; số lượng, mức độ",
+        "examples": [
+          "Chúng ta vẫn chưa biết mức độ nghiêm trọng của những vết thương của anh ấy.",
+          "Từ trên đỉnh Tòa nhà Empire State, bạn có thể nhìn thấy toàn bộ diện tích Manhattan.",
+          "Cô giáo của Rosie ấn tượng về mức độ kiến thức rộng lớn của cô bé."
+        ]
+      },
+      {
+        "vi": "mức độ mà điều gì đó xảy ra hoặc có khả năng xảy ra",
+        "examples": [
+          "Cô ấy đã không nhận ra mức độ mà những đứa trẻ bị ảnh hưởng."
+        ]
+      },
+      {
+        "vi": "nhấn mạnh đến mức; mạnh đến nỗi",
+        "examples": [
+          "Một số người giữ niềm tin của họ rất mãnh liệt, thậm chí đến mức sẵn sàng đi tù vì chúng."
+        ]
+      },
+      {
+        "vi": "đến một mức độ hoặc giai đoạn cụ thể, thường gây ra những kết quả cụ thể; đến mức",
+        "examples": [
+          "Doanh số đã sụt giảm nghiêm trọng trong năm nay, đến mức chúng tôi sẽ phải đóng cửa một số cửa hàng."
+        ]
+      },
+      {
+        "vi": "ở cùng mức độ như; bằng với",
+        "examples": [
+          "Người giàu sẽ không được hưởng lợi từ những thay đổi được đề xuất trong hệ thống thuế ở mức độ tương đương với những người có thu nhập thấp hơn."
+        ]
+      },
+      {
+        "vi": "một phần; ở một mức độ nào đó",
+        "examples": [
+          "Ở một mức độ nào đó, cô ấy chịu trách nhiệm về vụ tai nạn."
+        ]
+      },
+      {
+        "vi": "quá nhiều; rất nhiều",
+        "examples": [
+          "Chiếc xe bị hư hỏng nặng đến mức không thể sửa chữa được."
+        ]
+      },
+      {
+        "vi": "bao nhiêu; đến đâu",
+        "examples": [
+          "Ngân sách sẽ phải thay đổi ở mức độ nào?"
+        ]
+      },
+      {
+        "vi": "diện tích, chiều dài hoặc kích thước của điều gì đó",
+        "examples": [
+          "Khi tiến gần đến sân bay, bạn có thể nhìn thấy toàn bộ diện tích của hòn đảo."
+        ]
+      },
+      {
+        "vi": "mức độ hoặc giới hạn của điều gì đó; mức độ lớn hoặc nghiêm trọng của điều gì đó",
+        "examples": [
+          "Ở một mức độ nào đó đó là lỗi của tôi, mặc dù tôi không có ác ý.",
+          "Chúng tôi không biết mức độ nghiêm trọng của những vết thương của anh ấy.",
+          "Việc ghi lại mọi thứ ở một mức độ nhất định là điều hợp lý."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-external",
+    "senses": [
+      {
+        "vi": "thuộc về, ở trên, dành cho hoặc đến từ bên ngoài",
+        "examples": [
+          "những bức tường bên ngoài của ngôi nhà",
+          "Kangaroo cái mang con non trong túi nằm bên ngoài cơ thể chúng.",
+          "Loại kem này chỉ dùng ngoài da."
+        ]
+      },
+      {
+        "vi": "tồn tại, dự định cho hoặc xảy ra bên ngoài một người, tổ chức, nơi chốn, đất nước, v.v.",
+        "examples": [
+          "Loại kem dưỡng da này chỉ dùng ngoài da.",
+          "Cô ấy phụ trách quan hệ đối ngoại của công ty.",
+          "Những bức tranh của ông ấy thể hiện ảnh hưởng từ bên ngoài."
+        ]
+      },
+      {
+        "vi": "đến từ bên ngoài một công ty, tổ chức hoặc đất nước; bên ngoài",
+        "examples": [
+          "một ứng viên/người dự tuyển bên ngoài",
+          "Một loạt các diễn biến bên ngoài giúp giải thích vì sao nền kinh tế của đất nước hoạt động kém hơn so với các nước khác.",
+          "Nhu cầu từ bên ngoài đối với sản phẩm của các nước công nghiệp có thể suy giảm trong dài hạn."
+        ]
+      },
+      {
+        "vi": "dùng để mô tả thiết bị kết nối với bên ngoài máy tính; ngoài, gắn ngoài",
+        "examples": [
+          "Hãy sử dụng một ổ cứng ngoài để sao lưu toàn bộ hệ thống của bạn."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-extraordinary",
+    "senses": [
+      {
+        "vi": "rất khác thường, đặc biệt, bất ngờ hoặc kỳ lạ; phi thường, lạ thường",
+        "examples": [
+          "Ông ấy kể câu chuyện phi thường về cuộc vượt ngục của mình.",
+          "Giọng hát của cô ấy có một chất thôi miên lạ thường.",
+          "một sự trùng hợp kỳ lạ"
+        ]
+      },
+      {
+        "vi": "một cuộc họp đặc biệt diễn ra giữa các cuộc họp thường kỳ; bất thường, đặc biệt",
+        "examples": [
+          "Ông ấy chủ trì một cuộc họp đặc biệt của các giáo sĩ hàng đầu đất nước."
+        ]
+      },
+      {
+        "vi": "rất khác thường và đặc biệt; khác loại hoặc ở mức độ lớn hơn mức thông thường",
+        "examples": [
+          "Việc làm chủ tịch đã mang lại cho ông ấy một cảm giác quyền lực phi thường.",
+          "Bà ấy là một người phụ nữ phi thường, và sẽ không ai quên được bà."
+        ]
+      },
+      {
+        "vi": "rất khác thường, đặc biệt hoặc bất ngờ; phi thường",
+        "examples": [
+          "Việc điều hành thành công một dự án trong 40 năm là một thành tựu phi thường.",
+          "Sau một khởi đầu khó khăn, năm nay được dự báo là một năm tăng trưởng phi thường của công ty."
+        ]
+      },
+      {
+        "vi": "dùng để mô tả một khoản chi phí lớn hoặc tổn thất không xảy ra thường xuyên; bất thường",
+        "examples": [
+          "Sự cố tràn dầu được xử lý như một khoản chi phí bất thường - một sự kiện không lặp lại, chỉ xảy ra một lần."
+        ]
+      },
+      {
+        "vi": "dùng để mô tả điều gì đó không xảy ra thường xuyên nhưng được sắp xếp cho một mục đích đặc biệt; đặc biệt, bất thường",
+        "examples": [
+          "Họ triệu tập một cuộc họp cổ đông bất thường để thảo luận về vấn đề này."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-facility",
+    "senses": [
+      {
+        "vi": "một nơi, đặc biệt gồm các tòa nhà, nơi diễn ra một hoạt động cụ thể; cơ sở",
+        "examples": [
+          "một cơ sở nghiên cứu hạt nhân",
+          "một cơ sở quân sự",
+          "một cơ sở thể thao mới"
+        ]
+      },
+      {
+        "vi": "các tòa nhà, thiết bị và dịch vụ được cung cấp cho một mục đích cụ thể; tiện nghi",
+        "examples": [
+          "các tiện nghi mua sắm"
+        ]
+      },
+      {
+        "vi": "một cách lịch sự để chỉ nhà vệ sinh ở nơi công cộng",
+        "examples": [
+          "Không có nước sinh hoạt trong dãy nhà phụ, vì vậy sinh viên phải sang các tòa nhà chính để sử dụng nhà vệ sinh."
+        ]
+      },
+      {
+        "vi": "khả năng làm điều gì đó dễ dàng hoặc tốt",
+        "examples": [
+          "Khả năng ngoại ngữ của anh ấy thật đáng kinh ngạc."
+        ]
+      },
+      {
+        "vi": "một tính năng của sản phẩm cho phép bạn làm điều gì đó",
+        "examples": [
+          "một máy tính có tính năng nhận dạng giọng nói",
+          "hạn mức thấu chi"
+        ]
+      },
+      {
+        "vi": "một khả năng hoặc kỹ năng làm điều gì đó",
+        "examples": [
+          "Khả năng ghi nhớ ngày tháng của anh ấy thật đáng kinh ngạc."
+        ]
+      },
+      {
+        "vi": "một thứ như nơi chốn, tòa nhà hoặc thiết bị được dùng cho một mục đích hoặc hoạt động cụ thể; cơ sở, tiện nghi",
+        "examples": [
+          "Cơ sở thể thao mới có một bể bơi."
+        ]
+      },
+      {
+        "vi": "thiết bị, phòng ốc, v.v. được cung cấp để mọi người sử dụng",
+        "examples": [
+          "Trung tâm cộng đồng có một số thiết bị mới nhất và cơ sở vật chất tốt nhất trong thành phố.",
+          "Người không phải là thành viên có được phép sử dụng các tiện nghi này không?",
+          "các tiện nghi giải trí/thể thao/leisure"
+        ]
+      },
+      {
+        "vi": "một tòa nhà hoặc khu vực được sử dụng cho một hoạt động hoặc mục đích cụ thể",
+        "examples": [
+          "Công ty đang xây dựng một cơ sở đào tạo trị giá 4 triệu đô la ở Oakland.",
+          "Cô ấy làm việc như một tuyên úy trong một trại giam vị thành niên."
+        ]
+      },
+      {
+        "vi": "một thỏa thuận cho phép ai đó vay tiền từ ngân hàng hoặc tổ chức tài chính khác trong một khoảng thời gian đã thỏa thuận hoặc lên đến một số tiền cụ thể; hạn mức, khoản vay",
+        "examples": [
+          "Bạn có hạn mức thấu chi trong tài khoản của mình không?",
+          "Công ty đã huy động được một khoản vay nợ 2 triệu đô la từ một ngân hàng khác."
+        ]
+      },
+      {
+        "vi": "một tính năng đặc biệt trên máy móc, máy tính, phần mềm, v.v. cho phép bạn làm điều gì đó",
+        "examples": [
+          "Một tính năng hữu ích khác của phần mềm là một từ điển tích hợp."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-failure",
+    "senses": [
+      {
+        "vi": "việc ai đó hoặc điều gì đó không thành công; sự thất bại, người/vật thất bại",
+        "examples": [
+          "Cuộc họp đã thất bại hoàn toàn.",
+          "Giờ đây cuối cùng cô ấy phải thừa nhận rằng dự án đã thất bại hoàn toàn.",
+          "Tôi hơi kém trong việc làm bánh."
+        ]
+      },
+      {
+        "vi": "việc không làm điều gì đó mà bạn phải làm hoặc được mong đợi làm; sự không thực hiện",
+        "examples": [
+          "Việc anh ấy không trả lời điện thoại của cô ấy khiến cô ấy nhận ra rằng có điều gì đó không ổn.",
+          "Việc không giữ hóa chất ở nhiệt độ phù hợp có thể dẫn đến nổ."
+        ]
+      },
+      {
+        "vi": "việc điều gì đó không hoạt động, hoặc ngừng hoạt động tốt như lẽ ra; suy yếu, ngừng hoạt động",
+        "examples": [
+          "Ông ấy chết vì suy tim.",
+          "Huyết áp cao có thể dẫn đến đột quỵ, nhồi máu cơ tim và suy thận.",
+          "Viêm gan A có thể gây bệnh tật, tiêu chảy, vàng da và thậm chí suy gan."
+        ]
+      },
+      {
+        "vi": "thiếu thành công trong việc làm điều gì đó; sự thất bại",
+        "examples": [
+          "Nỗ lực đi thuyền qua Đại Tây Dương của họ đã kết thúc trong thất bại.",
+          "Ông ấy là một người thất bại trong vai trò doanh nhân."
+        ]
+      },
+      {
+        "vi": "việc không làm điều gì đó mà bạn lẽ ra phải làm",
+        "examples": [
+          "Việc anh ấy không trả lời điện thoại của cô ấy nói với cô ấy rằng có điều gì đó không ổn."
+        ]
+      },
+      {
+        "vi": "việc điều gì đó không hoạt động như bình thường",
+        "examples": [
+          "Ông ấy chết vì suy tim.",
+          "Hệ thống máy tính mới đã thất bại hoàn toàn."
+        ]
+      },
+      {
+        "vi": "tình huống trong đó một công ty không thành công và phải ngừng hoạt động",
+        "examples": [
+          "Số lượng và mức độ nghiêm trọng của các vụ phá sản ngân hàng khiến các nhà kinh tế bất ngờ.",
+          "Cuối cùng chúng ta đang thấy sự chậm lại trong tỷ lệ phá sản doanh nghiệp."
+        ]
+      },
+      {
+        "vi": "thiếu thành công khi cố gắng làm điều gì đó",
+        "examples": [
+          "Nếu bạn quá sợ thất bại, bạn sẽ không bao giờ cố gắng đạt được điều gì."
+        ]
+      },
+      {
+        "vi": "tình huống trong đó một chiếc máy hoặc hệ thống ngừng hoạt động",
+        "examples": [
+          "Nguyên nhân của vụ rơi máy bay hiện được cho là lỗi động cơ."
+        ]
+      },
+      {
+        "vi": "ai đó hoặc điều gì đó không thành công",
+        "examples": [
+          "Ông ấy luôn nghĩ mình là một kẻ thất bại."
+        ]
+      },
+      {
+        "vi": "tình huống trong đó ai đó không làm điều gì đó họ nên làm hoặc được mong đợi làm",
+        "examples": [
+          "Việc các ngân hàng không điều tiết hoạt động cho vay liều lĩnh hơn đã trực tiếp dẫn đến cuộc khủng hoảng tài chính."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-faith",
+    "senses": [
+      {
+        "vi": "sự tin tưởng hoặc tin cậy lớn lao vào điều gì đó hoặc ai đó; niềm tin",
+        "examples": [
+          "Cô ấy không tin vào y học hiện đại.",
+          "Bạn sẽ vượt qua được - tôi rất tin tưởng vào bạn.",
+          "Sau phiên tòa, gia đình ông ấy cho biết họ đã mất hết niềm tin vào hệ thống tư pháp."
+        ]
+      },
+      {
+        "vi": "một tôn giáo cụ thể",
+        "examples": [
+          "đạo Hồi/đạo Cơ đốc/đạo Do Thái/đạo Phật",
+          "Họ bị ngược đãi vì đức tin của họ.",
+          "Ông ấy buộc phải hành đức tin của mình trong bí mật."
+        ]
+      },
+      {
+        "vi": "niềm tin mạnh mẽ vào Chúa hoặc một tôn giáo cụ thể; đức tin",
+        "examples": [
+          "Ngay cả trong những thời khắc khó khăn, cô ấy chưa bao giờ mất đức tin.",
+          "Niềm tin của cô ấy vào Chúa đã tan vỡ khi em bé của cô ấy qua đời.",
+          "Chính đức tin đã giúp tôi tiếp tục."
+        ]
+      },
+      {
+        "vi": "mức độ tin tưởng hoặc tin cậy cao vào điều gì đó hoặc ai đó",
+        "examples": [
+          "Tôi tin rằng cô ấy sẽ làm điều đúng."
+        ]
+      },
+      {
+        "vi": "một tôn giáo cụ thể, hoặc niềm tin vào Chúa; đức tin, niềm tin",
+        "examples": [
+          "đạo Cơ đốc/đạo Do Thái/đạo Hồi",
+          "Chúng tôi chào đón mọi người thuộc mọi tôn giáo.",
+          "Hãy đặt niềm tin vào Chúa."
+        ]
+      },
+      {
+        "vi": "cảm giác tin tưởng rằng điều gì đó sẽ thành công, rằng mọi người sẽ thực hiện điều họ hứa, v.v.; niềm tin",
+        "examples": [
+          "Các thành viên hội đồng quản trị khẳng định họ hoàn toàn tin tưởng vào đội ngũ quản lý hiện tại.",
+          "Bạn không thể yêu cầu khách hàng đặt niềm tin vào một sản phẩm chưa được thử nghiệm đúng cách.",
+          "Các cổ đông dường như đã mất niềm tin vào lĩnh vực ngân hàng."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fault",
+    "senses": [
+      {
+        "vi": "một lỗi lầm, đặc biệt là điều bạn phải chịu trách nhiệm; lỗi",
+        "examples": [
+          "Không phải lỗi của tôi khi cô ấy không đến!",
+          "Cô ấy tin rằng đó là lỗi của bác sĩ khiến Peter qua đời.",
+          "Lỗi thuộc về ban tổ chức, những người đã không thực hiện các sắp xếp cần thiết cho việc xử lý quá nhiều người."
+        ]
+      },
+      {
+        "vi": "một khuyết điểm trong tính cách của một người",
+        "examples": [
+          "Ông ấy có nhiều khuyết điểm, nhưng sự thiếu trung thực không nằm trong số đó."
+        ]
+      },
+      {
+        "vi": "một bộ phận hỏng hoặc yếu kém trong máy móc hoặc hệ thống; trục trặc",
+        "examples": [
+          "Chiếc xe có một lỗi thiết kế nghiêm trọng.",
+          "Một trục trặc điện đã gây ra vụ hỏa hoạn.",
+          "Dù hệ thống giáo dục của chúng ta có nhiều khiếm khuyết, nó vẫn tốt hơn hệ thống của nhiều quốc gia khác."
+        ]
+      },
+      {
+        "vi": "(trong quần vợt và một số môn thể thao khác) một lỗi do người chơi bắt đầu trận đấu bằng cách đánh bóng",
+        "examples": []
+      },
+      {
+        "vi": "đã làm điều gì đó sai; có lỗi",
+        "examples": [
+          "Bác sĩ của cô ấy có lỗi vì không gửi cô ấy thẳng đến bác sĩ chuyên khoa."
+        ]
+      },
+      {
+        "vi": "chỉ trích ai đó hoặc điều gì đó, đặc biệt là không có lý do chính đáng",
+        "examples": [
+          "Ông ấy luôn tìm lỗi trong công việc của tôi."
+        ]
+      },
+      {
+        "vi": "một vết nứt trên bề mặt trái đất nơi đá đã bị chia thành hai phần chuyển động chống lại nhau; đứt gãy",
+        "examples": [
+          "Các nhà khảo sát cho biết đường đứt gãy có khả năng tạo ra một trận động đất lớn một lần trong một trăm năm."
+        ]
+      },
+      {
+        "vi": "tìm lý do để chỉ trích ai đó hoặc điều gì đó",
+        "examples": [
+          "Tôi không thể chê trách cách họ xử lý đơn khiếu nại.",
+          "Tôi không thể chê trách logic của bạn."
+        ]
+      },
+      {
+        "vi": "đánh lỗi trong quần vợt và các trò chơi tương tự",
+        "examples": [
+          "Đó là cú giao bóng lỗi lần thứ tư của anh ấy hôm nay."
+        ]
+      },
+      {
+        "vi": "một phẩm chất ở một người cho thấy người đó không hoàn hảo, hoặc một tình trạng của vật gì đó cho thấy nó không hoạt động hoàn hảo; khuyết điểm, lỗi",
+        "examples": [
+          "Anh ấy yêu tôi bất chấp những khuyết điểm của tôi.",
+          "Một số người thấy lỗi trong mọi thứ họ nhìn thấy."
+        ]
+      },
+      {
+        "vi": "trách nhiệm cho một lỗi lầm hoặc cho việc đã làm điều gì đó sai; lỗi",
+        "examples": [
+          "Tôi làm hỏng chuyện, nên không hoàn thành đúng hạn là lỗi của tôi.",
+          "Tài xế có lỗi gây ra vụ tai nạn - anh ta chạy quá nhanh."
+        ]
+      },
+      {
+        "vi": "một vết nứt trên bề mặt trái đất nơi đá bị chia thành hai phần có thể chuyển động chống lại nhau trong một trận động đất",
+        "examples": []
+      },
+      {
+        "vi": "đổ lỗi cho ai đó",
+        "examples": [
+          "Các vận động viên chuyên nghiệp không thể bị chê trách vì kiếm hàng triệu đô la khi họ thu hút người hâm mộ, những người làm môn thể thao trở nên phổ biến."
+        ]
+      },
+      {
+        "vi": "điều gì đó sai sót trong máy móc hoặc hệ thống",
+        "examples": [
+          "Chiếc xe có một lỗi thiết kế nghiêm trọng và đã phải triệu hồi.",
+          "Một trục trặc điện đã gây ra vụ hỏa hoạn."
+        ]
+      },
+      {
+        "vi": "việc phải chịu trách nhiệm về điều gì đó tồi tệ xảy ra",
+        "examples": [
+          "Chính lỗi của các nhà giao dịch đã khiến hàng tỷ đô la bị thất thoát.",
+          "Tòa án kết luận rằng vụ tai nạn là lỗi của chính quyền địa phương.",
+          "Chúng ta cần quyết định lỗi thuộc về người mua hay người bán trong trường hợp này."
+        ]
+      },
+      {
+        "vi": "liên quan đến các quy trình pháp lý, yêu cầu bảo hiểm, v.v. không cần quyết định ai chịu trách nhiệm về một tình huống xấu; không cần xác định lỗi (no-fault)",
+        "examples": [
+          "Ông ấy đã đưa ra luật bảo hiểm ô tô không cần xác định lỗi đầu tiên của quốc gia.",
+          "một hợp đồng/ly hôn/hệ thống no-fault"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-feather",
+    "senses": [
+      {
+        "vi": "một trong nhiều vật nhẹ, mềm phủ trên cơ thể chim, gồm một phần trung tâm dài, mỏng với chất liệu giống tóc ở hai bên; lông",
+        "examples": [
+          "lông công/lông đà điểu",
+          "Tôi thích ngủ trên một tấm nệm chắc chắn với gối lông vũ.",
+          "Con chim xù lông của nó lên."
+        ]
+      },
+      {
+        "vi": "xoay mái chèo để phần phẳng nằm ngang trên mặt nước trong khi bạn chuẩn bị cho cú kéo tiếp theo",
+        "examples": []
+      },
+      {
+        "vi": "một trong những vật thể dài, nhẹ phủ trên cơ thể chim, có sợi mềm ở hai bên của một trục trung tâm mỏng, cứng; lông",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-fee",
+    "senses": [
+      {
+        "vi": "một khoản tiền được trả cho một công việc cụ thể hoặc cho một quyền hoặc dịch vụ cụ thể; phí",
+        "examples": [
+          "Chúng tôi không thể trả phí luật sư.",
+          "phí vào cửa",
+          "Dù kết quả của vụ án thế nào, họ sẽ chi hàng nghìn cho phí pháp lý."
+        ]
+      },
+      {
+        "vi": "một khoản tiền được tính cho một dịch vụ hoặc cho việc sử dụng một thứ gì đó; phí",
+        "examples": [
+          "phí vào cửa",
+          "Mức phí thông thường của bác sĩ là 125 đô la."
+        ]
+      },
+      {
+        "vi": "một khoản tiền được trả cho một công việc cụ thể hoặc cho một quyền hoặc dịch vụ cụ thể; phí",
+        "examples": [
+          "Anh ấy giỏi, nhưng anh ấy tính phí rất cao.",
+          "Hai câu lạc bộ đã đồng ý khoản phí 50 triệu bảng cho cầu thủ.",
+          "Hãng hàng không đã trả 130 triệu đô la phí cho các cố vấn."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-feedback",
+    "senses": [
+      {
+        "vi": "thông tin hoặc những tuyên bố ý kiến về điều gì đó, chẳng hạn như một sản phẩm mới, có thể cho bạn biết nó có thành công hay được yêu thích hay không; phản hồi",
+        "examples": [
+          "Bạn đã nhận được phản hồi nào từ khách hàng về loại xà phòng mới chưa?",
+          "phản hồi tích cực/tiêu cực"
+        ]
+      },
+      {
+        "vi": "tiếng rít to, khó chịu đột ngột đôi khi do bộ khuếch đại tạo ra khi âm thanh nó phát ra được đưa trở lại vào nó; hiện tượng hú phản hồi",
+        "examples": [
+          "Jimi Hendrix thích ném cây đàn guitar của mình xung quanh để tạo ra những âm thanh kỳ lạ và tuyệt vời từ phản hồi."
+        ]
+      },
+      {
+        "vi": "việc một phần của những gì một máy hoặc hệ thống tạo ra được đưa trở lại vào nó, đặc biệt để cải thiện những gì được tạo ra; phản hồi",
+        "examples": [
+          "Phản hồi từ các cảm biến đảm bảo rằng động cơ ô tô hoạt động trơn tru."
+        ]
+      },
+      {
+        "vi": "phản ứng với một quá trình hoặc hoạt động, hoặc thông tin thu được từ một phản ứng như vậy; phản hồi",
+        "examples": [
+          "phản hồi tích cực/tiêu cực",
+          "Chúng tôi hy vọng nhận được phản hồi về mức độ hoạt động của chương trình."
+        ]
+      },
+      {
+        "vi": "thông tin về điều gì đó như một sản phẩm mới hoặc công việc của ai đó, cho thấy mọi người có thích nó hay nó có tốt hay không; phản hồi",
+        "examples": [
+          "Bạn đã nhận được phản hồi nào từ khách hàng về loại xà phòng mới chưa?",
+          "Khách hàng đã đưa cho chúng tôi một số phản hồi về thiết kế.",
+          "phản hồi tích cực/tiêu cực"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fellow",
+    "senses": [
+      {
+        "vi": "được dùng để chỉ ai đó có cùng công việc hoặc sở thích với bạn, hoặc ở cùng tình huống với bạn; cùng",
+        "examples": [
+          "Cô ấy giới thiệu tôi với một số bạn học cùng khóa của cô ấy.",
+          "Các hành khách cùng đi của chúng tôi hầu hết là du khách nói tiếng Tây Ban Nha."
+        ]
+      },
+      {
+        "vi": "một người đàn ông, đặc biệt được dùng trong quá khứ bởi những người thuộc tầng lớp xã hội cao; người, anh chàng",
+        "examples": [
+          "Ông ấy có vẻ là một người tử tế."
+        ]
+      },
+      {
+        "vi": "một thành viên của một nhóm giáo viên cấp cao tại một trường cao đẳng hoặc đại học cụ thể hoặc của các hội học thuật cụ thể; nghiên cứu viên, giáo sư thỉnh giảng",
+        "examples": [
+          "Georgia là nghiên cứu viên của trường Cao đẳng Clare, Cambridge."
+        ]
+      },
+      {
+        "vi": "một thành viên của một tổ chức chính thức cho một môn học hoặc công việc cụ thể",
+        "examples": [
+          "Ông ấy là hội viên của Viện Hoàng gia về Khảo sát viên được công nhận."
+        ]
+      },
+      {
+        "vi": "một sinh viên sau đại học có học bổng nghiên cứu tại một trường đại học",
+        "examples": []
+      },
+      {
+        "vi": "một người đàn ông",
+        "examples": [
+          "Anh ta là một người đàn ông vạm vỡ với đôi vai rộng."
+        ]
+      },
+      {
+        "vi": "một thành viên của một số nhóm mà bạn phải được đào tạo đặc biệt để tham gia",
+        "examples": [
+          "Bác sĩ Rodriguez là hội viên của Đại học Bác sĩ Hoa Kỳ."
+        ]
+      },
+      {
+        "vi": "một giáo viên hoặc sinh viên có học bổng nghiên cứu tại một trường đại học",
+        "examples": [
+          "Ông ấy từng là nghiên cứu viên tại Harvard."
+        ]
+      },
+      {
+        "vi": "được dùng về những người hoặc một người mà bạn chia sẻ điều gì đó, đặc biệt là cùng loại công việc, sở thích hoặc trải nghiệm; cùng",
+        "examples": [
+          "Cô ấy giới thiệu tôi với một vài bạn học cùng khóa của cô ấy."
+        ]
+      },
+      {
+        "vi": "được dùng để mô tả ai đó có cùng công việc hoặc sở thích với bạn, hoặc ở cùng tình huống với bạn",
+        "examples": [
+          "Một nhân viên đã bị sa thải vì trộm cắp của các đồng nghiệp."
+        ]
+      },
+      {
+        "vi": "một thành viên của một tổ chức chính thức cho một môn học hoặc công việc cụ thể",
+        "examples": [
+          "Cô ấy là hội viên của Viện Hoàng gia về Khảo sát viên được công nhận.",
+          "một nghiên cứu viên tại Viện Nghiên cứu Tài chính"
+        ]
+      },
+      {
+        "vi": "một thành viên của một nhóm giáo viên cấp cao tại một trường cao đẳng hoặc đại học cụ thể hoặc của một hội giáo dục cụ thể",
+        "examples": [
+          "Cô ấy là hội viên của trường Cao đẳng All Souls, Oxford."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-finance",
+    "senses": [
+      {
+        "vi": "(việc quản lý) nguồn cung cấp tiền; tài chính",
+        "examples": [
+          "tài chính doanh nghiệp/cá nhân/công",
+          "bộ trưởng tài chính",
+          "Bạn cần nói chuyện với người trong bộ phận tài chính."
+        ]
+      },
+      {
+        "vi": "số tiền mà một người hoặc công ty có; tài chính, ngân quỹ",
+        "examples": [
+          "Chúng tôi kiểm soát chặt chẽ tài chính của tổ chức."
+        ]
+      },
+      {
+        "vi": "cung cấp số tiền cần thiết để điều gì đó xảy ra; tài trợ",
+        "examples": [
+          "Hội đồng thành phố đã từ chối tài trợ cho dự án."
+        ]
+      },
+      {
+        "vi": "việc quản lý tiền bạc, hoặc số tiền thuộc về một người, nhóm hoặc tổ chức",
+        "examples": [
+          "tài chính doanh nghiệp/cá nhân",
+          "ngân quỹ của thành phố"
+        ]
+      },
+      {
+        "vi": "tiền vay từ một nhà đầu tư, ngân hàng, tổ chức, v.v. để trả cho điều gì đó; nguồn tài chính",
+        "examples": [
+          "Các cách khác để huy động tài chính bao gồm giải phóng vốn tại nhà và thế chấp linh hoạt.",
+          "Ngân hàng nhà nước cung cấp tài chính cho việc mua nhà.",
+          "Tất cả các chiến lược này đều cần tài chính."
+        ]
+      },
+      {
+        "vi": "hoạt động hoặc ngành quản lý tiền bạc, đặc biệt cho một công ty hoặc chính phủ; tài chính",
+        "examples": [
+          "Việc làm dự kiến sẽ tăng trong các ngành tài chính, bảo hiểm, bất động sản, thương mại và dịch vụ.",
+          "Giám đốc tài chính đã báo cáo doanh số tăng 3%."
+        ]
+      },
+      {
+        "vi": "ngành nghiên cứu cách tiền được sử dụng và quản lý trong nền kinh tế; tài chính học",
+        "examples": [
+          "Ở đó, ông ấy học tài chính doanh nghiệp và học cách đọc báo cáo thu nhập và bảng cân đối kế toán."
+        ]
+      },
+      {
+        "vi": "số tiền có sẵn cho một người, công ty, chính phủ, v.v. sử dụng và cách nó được sử dụng; tài chính",
+        "examples": [
+          "Nhiều khách hàng sử dụng dịch vụ ngân hàng trực tuyến để quản lý tài chính của họ.",
+          "Suy thoái và việc cắt giảm thuế thiếu sáng suốt đã gây thêm áp lực lên tài chính công."
+        ]
+      },
+      {
+        "vi": "cung cấp hoặc cho vay số tiền cần thiết để trả cho điều gì đó; tài trợ",
+        "examples": [
+          "20% ngân sách đã được dành ra để giúp tài trợ cho dự án.",
+          "Các thương vụ mua lại doanh nghiệp có khả năng sẽ được tài trợ thông qua việc phát hành trái phiếu lãi suất cao."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-finding",
+    "senses": [
+      {
+        "vi": "một mảnh thông tin được phát hiện trong một cuộc kiểm tra chính thức về một vấn đề, tình huống hoặc đối tượng; phát hiện",
+        "examples": [
+          "Phát hiện của báo cáo về sự giảm tội phạm bạo lực ủng hộ tuyên bố của cảnh sát trưởng."
+        ]
+      },
+      {
+        "vi": "một phán quyết được đưa ra khi kết thúc một cuộc điều tra chính thức theo luật định; kết luận, phán quyết",
+        "examples": []
+      },
+      {
+        "vi": "thông tin đã được phát hiện, đặc biệt bằng cách nghiên cứu chi tiết",
+        "examples": []
+      },
+      {
+        "vi": "thông tin hoặc một sự thật được phát hiện bằng cách nghiên cứu điều gì đó; phát hiện",
+        "examples": [
+          "Cuộc điều tra đã công bố các phát hiện của mình về khoảng cách lương giữa hai giới.",
+          "Theo các phát hiện của báo cáo, giá xe mới đã giảm 1,3% so với cùng kỳ năm ngoái.",
+          "Một trong những phát hiện chính của cuộc khảo sát là các doanh nghiệp Anh xuất khẩu sang châu Âu lần đầu tiên cảm thấy khó khiến khách hàng nước ngoài trả tiền đúng hạn."
+        ]
+      },
+      {
+        "vi": "một quyết định tại tòa án; phán quyết",
+        "examples": [
+          "Chúng tôi không đồng ý với phán quyết của tòa, vì chúng tôi tin rằng có quá đủ bằng chứng cho thấy ông Brown đã không nộp tờ khai thuế của mình.",
+          "Một phán quyết chống lại ông ấy có thể khiến ông ấy mất quyền làm cố vấn tài chính.",
+          "Họ đã đưa ra kết luận về sự cẩu thả nghiêm trọng."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-firm",
+    "senses": [
+      {
+        "vi": "không mềm nhưng không hoàn toàn cứng; chắc",
+        "examples": [
+          "Tôi thích ngủ trên tấm nệm chắc hơn là tấm nệm mềm.",
+          "Những quả lê này vẫn còn quá cứng không thể ăn được."
+        ]
+      },
+      {
+        "vi": "được cố định tốt vào vị trí; vững chắc",
+        "examples": [
+          "Cây cầu cung cấp một nền tảng vững chắc cho những người nhảy bungee."
+        ]
+      },
+      {
+        "vi": "cố định ở cùng một mức độ hoặc quan điểm và không thay đổi; kiên định",
+        "examples": [
+          "Chính phủ vẫn kiên định phản đối cải cách thuế."
+        ]
+      },
+      {
+        "vi": "mạnh và chặt; chặt chẽ",
+        "examples": [
+          "một cái bắt tay chặt",
+          "Giữ chặt tay vịn khi bạn đi xuống."
+        ]
+      },
+      {
+        "vi": "chắc chắn hoặc ở tiêu chuẩn tốt, và khó có khả năng thay đổi; vững chắc",
+        "examples": [
+          "Ông ấy là một tín đồ trung thành của các giá trị gia đình truyền thống.",
+          "Một số người vẫn cho rằng không có bằng chứng vững chắc chứng minh hút thuốc liên quan đến ung thư phổi.",
+          "Bạn cần nắm vững toán học để trở thành phi hành gia."
+        ]
+      },
+      {
+        "vi": "mạnh mẽ và khiến mọi người làm điều bạn muốn; cứng rắn",
+        "examples": [
+          "Tôi luôn luôn cứng rắn với các con của mình - chúng biết các quy tắc và tôi bảo đảm chúng tuân theo.",
+          "Hiện không ai nắm chặt được công ty."
+        ]
+      },
+      {
+        "vi": "một công ty cung cấp dịch vụ chuyên nghiệp, ví dụ công ty luật; hãng",
+        "examples": [
+          "Anh ấy làm việc cho một công ty luật tên là Neil and Vigliano.",
+          "Cô ấy vừa bắt đầu làm việc cho một công ty kế toán.",
+          "Anh ấy đã tham khảo ý kiến của công ty kế toán đã giúp anh ấy bán doanh nghiệp."
+        ]
+      },
+      {
+        "vi": "một công ty hoặc doanh nghiệp, đặc biệt là một doanh nghiệp nhỏ",
+        "examples": [
+          "Cô ấy làm việc cho một công ty địa phương sản xuất thiết bị y tế.",
+          "Loại thuế mới này sẽ khiến nhiều doanh nghiệp nhỏ phá sản."
+        ]
+      },
+      {
+        "vi": "một cách gọi về Gia đình Hoàng gia Anh như một tổ chức",
+        "examples": [
+          "The Firm là một biệt danh không chính thức có từ thời cha của Nữ hoàng Elizabeth II, vua George VI.",
+          "The Firm dùng để chỉ mặt kinh doanh của Gia đình Hoàng gia và thường được dùng để mô tả thể chế của Cung điện Buckingham, bao gồm các quan chức cấp cao và cố vấn."
+        ]
+      },
+      {
+        "vi": "một nhóm người hâm mộ bạo lực của một đội bóng đá, những người tổ chức hoặc cố gắng gây gổ với người hâm mộ của các đội khác",
+        "examples": [
+          "Millwall và West Ham đã có các nhóm quá khích trong 30 năm, nên chẳng có gì ngạc nhiên khi có bạo lực."
+        ]
+      },
+      {
+        "vi": "làm cho đất cứng hơn bằng cách nén chặt lên nó",
+        "examples": [
+          "Nén chặt đất quanh các cành giâm và tưới nước cho chúng."
+        ]
+      },
+      {
+        "vi": "ngừng thay đổi hoặc duy trì ở cùng một mức độ, số lượng, v.v.; ổn định tăng",
+        "examples": [
+          "Sau một tuần biến động trên thị trường, giá cổ phiếu hôm nay đã ổn định tăng."
+        ]
+      },
+      {
+        "vi": "được đặt tại chỗ và không thể hoặc khó di chuyển, lỏng ra hoặc ngã xuống; vững chắc",
+        "examples": [
+          "Các tảng đá bị ướt, và chúng tôi không thể tìm được chỗ đặt chân vững chắc.",
+          "Đôi khi cần nhiều can đảm hơn để thừa nhận mình sai hơn là giữ vững lập trường.",
+          "Hiệu trưởng đang giữ vững lập trường và từ chối nhượng bộ trước các yêu cầu của sinh viên."
+        ]
+      },
+      {
+        "vi": "không mềm khi ép; rắn hoặc mạnh",
+        "examples": [
+          "một tấm nệm chắc",
+          "một cơ thể săn chắc",
+          "Hiện không ai có sự kiểm soát chặt chẽ tình hình."
+        ]
+      },
+      {
+        "vi": "chắc chắn hoặc cố định trong niềm tin, quan điểm, v.v. và khó có khả năng thay đổi, hoặc chắc chắn đến mức vượt ngoài nghi ngờ hoặc câu hỏi",
+        "examples": [
+          "một tín đồ trung thành của Hiến pháp",
+          "Họ đưa ra cam kết chắc chắn sẽ hoàn thành công việc trong tuần này.",
+          "Quyết định đã chắc chắn - sẽ có một cuộc đình công."
+        ]
+      },
+      {
+        "vi": "Firm cũng có thể có nghĩa là thể hiện sự kiểm soát và bảo đảm bạn sẽ được vâng lời; cứng rắn",
+        "examples": [
+          "Một giáo viên mới phải cứng rắn với học sinh của mình."
+        ]
+      },
+      {
+        "vi": "một công ty hoặc doanh nghiệp; hãng, công ty",
+        "examples": [
+          "một công ty luật"
+        ]
+      },
+      {
+        "vi": "đã được đồng ý hoặc quyết định và khó có khả năng thay đổi; chắc chắn, cố định",
+        "examples": [
+          "Tôi được đưa ra một hạn chót cố định là ngày 30 tháng 4.",
+          "Nhóm cho biết họ có cam kết chắc chắn bán hai đài phát thanh ở Chicago cho các đối tác nhỏ.",
+          "Họ đã có các đơn đặt hàng chắc chắn cho phần lớn hàng mới."
+        ]
+      },
+      {
+        "vi": "được dùng để mô tả một mức giá hoặc mức độ cao và có khả năng tăng hoặc duy trì ở mức cao",
+        "examples": [
+          "Giá nhà đang nhích lên khi các nhà thầu trả giá kỷ lục cho gỗ xẻ, và nguồn cung khan hiếm sẽ giữ giá ở mức cao vào năm tới."
+        ]
+      },
+      {
+        "vi": "duy trì ở mức cao",
+        "examples": [
+          "Giá cổ phiếu hàng đầu giữ vững cho đến khi đóng cửa, với chỉ số chính tăng 27,8 điểm."
+        ]
+      },
+      {
+        "vi": "duy trì ở cùng một mức độ, số lượng, v.v. hoặc tăng nhẹ",
+        "examples": [
+          "Trong các ngành như giấy, hóa chất và thép, giá đã tăng nhẹ.",
+          "Đồng thau tăng 1,8 xu lên 142,1 xu một pound.",
+          "Trong khi đó, đồng đô la tăng giá so với đồng euro sau khi lãi suất tăng."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-flame",
+    "senses": [
+      {
+        "vi": "một luồng khí đốt nóng, cháy từ một thứ gì đó đang cháy; ngọn lửa",
+        "examples": [
+          "Ngọn lửa càng lớn khi đám cháy lan rộng.",
+          "Chiếc xe lộn nhào và bốc cháy ngay lập tức.",
+          "Khi xe cứu hỏa đến, ngôi nhà đã cháy rồi."
+        ]
+      },
+      {
+        "vi": "một cảm xúc mãnh liệt; ngọn lửa (tình yêu)",
+        "examples": [
+          "Ngọn lửa đam mê cuốn qua cả hai người họ."
+        ]
+      },
+      {
+        "vi": "một email tức giận hoặc xúc phạm; thư lửa",
+        "examples": [
+          "các cuộc chiến qua thư lửa"
+        ]
+      },
+      {
+        "vi": "cháy (sáng hơn)",
+        "examples": [
+          "Ngọn lửa cháy ấm áp trong lò sưởi.",
+          "Ngọn lửa đang cháy cao bất thường."
+        ]
+      },
+      {
+        "vi": "Nếu một cảm xúc flames, bạn cảm thấy nó một cách đột ngột và mãnh liệt; bùng lên",
+        "examples": [
+          "Nhìn thấy những thiệt hại khiến sự căm hận bùng lên trong lòng cô ấy."
+        ]
+      },
+      {
+        "vi": "đột ngột trở nên nóng bừng và đỏ vì xúc động",
+        "examples": [
+          "Mặt anh ấy đỏ bừng vì tức giận."
+        ]
+      },
+      {
+        "vi": "gửi một email tức giận hoặc xúc phạm; nói năng thô lỗ qua thư điện tử",
+        "examples": [
+          "Xin đừng nổi giận với tôi nếu bạn không đồng ý với thông điệp này."
+        ]
+      },
+      {
+        "vi": "ánh sáng nóng của một đám cháy; lửa",
+        "examples": [
+          "Các khúc gỗ trong lò sưởi bốc cháy.",
+          "Ngôi nhà đang cháy."
+        ]
+      },
+      {
+        "vi": "cháy sáng hoặc sáng hơn",
+        "examples": [
+          "Ngọn lửa đột nhiên bùng cháy."
+        ]
+      },
+      {
+        "vi": "tỏ ra tức giận bằng cách đỏ mặt",
+        "examples": [
+          "Mặt anh ấy đỏ bừng và anh ấy bắt đầu ấp úng."
+        ]
+      },
+      {
+        "vi": "Nếu bạn flame một người mà bạn không đồng ý, bạn gửi những thông điệp điện tử xúc phạm về người đó trên Internet; ném đá, công kích",
+        "examples": [
+          "Anh ấy đã bị một số người khác công kích trong phòng chat."
+        ]
+      },
+      {
+        "vi": "một thông điệp tức giận hoặc xúc phạm được gửi qua email hoặc để lại trên bảng tin, v.v.; thư lửa",
+        "examples": []
+      },
+      {
+        "vi": "gửi một thông điệp tức giận hoặc xúc phạm đến ai đó qua email hoặc bằng cách để lại trên bảng tin, v.v.; công kích",
+        "examples": [
+          "Khi tham gia các diễn đàn này, bạn không bao giờ nên công kích những người tham gia khác."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-flash",
+    "senses": [
+      {
+        "vi": "tỏa sáng rực rỡ và đột ngột, hoặc làm cho thứ gì đó chiếu sáng theo cách này; lóe sáng",
+        "examples": [
+          "Đừng chiếu ánh đèn đó vào mắt tôi nữa!",
+          "Chớp lóe lên và tiếng sấm từ xa vang rền.",
+          "Bạn nên giảm tốc độ, chiếc xe đó đang nháy đèn về phía bạn."
+        ]
+      },
+      {
+        "vi": "Nếu đôi mắt của ai đó flash, chúng trông sáng lấp lánh vì sự tức giận hoặc phấn khích mà người đó đang cảm thấy.",
+        "examples": []
+      },
+      {
+        "vi": "di chuyển rất nhanh; vụt qua",
+        "examples": [
+          "Họ phóng vụt qua trên một chiếc mô tô.",
+          "Đoàn tàu lao vào tầm mắt, vụt qua và ầm ầm đi xa."
+        ]
+      },
+      {
+        "vi": "cho xem điều gì đó trong một thời gian ngắn; nở, khoe",
+        "examples": [
+          "Anh ấy nở một nụ cười và đề nghị mua cho tôi một ly đồ uống."
+        ]
+      },
+      {
+        "vi": "Nếu một người đàn ông flashes, anh ta phô bày bộ phận sinh dục ở nơi công cộng; khỏa thân phô trương",
+        "examples": [
+          "Anh ta chui ra từ bụi cây và phô bày thân thể với tôi."
+        ]
+      },
+      {
+        "vi": "truyền đạt điều gì đó nhanh chóng, đặc biệt sử dụng sóng vô tuyến hoặc sóng ánh sáng; báo gấp",
+        "examples": [
+          "Trong vài khoảnh khắc sau khi một sự kiện xảy ra, tin tức có thể được truyền đi khắp thế giới."
+        ]
+      },
+      {
+        "vi": "Nếu điều gì đó flashes through or across your mind, bạn đột ngột hoặc nhanh chóng nghĩ về nó; lóe lên trong đầu",
+        "examples": [
+          "Ý nghĩ đột nhiên lóe lên trong tâm trí tôi rằng cô ấy không muốn ở đây."
+        ]
+      },
+      {
+        "vi": "một ánh sáng rực đột ngột nhanh chóng biến mất; tia lóe",
+        "examples": [
+          "một tia chớp",
+          "Quả bom phát nổ trong một tia sáng vàng."
+        ]
+      },
+      {
+        "vi": "một trải nghiệm cảm xúc hoặc tinh thần mãnh liệt đột ngột; tia chớp nảy lửa",
+        "examples": [
+          "Ý tưởng đến với cô ấy trong một tia lóe sáng của nguồn cảm hứng."
+        ]
+      },
+      {
+        "vi": "thiết bị hoặc hệ thống được sử dụng để tạo ra ánh sáng rực trong một thời gian ngắn khi chụp ảnh; đèn flash",
+        "examples": [
+          "Đèn flash cho máy ảnh ở đâu?",
+          "Ở đây tối quá, tôi sẽ phải dùng đèn flash."
+        ]
+      },
+      {
+        "vi": "một vật nhỏ hoặc mảnh vải đeo trên đồng phục quân đội như dấu hiệu cấp bậc, hoặc (trên quần áo) một dải hoặc vết màu khác với màu chính; phù hiệu, dải màu",
+        "examples": []
+      },
+      {
+        "vi": "một dịp bạn nhìn thấy điều gì đó trong một khoảng thời gian rất ngắn; thoáng qua",
+        "examples": [
+          "Anh ấy nhìn thấy tia sáng của hàm răng vàng khi ông cụ cười toe toét."
+        ]
+      },
+      {
+        "vi": "trông đắt tiền theo cách thu hút sự chú ý; loè loẹt",
+        "examples": [
+          "Bộ đồ anh ta đang mặc trông thật loè loẹt."
+        ]
+      },
+      {
+        "vi": "chiếu sáng đột ngột và thường rực rỡ, nhưng chỉ trong một thời gian ngắn",
+        "examples": [
+          "Đừng chiếu ánh đèn đó vào mắt tôi nữa."
+        ]
+      },
+      {
+        "vi": "di chuyển hoặc xảy ra nhanh chóng; vụt qua",
+        "examples": [
+          "Một chiếc xe cứu hỏa vụt qua."
+        ]
+      },
+      {
+        "vi": "cho xem điều gì đó nhanh chóng hoặc trong một thời gian ngắn",
+        "examples": [
+          "Viên sĩ quan giơ nhanh phù hiệu của cô ấy.",
+          "Một nụ cười thoáng qua trên khuôn mặt cô ấy."
+        ]
+      },
+      {
+        "vi": "một thiết bị được sử dụng để tạo ra ánh sáng rực trong một khoảng thời gian ngắn khi chụp ảnh; đèn flash",
+        "examples": []
+      },
+      {
+        "vi": "một chuyển động nhanh hoặc sự xuất hiện ngắn của điều gì đó",
+        "examples": [
+          "một tia thông minh thỉnh thoảng"
+        ]
+      },
+      {
+        "vi": "một dải hoặc vết màu khác với màu chính trên sách, quảng cáo, v.v.",
+        "examples": [
+          "Mỗi cuốn sách có một vệt màu trên bìa cho biết nó thuộc bộ sách này."
+        ]
+      },
+      {
+        "vi": "một tên thương hiệu cho một chương trình máy tính được sử dụng để tạo hình ảnh chuyển động cho các trang web và quảng cáo trên internet",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-flexible",
+    "senses": [
+      {
+        "vi": "có thể thay đổi hoặc được thay đổi dễ dàng theo tình huống; linh hoạt",
+        "examples": [
+          "Lịch của tôi linh hoạt - tôi có thể sắp xếp gặp bạn bất kỳ ngày nào trong tuần tới."
+        ]
+      },
+      {
+        "vi": "có thể uốn cong hoặc được uốn cong dễ dàng mà không gãy; dẻo, mềm dẻo",
+        "examples": [
+          "Cao su là một chất mềm dẻo.",
+          "Vũ công và diễn viên xiếc cần phải rất dẻo dai."
+        ]
+      },
+      {
+        "vi": "có thể uốn cong hoặc được uốn cong dễ dàng mà không bị gãy",
+        "examples": [
+          "Dây phải đủ dẻo để đi vòng qua các góc của phòng."
+        ]
+      },
+      {
+        "vi": "một người hoặc công ty linh hoạt có thể làm việc theo các cách khác nhau, tại các thời điểm hoặc địa điểm khác nhau khi cần thiết; linh hoạt",
+        "examples": [
+          "Làm thế nào chúng ta có thể khuyến khích nhân viên trở nên linh hoạt hơn?",
+          "Các công ty giờ đây có thể linh hoạt hơn về nơi đặt hoạt động của họ.",
+          "một cách tiếp cận/thái độ linh hoạt"
+        ]
+      },
+      {
+        "vi": "điều gì đó linh hoạt có thể thay đổi hoặc được thay đổi theo tình huống; linh hoạt, mềm dẻo",
+        "examples": [
+          "Tiền lương và phúc lợi rất tốt, và giờ làm việc linh hoạt.",
+          "Với khoản thế chấp linh hoạt, bạn có thể trả nhiều hơn hoặc ít hơn khoản trả hàng tháng đã thỏa thuận.",
+          "công việc linh hoạt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-float",
+    "senses": [
+      {
+        "vi": "nổi trên bề mặt chất lỏng và không chìm; nổi",
+        "examples": [
+          "Một chai rỗng sẽ nổi.",
+          "Bạn có thể nổi rất dễ dàng ở Biển Chết vì nước ở đó rất mặn.",
+          "Lá sen nổi trên mặt ao."
+        ]
+      },
+      {
+        "vi": "(làm cho) di chuyển dễ dàng qua hoặc dọc theo bề mặt chất lỏng, hoặc (làm cho) di chuyển dễ dàng qua không khí; trôi, thả trôi",
+        "examples": [
+          "Chúng tôi trải qua một buổi chiều lười biếng trôi dọc theo dòng sông.",
+          "Nó kiếm ăn chỉ bằng cách trôi dọc theo mặt nước và vớt cá.",
+          "Anh ấy ném cái chai vào sóng và nhìn nó trôi ra biển."
+        ]
+      },
+      {
+        "vi": "di chuyển mượt mà và duyên dáng; lướt, phù du",
+        "examples": [
+          "Cô ấy kiểu như lướt đi xung quanh, như một vũ công ba lê."
+        ]
+      },
+      {
+        "vi": "di chuyển hoặc hành động mà không có mục đích; lang thang, thơ thẩn",
+        "examples": [
+          "Kể từ khi mất việc, anh ấy chỉ lang thang chẳng làm gì.",
+          "Kể từ khi mất việc, anh ấy chỉ lang thang chẳng làm gì."
+        ]
+      },
+      {
+        "vi": "đề xuất một kế hoạch hoặc ý tưởng để được xem xét; nêu ra",
+        "examples": [
+          "Laura đã nêu ra ý tưởng rằng chúng ta nên xem xét việc mở rộng sang châu Âu vào năm tới."
+        ]
+      },
+      {
+        "vi": "cho phép giá trị tiền tệ của một quốc gia thay đổi theo giá trị tiền tệ của các quốc gia khác; thả nổi",
+        "examples": [
+          "Argentina quyết định để đồng tiền của mình thả nổi tự do so với đô la."
+        ]
+      },
+      {
+        "vi": "bắt đầu bán cổ phiếu trong một doanh nghiệp hoặc công ty lần đầu tiên; phát hành cổ phiếu",
+        "examples": []
+      },
+      {
+        "vi": "một khoản tiền nhỏ được giữ bởi người làm việc trong quán bar, v.v., dùng để trả tiền thối lại cho khách; tiền lẻ",
+        "examples": []
+      },
+      {
+        "vi": "một phương tiện lớn có bề mặt phẳng được trang trí và dùng trong các lễ hội; xe diễu hành",
+        "examples": [
+          "các xe diễu hành lễ hội"
+        ]
+      },
+      {
+        "vi": "một vật nhẹ nổi trên mặt nước và được dùng để giữ lưới đánh cá, hoặc mồi trên dây câu, ở một vị trí cụ thể; phao",
+        "examples": [
+          "Lưới đánh cá thường được giữ cố định bằng các phao."
+        ]
+      },
+      {
+        "vi": "một vật nhẹ nổi trên mặt nước và bạn giữ vào khi học bơi; phao",
+        "examples": [
+          "Giữ phao trước mặt bạn và đạp chân."
+        ]
+      },
+      {
+        "vi": "một con vật đồ chơi hoặc vật khác chứa đầy không khí và được chơi hoặc ngồi trong hồ bơi; phao bơi",
+        "examples": [
+          "Một chiếc phao hồ bơi giờ đã trở thành vật thiết yếu cho kỳ nghỉ."
+        ]
+      },
+      {
+        "vi": "một thức uống có kem trên cùng",
+        "examples": [
+          "Cho tôi một ly root beer float nhé."
+        ]
+      },
+      {
+        "vi": "ở lại hoặc di chuyển dễ dàng trên bề mặt chất lỏng, hoặc làm cho vật gì đó di chuyển theo cách này; nổi",
+        "examples": [
+          "Một chai rỗng sẽ nổi trên mặt nước.",
+          "Tôi thường thả trôi hàng giờ, chỉ để câu cá.",
+          "Đổ đầy cốc với cà phê nóng và cho kem sữa béo nổi lên trên."
+        ]
+      },
+      {
+        "vi": "Float cũng có nghĩa là di chuyển dễ dàng qua không khí; bay bổng",
+        "examples": [
+          "Những đám mây trắng mềm mại trôi lững lờ trên bầu trời."
+        ]
+      },
+      {
+        "vi": "bán trái phiếu",
+        "examples": [
+          "Các thành phố phát hành các đợt trái phiếu được trả từ thuế tài sản."
+        ]
+      },
+      {
+        "vi": "một phương tiện lớn được trang trí và được sử dụng trong các cuộc diễu hành; xe diễu hành",
+        "examples": [
+          "Các ban nhạc diễu hành và những chiếc xe diễu hành công phu sẽ được giới thiệu trong cuộc diễu hành."
+        ]
+      },
+      {
+        "vi": "một thức uống ngọt có kem nổi trong đó",
+        "examples": [
+          "một ly root beer float"
+        ]
+      },
+      {
+        "vi": "một mảnh vật liệu nhẹ nằm trên bề mặt nước; phao",
+        "examples": [
+          "phao trong bể chứa của nhà vệ sinh"
+        ]
+      },
+      {
+        "vi": "đưa ra chào bán cổ phiếu hoặc trái phiếu mới trên thị trường tài chính; phát hành",
+        "examples": [
+          "Chính quyền gần đây đã phát hành một trái phiếu 170 triệu đô la để thanh toán một phần chi phí lắp đặt."
+        ]
+      },
+      {
+        "vi": "bán cổ phiếu trên sàn chứng khoán lần đầu tiên để tài trợ cho một công ty mới; niêm yết",
+        "examples": [
+          "Có một số doanh nghiệp mới đang tìm cách niêm yết.",
+          "Nhóm dự định niêm yết trên Sàn giao dịch chứng khoán New York vào cuối năm nay.",
+          "Cổ phiếu được niêm yết ở mức 233 xu một cổ phiếu vào tháng Bảy và đóng cửa tăng 3,75 xu đêm qua ở mức 286,25 xu."
+        ]
+      },
+      {
+        "vi": "nếu một quốc gia thả nổi đồng tiền của mình, hoặc nếu đồng tiền trôi nổi, chính phủ không còn kiểm soát giá trị của nó so với giá trị của các loại tiền tệ khác",
+        "examples": [
+          "Ngân hàng Trung ương đang dự định ngừng cho phép đồng peso thả nổi tự do."
+        ]
+      },
+      {
+        "vi": "đưa ra một đề xuất, đặc biệt là đề xuất làm điều gì đó khác với những gì đã làm trong quá khứ; nêu ra",
+        "examples": [
+          "Ý tưởng hợp tác đã được nêu ra tại một phiên điều trần của Ủy ban Đối ngoại Thượng viện vào năm ngoái."
+        ]
+      },
+      {
+        "vi": "nếu một mức giá hoặc số tiền floats, nó thay đổi; biến động",
+        "examples": [
+          "Trong vài tuần, định giá cổ phiếu đã nhảy lên 15%."
+        ]
+      },
+      {
+        "vi": "một tình huống trong đó một công ty chào bán cổ phiếu trên thị trường chứng khoán lần đầu tiên; đợt phát hành cổ phiếu, đợt niêm yết",
+        "examples": [
+          "Cổ phiếu này là một trong những cổ phiếu hoạt động tốt nhất thời gian gần đây, tăng hơn 90% kể từ đợt niêm yết 11 năm trước của công ty.",
+          "Việc niêm yết được lên kế hoạch của cổng internet mới đã bị hoãn lại.",
+          "Một đợt phát hành 90 tỷ đô la/350 triệu bảng, v.v. Ngân hàng Trung Quốc sẵn sàng nộp hồ sơ cho đợt phát hành 8 tỷ đô la."
+        ]
+      },
+      {
+        "vi": "một tình huống trong đó một chính phủ không còn kiểm soát giá trị đồng tiền của quốc gia mình so với giá trị của các đồng tiền khác; sự thả nổi",
+        "examples": [
+          "Việc thả nổi đồng tiền đã gây ra một giai đoạn biến động trên các thị trường tài chính châu Á."
+        ]
+      },
+      {
+        "vi": "số tiền có sẵn cho ngân hàng chi tiêu trước khi séc của khách hàng được thanh toán",
+        "examples": [
+          "Tốc độ xử lý điện tử gần như đã loại bỏ hoàn toàn nhu cầu về khoản tiền trôi."
+        ]
+      },
+      {
+        "vi": "tiền mặt có sẵn để trả tiền thối cho khách hàng vào đầu mỗi ngày kinh doanh",
+        "examples": []
+      },
+      {
+        "vi": "→ petty cash (quỹ tiền mặt nhỏ)",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-folding",
+    "senses": [
+      {
+        "vi": "Một chiếc ghế, giường, xe đạp gập, v.v. có thể được gập lại thành kích thước nhỏ hơn để dễ cất trữ hoặc mang theo.",
+        "examples": []
+      },
+      {
+        "vi": "Một cửa gấp được làm bằng nhiều phần nối với nhau có thể gập vào nhau khi cửa mở.",
+        "examples": []
+      },
+      {
+        "vi": "được thiết kế để gập lại thành kích thước nhỏ hơn cho việc cất trữ hoặc mang theo; gấp được",
+        "examples": [
+          "Chúng tôi giúp người gác cổng cất những chiếc ghế gấp."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-forgive",
+    "senses": [
+      {
+        "vi": "ngừng đổ lỗi hoặc tức giận với ai đó vì điều người đó đã làm, hoặc không trừng phạt họ vì điều đó; tha thứ",
+        "examples": [
+          "Tôi không nghĩ cô ấy đã từng hoàn toàn tha thứ cho tôi vì đã gọi sai tên cô ấy lần đó.",
+          "Tôi sẽ không bao giờ tha thứ cho chính mình nếu có điều gì xảy ra với lũ trẻ."
+        ]
+      },
+      {
+        "vi": "có vẻ hợp lý hoặc không ngạc nhiên khi ai đó làm điều gì đó; cũng có thể được tha thứ vì",
+        "examples": [
+          "Dựa trên mùa hè cho đến nay, bạn có thể được tha thứ khi nghĩ rằng trời sẽ mưa đến tận tháng Chín."
+        ]
+      },
+      {
+        "vi": "hoàn toàn ngừng đổ lỗi hoặc tức giận với ai đó vì điều họ đã làm và ngừng nghĩ về nó; tha thứ và quên đi",
+        "examples": [
+          "Một cuộc cãi vã chỉ kết thúc khi cả hai bên có thể tha thứ và quên đi."
+        ]
+      },
+      {
+        "vi": "được dùng trước khi bạn hỏi hoặc nói điều gì đó có vẻ bất lịch sự; thứ lỗi cho tôi",
+        "examples": [
+          "Thứ lỗi cho tôi vì đã hỏi, nhưng bạn đã trả bao nhiêu cho cái túi của mình?"
+        ]
+      },
+      {
+        "vi": "nói rằng tiền không cần phải trả lại; xóa nợ",
+        "examples": [
+          "Chương trình mới sẽ xóa nợ cho các khoản vay của sinh viên mới tốt nghiệp dạy học ở Nebraska."
+        ]
+      },
+      {
+        "vi": "ngừng tức giận với ai đó đã làm điều gì đó sai; tha thứ",
+        "examples": [
+          "Cô ấy xin lỗi và anh ấy đã tha thứ cho cô ấy.",
+          "Tôi không thể tha thứ cho người đã đối xử với tôi tệ như vậy."
+        ]
+      },
+      {
+        "vi": "cho phép ai đó không phải trả một khoản nợ; xóa nợ",
+        "examples": [
+          "Nhật Bản đã đồng ý xóa tới 100% các khoản nợ mà các nước nghèo nhất thế giới nợ nước này."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-former",
+    "senses": [
+      {
+        "vi": "thuộc về hoặc ở thời gian trước đó; trước thời điểm hiện tại hoặc trong quá khứ; trước đây, cũ",
+        "examples": [
+          "người vợ cũ của anh ấy",
+          "một người chủ cũ",
+          "cựu tổng thống Hoa Kỳ"
+        ]
+      },
+      {
+        "vi": "người, vật đầu tiên trong hai người, hai vật hoặc hai nhóm đã được nhắc đến trước đó",
+        "examples": [
+          "Trong hai đề xuất, tôi thích cái trước hơn."
+        ]
+      },
+      {
+        "vi": "một học sinh của nhóm lớp được nêu; học sinh lớp \"former\"",
+        "examples": [
+          "học sinh lớp sáu (thường là học sinh 16–18 tuổi)"
+        ]
+      },
+      {
+        "vi": "của một thời gian trước đó, nhưng không phải bây giờ; trước đây",
+        "examples": [
+          "Cựu tổng thống sống trong trang trại của ông ấy."
+        ]
+      },
+      {
+        "vi": "người, vật đầu tiên trong hai người, hai vật hoặc hai nhóm đã được nhắc đến trước đó",
+        "examples": [
+          "Trong hai đề xuất, tôi thích cái trước hơn."
+        ]
+      },
+      {
+        "vi": "được dùng để mô tả điều gì đó đã tồn tại hoặc xảy ra trong quá khứ",
+        "examples": []
+      },
+      {
+        "vi": "được dùng để mô tả ai đó đã từng giữ một vị trí hoặc công việc cụ thể trong quá khứ; cựu",
+        "examples": [
+          "Ông ấy là một nhà tư vấn chính sách y tế tại Washington và cựu giám đốc điều hành bảo hiểm.",
+          "Cô ấy bị điều tra vì bị cáo buộc lừa đảo người chủ cũ của mình 600.000 đô la."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fortune",
+    "senses": [
+      {
+        "vi": "một số tiền lớn, hàng hóa, tài sản, v.v.; gia tài, của cải",
+        "examples": [
+          "Cô ấy được thừa kế một gia tài lớn từ bà của mình.",
+          "Ông ấy mất hết tiền bạc vì cờ bạc.",
+          "Bạn có thể kiếm được cả gia tài từ đồ bỏ đi nếu bạn gọi chúng là đồ cổ."
+        ]
+      },
+      {
+        "vi": "sự may mắn và cách nó ảnh hưởng đến cuộc sống của bạn; vận may",
+        "examples": [
+          "Anh ấy có vận may được tập luyện với một số vận động viên hàng đầu thế giới.",
+          "Họ không thể tin vào sự may mắn của mình.",
+          "Vận mệnh của gia đình thay đổi chỉ sau một đêm."
+        ]
+      },
+      {
+        "vi": "khám phá điều gì sẽ xảy ra với ai đó trong tương lai, ví dụ bằng cách xem các đường chỉ tay hoặc dùng một bộ bài đặc biệt; bói toán",
+        "examples": [
+          "Bị cha mẹ ruồng bỏ và không nơi nương tựa, cô gặp một bà lão bói số mệnh cho cô."
+        ]
+      },
+      {
+        "vi": "một số tiền hoặc tài sản rất lớn; gia tài, của cải",
+        "examples": [
+          "Họ kiếm được cả gia tài trong lĩnh vực bất động sản.",
+          "Chiếc váy này tốn một gia tài."
+        ]
+      },
+      {
+        "vi": "tập hợp các sự kiện tốt hoặc xấu xảy đến với bạn và có ảnh hưởng đến cuộc sống của bạn; vận mệnh",
+        "examples": [
+          "Anh ấy may mắn được trao một suất học bổng."
+        ]
+      },
+      {
+        "vi": "Nếu ai đó tells your fortune, người đó cố gắng khám phá điều gì sẽ xảy ra với bạn trong tương lai, ví dụ bằng cách xem các đường chỉ tay của bạn hoặc dùng một bộ bài đặc biệt; bói toán",
+        "examples": []
+      },
+      {
+        "vi": "một số tiền cực lớn; một số tiền khổng lồ",
+        "examples": [
+          "Công ty cần chi một số tiền khổng lồ để đưa tất cả các cửa hàng của mình đạt tiêu chuẩn.",
+          "Các doanh nghiệp sẽ mất một số tiền khổng lồ sau thảm họa mùa du lịch cao điểm.",
+          "Những chiếc xe trong danh sách này sẽ không tốn kém để bảo hiểm."
+        ]
+      },
+      {
+        "vi": "một lượng lớn tài sản có giá trị hoặc tiền mà ai đó đã tích lũy hoặc thừa kế; gia tài",
+        "examples": [
+          "Gia tài cá nhân của bà ấy được ước tính là 24 triệu bảng.",
+          "Anh ấy là người thừa kế một gia tài dầu mỏ 3 tỷ đô la, là thế hệ mới nhất của gia đình giàu thứ 31 ở Mỹ."
+        ]
+      },
+      {
+        "vi": "những thành công hoặc thất bại mà một người, công ty hoặc ngành có tại một thời điểm cụ thể; vận mệnh, số phận",
+        "examples": [
+          "Các yếu tố chính trị và tài chính cũng sẽ ảnh hưởng đến vận mệnh của các công ty này.",
+          "Ông ấy đã chứng tỏ mình có hiệu quả cao trong việc xoay chuyển vận mệnh của nhà sản xuất ô tô.",
+          "Sự cải thiện nhanh chóng về vận mệnh của ngành giấy cho thấy rõ việc dự đoán tương lai bất cứ lúc nào khó khăn đến nhường nào."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-found",
+    "senses": [
+      {
+        "vi": "thì quá khứ đơn và quá khứ phân từ của find",
+        "examples": []
+      },
+      {
+        "vi": "tạo ra điều gì đó tồn tại; thành lập, xây dựng",
+        "examples": [
+          "Boston được thành lập vào năm 1630 bởi những người Thanh giáo đến từ Anh.",
+          "Bà ấy đã để lại một khoản tiền lớn trong di chúc của mình để thành lập một khu bảo tồn động vật hoang dã."
+        ]
+      },
+      {
+        "vi": "xây một nền móng trong lòng đất cho một cấu trúc lớn như tòa nhà hoặc con đường",
+        "examples": []
+      },
+      {
+        "vi": "dựa một niềm tin, tuyên bố, ý tưởng, v.v. vào điều gì đó; đặt cơ sở, xây dựng",
+        "examples": [
+          "Luật sư của cô ấy đã cáo buộc bên công tố xây dựng vụ án của họ trên bằng chứng không đầy đủ.",
+          "Tôi muốn xem nghiên cứu mà những khuyến nghị này được dựa trên.",
+          "một xã hội xây dựng trên các nguyên tắc bình đẳng"
+        ]
+      },
+      {
+        "vi": "bắt đầu một doanh nghiệp, tổ chức mới, v.v.; thành lập",
+        "examples": [
+          "Hãng hàng không được thành lập cách đây 25 năm."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-freedom",
+    "senses": [
+      {
+        "vi": "điều kiện hoặc quyền được có thể hoặc được phép làm, nói, nghĩ, v.v. bất cứ điều gì bạn muốn, mà không bị kiểm soát hoặc hạn chế; tự do",
+        "examples": [
+          "Tôi cảm thấy một cảm giác tự do rất lớn, khi ở trên đồi một mình.",
+          "Ngày nay trẻ em được cho phép nhiều tự do hơn.",
+          "Về hưu mang lại cho tôi nhiều tự do hơn để theo đuổi các sở thích của mình."
+        ]
+      },
+      {
+        "vi": "một quyền được hành động theo cách bạn nghĩ mình nên làm; quyền tự do",
+        "examples": [
+          "Được bỏ phiếu theo ý muốn của bạn là một quyền tự do chính trị/dân chủ quan trọng."
+        ]
+      },
+      {
+        "vi": "trạng thái không bị giam cầm; sự tự do",
+        "examples": [
+          "Họ lấy lại tự do sau mười năm bị giam giữ bất công."
+        ]
+      },
+      {
+        "vi": "vinh danh ai đó bằng cách trao cho họ những quyền đặc biệt ở một thành phố cụ thể; tước hiệu công dân danh dự",
+        "examples": [
+          "Người hưu trí sẽ được trao quyền công dân danh dự của Chester hôm nay vào tuổi 93."
+        ]
+      },
+      {
+        "vi": "điều kiện hoặc quyền được làm bất cứ điều gì bạn muốn, mà không bị kiểm soát hoặc hạn chế; tự do",
+        "examples": [
+          "tự do ngôn luận",
+          "Nếu trẻ em không được phép có một chút tự do, chúng sẽ không học được cách tự lập.",
+          "Chúng tôi đã được hứa hẹn tự do khỏi bị ngược đãi."
+        ]
+      },
+      {
+        "vi": "Freedom cũng là trạng thái không bị giam cầm hoặc không ở trong tình trạng nô lệ.",
+        "examples": []
+      },
+      {
+        "vi": "Freedoms là các quyền được trao bởi hiến pháp và Tuyên ngôn nhân quyền, chẳng hạn như tự do ngôn luận và tự do tôn giáo; các quyền tự do.",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-frequency",
+    "senses": [
+      {
+        "vi": "số lần xảy ra của điều gì đó trong một khoảng thời gian cụ thể, hoặc việc điều gì đó xảy ra thường xuyên; tần suất",
+        "examples": [
+          "Các phàn nàn về tần suất của xe buýt đã tăng trong năm ngoái.",
+          "tần suất ngày càng tăng của các vụ tấn công khủng bố",
+          "Điều khiến tôi lo lắng không phải là thời gian vắng mặt trong công việc của ông ấy mà là tần suất."
+        ]
+      },
+      {
+        "vi": "số lần một sóng, đặc biệt là sóng ánh sáng, âm thanh hoặc sóng vô tuyến, được tạo ra trong một khoảng thời gian cụ thể, đặc biệt là một giây; tần số",
+        "examples": [
+          "tần số của ánh sáng",
+          "bức xạ tần số thấp",
+          "Tai người không thể nghe thấy âm thanh tần số rất cao."
+        ]
+      },
+      {
+        "vi": "một số lượng cụ thể các sóng vô tuyến được tạo ra trong một giây, tại đó một tín hiệu vô tuyến được phát sóng; tần số",
+        "examples": [
+          "Bạn có biết Đài BBC World Service phát ở tần số nào không?"
+        ]
+      },
+      {
+        "vi": "số lần một sóng được tạo ra trong một khoảng thời gian cụ thể, đặc biệt là trong một giây; tần số",
+        "examples": [
+          "Chó có thể nghe thấy các tần số rất cao."
+        ]
+      },
+      {
+        "vi": "số lần điều gì đó được lặp lại, hoặc việc điều gì đó xảy ra thường xuyên; tần suất",
+        "examples": [
+          "Nhà cửa được bán ở đây với tần suất lớn hơn ở hầu hết các vùng khác của đất nước."
+        ]
+      },
+      {
+        "vi": "số lần điều gì đó xảy ra trong một khoảng thời gian cụ thể, hoặc việc điều gì đó xảy ra thường xuyên; tần suất",
+        "examples": [
+          "Một lần một tuần là tần suất sao lưu dữ liệu hợp lý.",
+          "Các nhà bán lẻ quan tâm đến chi phí đang giảm tần suất thu tiền mặt.",
+          "Chắc chắn chúng ta có thể làm tốt hơn trong việc giảm tần suất và cường độ của các cuộc khủng hoảng tài chính ở các thị trường mới nổi."
+        ]
+      },
+      {
+        "vi": "số lần một sóng, đặc biệt là sóng âm thanh hoặc vô tuyến, được tạo ra trong một khoảng thời gian cụ thể, đặc biệt là một giây; tần số",
+        "examples": [
+          "Bộ phát tín hiệu gửi ra một xung âm thanh ở tần số 6 kilohertz."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fully",
+    "senses": [
+      {
+        "vi": "hoàn toàn",
+        "examples": [
+          "Bạn đã hoàn toàn bình phục khỏi bệnh chưa?",
+          "Tôi hoàn toàn định gọi cho bạn vào tối qua.",
+          "Tôi xin lỗi, nhà hàng đã được đặt kín chỗ."
+        ]
+      },
+      {
+        "vi": "nhiều nhất có thể; đầy đủ, trọn vẹn",
+        "examples": [
+          "Kate luôn tham gia đầy đủ vào cuộc sống của trường.",
+          "Anh ấy hợp tác đầy đủ với cảnh sát."
+        ]
+      },
+      {
+        "vi": "theo cách thể hiện phẩm chất đã nêu; một cách...",
+        "examples": [
+          "một cách mạnh mẽ",
+          "một cách đầy nước mắt",
+          "một cách chân thật"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fund",
+    "senses": [
+      {
+        "vi": "một khoản tiền được tiết kiệm, thu gom hoặc cung cấp cho một mục đích cụ thể; quỹ",
+        "examples": [
+          "Một số cố vấn tài chính giúp quản lý quỹ hưu trí.",
+          "Bốn đứa trẻ đã có quỹ ủy thác được lập cho chúng.",
+          "Bệnh viện đã lập một quỹ đặc biệt để mua thiết bị mới."
+        ]
+      },
+      {
+        "vi": "số tiền cần thiết hoặc sẵn có để chi cho điều gì đó; quỹ",
+        "examples": [
+          "Sau khi sửa chữa mái nhà, quỹ của nhà thờ giờ đã bị suy giảm nghiêm trọng."
+        ]
+      },
+      {
+        "vi": "một lượng lớn điều gì đó; kho",
+        "examples": [
+          "Bà ấy có một kho kiến thức về chủ đề này."
+        ]
+      },
+      {
+        "vi": "cung cấp số tiền để trả cho một sự kiện, hoạt động hoặc tổ chức; tài trợ",
+        "examples": [
+          "Công ty đã đồng ý tài trợ chuyến đi Úc của tôi.",
+          "Trường đại học mới đang được tài trợ tư nhân."
+        ]
+      },
+      {
+        "vi": "một khoản tiền được tiết kiệm và sẵn có cho một mục đích cụ thể; quỹ",
+        "examples": [
+          "một quỹ học bổng cho sinh viên đại học",
+          "quỹ hưu trí của công ty"
+        ]
+      },
+      {
+        "vi": "cung cấp số tiền để trả cho một sự kiện, hoạt động hoặc tổ chức; tài trợ",
+        "examples": [
+          "Ông ấy dự định quyên góp tiền để tài trợ cho các trung tâm y tế."
+        ]
+      },
+      {
+        "vi": "số tiền được đầu tư vào một loạt cổ phiếu, trái phiếu, v.v., thường cùng với tiền của các nhà đầu tư khác; quỹ",
+        "examples": [
+          "Bảng hiệu suất đề xuất yêu cầu công bố lợi nhuận của quỹ cho các kỳ năm tài chính.",
+          "Hiệu suất của quỹ gắn liền với sự biến động của giá khí đốt, điều khó dự đoán.",
+          "cổ phiếu của quỹ/cổ đông của quỹ"
+        ]
+      },
+      {
+        "vi": "một khoản tiền được tiết kiệm hoặc thu gom cho một mục đích cụ thể; quỹ",
+        "examples": [
+          "Chính phủ đã lập một quỹ khẩn cấp để giúp đỡ các nạn nhân thiên tai."
+        ]
+      },
+      {
+        "vi": "một tổ chức thu gom và quản lý một khoản tiền để đầu tư vào một mục đích cụ thể; quỹ",
+        "examples": [
+          "Quỹ Phát triển Khu vực châu Âu"
+        ]
+      },
+      {
+        "vi": "các nguồn tài chính mà một doanh nghiệp, tổ chức hoặc dự án có sẵn; quỹ, vốn",
+        "examples": [
+          "Một đợt phát hành cổ phiếu mới đã được khởi động để huy động vốn cho việc mua lại.",
+          "Các chuyên gia đã chỉ trích Chính phủ vì cam kết không đủ vốn cho lương hưu nhà nước.",
+          "có được/nhận được/bảo đảm vốn"
+        ]
+      },
+      {
+        "vi": "cung cấp số tiền cho một mục đích hoặc hoạt động cụ thể; tài trợ",
+        "examples": [
+          "Nỗi lo tiếp tục gia tăng rằng gói cứu trợ của Chính phủ sẽ không đủ để tài trợ cho sự phục hồi của ngành.",
+          "Nghiên cứu được tài trợ một phần bởi Roche Applied Science.",
+          "được chính phủ/tư nhân tài trợ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fundamental",
+    "senses": [
+      {
+        "vi": "hình thành nền tảng, từ đó mọi thứ khác phát triển; cơ bản, nền tảng",
+        "examples": [
+          "Chúng ta cần tạo ra những thay đổi cơ bản trong cách chúng ta đối xử với môi trường.",
+          "Đó là một trong những khác biệt cơ bản giữa nam và nữ.",
+          "Trường học được xây dựng trên nguyên tắc cơ bản rằng tất cả trẻ em nên đạt được tiềm năng đầy đủ của mình."
+        ]
+      },
+      {
+        "vi": "quan trọng hơn bất cứ điều gì khác; nền tảng, cốt yếu",
+        "examples": [
+          "Việc hiểu một chút về ngữ pháp là nền tảng để học một ngôn ngữ."
+        ]
+      },
+      {
+        "vi": "Trong một hợp âm gốc, nốt cơ bản xác định hợp âm là nốt thấp nhất của nó",
+        "examples": [
+          "Giá trị của mỗi hợp âm được xác định bởi mối quan hệ của nó với một hợp âm gốc không thay đổi.",
+          "Sự rơi của một nửa cung kèm theo hợp âm gốc, được giữ trong hai ô nhịp."
+        ]
+      },
+      {
+        "vi": "nốt cơ bản của một hợp âm, nốt xác định nó",
+        "examples": [
+          "Có một cảm giác rằng các hợp âm được xây dựng từ, hoặc vươn xuống tới, một nốt gốc.",
+          "Chuỗi hài âm phát sinh từ một nốt nhất định là một cao độ tập hợp gồm âm gốc của nó và các âm hài trên.",
+          "Các hài âm có thể được phát ra độc lập với nốt gốc."
+        ]
+      },
+      {
+        "vi": "là điều cơ bản nhất hoặc quan trọng nhất mà các điều khác phụ thuộc vào; cơ bản",
+        "examples": [
+          "những niềm tin/nguyên tắc cơ bản",
+          "Chúng ta cần tạo ra những thay đổi cơ bản trong cách chúng ta đối xử với môi trường."
+        ]
+      },
+      {
+        "vi": "được dùng để mô tả các nguyên nhân cơ bản của sự thay đổi trong giá trị cổ phiếu, v.v. liên quan đến tình trạng của các công ty và nền kinh tế; cơ bản",
+        "examples": [
+          "Các yếu tố cơ bản sẽ có tác động lớn nhất đến đồng tiền."
+        ]
+      },
+      {
+        "vi": "rất quan trọng và cơ bản; nền tảng",
+        "examples": [
+          "Hệ thống thương mại đa phương đã đóng vai trò nền tảng trong thành công kinh tế.",
+          "Không cần thay đổi điều gì cơ bản trong cách doanh nghiệp hoạt động."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-funding",
+    "senses": [
+      {
+        "vi": "số tiền được chính phủ hoặc tổ chức cấp cho một sự kiện hoặc hoạt động; tài trợ, kinh phí",
+        "examples": [
+          "Alisha đang cố gắng xin kinh phí cho nghiên cứu của mình.",
+          "Họ nhận được nguồn kinh phí từ nhà nước cho dự án."
+        ]
+      },
+      {
+        "vi": "số tiền được cấp cho một mục đích cụ thể; kinh phí",
+        "examples": [
+          "Doug đang cố gắng xin kinh phí cho nghiên cứu của mình."
+        ]
+      },
+      {
+        "vi": "số tiền được một tổ chức hoặc chính phủ cấp cho một mục đích cụ thể; kinh phí",
+        "examples": [
+          "Chúng tôi đã bảo đảm được kinh phí theo một chương trình của EU cho ba dự án mới.",
+          "tìm kiếm/cần/yêu cầu kinh phí",
+          "Trọng tâm của chúng tôi là các công ty trẻ tìm kiếm kinh phí cho việc phát triển sản phẩm mới."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-furthermore",
+    "senses": [
+      {
+        "vi": "ngoài ra; quan trọng hơn; hơn nữa",
+        "examples": [
+          "Ngôi nhà rất đẹp. Hơn nữa, nó ở một vị trí tuyệt vời."
+        ]
+      },
+      {
+        "vi": "(dùng để thêm thông tin) cũng và quan trọng hơn; hơn nữa",
+        "examples": [
+          "Tôi không biết điều gì đã xảy ra với Roberto, và hơn nữa, tôi cũng không quan tâm."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-gain",
+    "senses": [
+      {
+        "vi": "đạt được điều gì đó hữu ích, mang lại lợi thế hoặc tích cực theo một cách nào đó, đặc biệt qua một khoảng thời gian; đạt được, giành được",
+        "examples": [
+          "Thị trưởng đã giành được rất nhiều sự ủng hộ từ công đoàn giáo viên.",
+          "Bạn hy vọng đạt được điều gì từ khóa học?",
+          "Y học thay thế chỉ mới bắt đầu đạt được sự tôn trọng trong xã hội của chúng ta."
+        ]
+      },
+      {
+        "vi": "tăng về cân nặng, tốc độ, chiều cao hoặc số lượng; tăng",
+        "examples": [
+          "Tôi đã tăng rất nhiều cân trong kỳ nghỉ.",
+          "Chiếc xe tăng tốc khi xuống đồi.",
+          "Các chỉ số kinh tế tốt khiến chỉ số cổ phiếu tăng mười điểm."
+        ]
+      },
+      {
+        "vi": "Nếu một chiếc đồng hồ gains, nó chạy nhanh quá và chỉ thời gian muộn hơn thời gian thực; chạy nhanh",
+        "examples": [
+          "Đồng hồ của tôi đã chạy nhanh mười phút trong 24 giờ qua."
+        ]
+      },
+      {
+        "vi": "một dịp bạn đạt được điều gì đó hữu ích hoặc tích cực; sự đạt được, lợi ích",
+        "examples": [
+          "Dù có những phản đối nào đối với kiểu điều trị này, những lợi ích về số lượng mạng sống được cứu là đáng kể.",
+          "Bộ trưởng đã bị sa thải vì lạm dụng quyền lực cho lợi ích cá nhân của mình."
+        ]
+      },
+      {
+        "vi": "sự tăng lên về kích thước, cân nặng hoặc số lượng; sự tăng",
+        "examples": [
+          "Tác dụng phụ của thuốc có thể bao gồm mệt mỏi, đau đầu hoặc tăng cân.",
+          "Sau khi trừ chi phí, chúng tôi vẫn có lợi nhuận ròng 5.000 bảng.",
+          "Giá dầu lại tăng hôm nay sau các mức tăng của ngày hôm qua."
+        ]
+      },
+      {
+        "vi": "đạt được điều gì đó hữu ích, có lợi hoặc tích cực; giành được",
+        "examples": [
+          "Ông ấy giành được quyền kiểm soát doanh nghiệp.",
+          "Bạn chẳng có gì để mất và mọi thứ để đạt được.",
+          "Ông ấy hy vọng đạt được lợi thế bằng cách bắt đầu chiến dịch của mình sớm."
+        ]
+      },
+      {
+        "vi": "Nếu một chiếc đồng hồ gains hoặc gains time, nó chạy nhanh quá và chỉ thời gian muộn hơn thời gian thực; chạy nhanh",
+        "examples": []
+      },
+      {
+        "vi": "sự tăng về kích thước, cân nặng, số lượng, v.v.; sự tăng",
+        "examples": [
+          "Sau khi trừ chi phí, chúng tôi vẫn có lợi nhuận ròng năm nghìn bảng.",
+          "Cổ phiếu kết thúc phiên với một mức tăng nhẹ."
+        ]
+      },
+      {
+        "vi": "điều gì đó hữu ích hoặc tốt mà bạn đạt được cho bản thân; lợi ích",
+        "examples": [
+          "Ông ấy bị sa thải vì lạm dụng vị trí của mình cho lợi ích cá nhân."
+        ]
+      },
+      {
+        "vi": "tăng về số lượng hoặc giá trị; tăng",
+        "examples": [
+          "Trên Phố Wall hôm nay, chỉ số Công nghiệp Dow Jones đã tăng hơn 52 điểm."
+        ]
+      },
+      {
+        "vi": "đạt được điều gì đó quan trọng hoặc mang lại lợi thế, đặc biệt qua một khoảng thời gian",
+        "examples": [
+          "Hầu hết nhân viên tạm thời nói họ đã đạt được những khả năng mới qua các nhiệm vụ của mình."
+        ]
+      },
+      {
+        "vi": "được phép sử dụng hoặc nhận điều gì đó; có được",
+        "examples": [
+          "Mỗi ngày, ngày càng nhiều công dân được truy cập Web và kết nối với nhau."
+        ]
+      },
+      {
+        "vi": "có thể bán một sản phẩm ở một nơi cụ thể lần đầu tiên; tiếp cận",
+        "examples": [
+          "Ông ấy sẵn sàng đầu tư hàng triệu đô la vào các liên doanh hợp tác ở Trung Quốc nếu ông ấy có thể tiếp cận thị trường."
+        ]
+      },
+      {
+        "vi": "trở nên được biết đến hoặc chấp nhận rộng rãi hơn; được phổ biến",
+        "examples": [
+          "Hai ý tưởng xây dựng việc cắt giảm thuế đã được phổ biến trong các cuộc tranh luận nội bộ."
+        ]
+      },
+      {
+        "vi": "trở nên phổ biến hơn hoặc thành công hơn; chiếm được ưu thế",
+        "examples": [
+          "Sau ba thập kỷ, nhà sản xuất ô tô này thực sự đang chiếm được ưu thế so với đối thủ cạnh tranh.",
+          "Ngay cả khi các công ty Mỹ đang chiếm ưu thế ở nước ngoài, họ cũng đang gửi nhiều sản phẩm sản xuất tại Mỹ ra nước ngoài."
+        ]
+      },
+      {
+        "vi": "tăng giá trị; tăng giá",
+        "examples": [
+          "Đồng đô la đã tăng giá so với đồng yên trong giao dịch nước ngoài."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-gang",
+    "senses": [
+      {
+        "vi": "một nhóm thanh niên, đặc biệt là nam thanh niên, tụ tập cùng nhau, thường đánh nhau với các nhóm khác và cư xử xấu; băng nhóm",
+        "examples": [
+          "Các cuộc ẩu đả giữa các băng đảng đối địch là nguyên nhân của hầu hết các vụ giết người trong thành phố."
+        ]
+      },
+      {
+        "vi": "một nhóm tội phạm làm việc cùng nhau; băng đảng, băng nhóm",
+        "examples": [
+          "một băng cướp có vũ trang"
+        ]
+      },
+      {
+        "vi": "một nhóm bạn bè; hội, nhóm",
+        "examples": [
+          "Tôi đã kết bạn ở trường mới, nhưng tôi nhớ nhóm bạn cũ.",
+          "Tôi đã đi chơi với nhóm bạn cũ ở trường đại học vào tối thứ Sáu."
+        ]
+      },
+      {
+        "vi": "một nhóm công nhân hoặc tù nhân làm việc cùng nhau; đội, tốp",
+        "examples": [
+          "một đội lao công"
+        ]
+      },
+      {
+        "vi": "một nhóm tội phạm hoặc người, đặc biệt là các nam nữ trẻ, tụ tập cùng nhau và gây rắc rối; băng nhóm",
+        "examples": [
+          "Các câu lạc bộ mang đến một lựa chọn khác với việc tham gia vào một băng nhóm."
+        ]
+      },
+      {
+        "vi": "một nhóm người thân thiện với nhau hoặc tham gia vào cùng một hoạt động; hội, băng",
+        "examples": [
+          "Tôi đã đi chơi với nhóm bạn quen thuộc vào thứ Sáu – tất cả bạn bè đại học của tôi."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-generate",
+    "senses": [
+      {
+        "vi": "khiến điều gì đó tồn tại; tạo ra, gây ra",
+        "examples": [
+          "Bộ phim mới nhất của cô ấy đã tạo ra rất nhiều sự quan tâm.",
+          "Ngày đầu tiên đến trường luôn tạo ra sự phấn khích.",
+          "Sự phát triển mới sẽ tạo ra 1.500 việc làm mới."
+        ]
+      },
+      {
+        "vi": "sản xuất năng lượng dưới một dạng cụ thể; tạo ra",
+        "examples": [
+          "Trang trại điện gió có thể tạo ra đủ điện cho 2.000 ngôi nhà.",
+          "Có kế hoạch tạo ra điện từ các nguồn năng lượng tái tạo."
+        ]
+      },
+      {
+        "vi": "khiến tồn tại; tạo ra, sản xuất",
+        "examples": [
+          "Dự án xây dựng mới sẽ tạo ra 500 việc làm mới.",
+          "Cuốn sách mới nhất của cô ấy đã tạo ra rất nhiều sự phấn khích.",
+          "Nhà máy điện tạo ra điện cho phía đông của tiểu bang."
+        ]
+      },
+      {
+        "vi": "sản xuất hoặc tạo ra điều gì đó như lợi nhuận, doanh số hoặc việc làm; tạo ra",
+        "examples": [
+          "Sự phục hồi hiện tại cho đến nay đã tạo ra ít việc làm được trả lương cao hơn nhiều so với thời kỳ bùng nổ trước.",
+          "Các biện pháp này sẽ tăng khả năng tạo thu nhập của công ty."
+        ]
+      },
+      {
+        "vi": "sản xuất năng lượng; tạo ra",
+        "examples": [
+          "Trang trại điện gió có thể tạo ra đủ điện cho 2.000 ngôi nhà."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-genre",
+    "senses": [
+      {
+        "vi": "một phong cách, đặc biệt trong nghệ thuật, liên quan đến một tập hợp đặc điểm cụ thể; thể loại",
+        "examples": [
+          "Cuốn sách thuộc thể loại nào – hài hay bi kịch?",
+          "một thể loại văn học/âm nhạc/phim"
+        ]
+      },
+      {
+        "vi": "được sản xuất theo một mô hình hoặc phong cách cụ thể; theo thể loại",
+        "examples": [
+          "một bộ phim theo thể loại",
+          "tiểu thuyết theo thể loại"
+        ]
+      },
+      {
+        "vi": "một chủ đề hoặc phong cách cụ thể của văn học, nghệ thuật hoặc âm nhạc; thể loại",
+        "examples": [
+          "thể loại tranh phong cảnh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-govern",
+    "senses": [
+      {
+        "vi": "kiểm soát và điều hành công việc công của một đất nước, thành phố, nhóm người, v.v.; cai trị, quản lý",
+        "examples": [
+          "Đất nước đã bị cai trị bởi các chế độ quân sự.",
+          "Một tổng thống cần sự ủng hộ của nhân dân để cai trị hiệu quả."
+        ]
+      },
+      {
+        "vi": "có ảnh hưởng kiểm soát lên điều gì đó; chi phối",
+        "examples": [
+          "Giá hàng hóa bị chi phối bởi chi phí nguyên vật liệu thô, cũng như chi phí sản xuất và phân phối."
+        ]
+      },
+      {
+        "vi": "kiểm soát và chịu trách nhiệm về công việc công của một đất nước, tiểu bang, thành phố hoặc nhóm có tổ chức khác; cai trị",
+        "examples": [
+          "Tổng thống mới được bầu sẽ cai trị đất nước trong bốn năm."
+        ]
+      },
+      {
+        "vi": "có ảnh hưởng trực tiếp hoặc kiểm soát lên điều gì đó; chi phối",
+        "examples": [
+          "Giá hàng hóa sản xuất phần lớn bị chi phối bởi chi phí nguyên vật liệu thô và nhân công."
+        ]
+      },
+      {
+        "vi": "kiểm soát và quản lý một đất nước, thành phố, nhóm người, v.v.; cai trị, quản lý",
+        "examples": [
+          "Đảng bị cáo buộc là không đủ năng lực để cai trị.",
+          "Hôm nay, ông ấy cai quản một tiểu bang nơi người gốc Tây Ban Nha chiếm gần một nửa dân số."
+        ]
+      },
+      {
+        "vi": "có ảnh hưởng kiểm soát lên cách điều gì đó xảy ra hoặc được thực hiện; chi phối, điều chỉnh",
+        "examples": [
+          "Có những lời kêu gọi từ các chính trị gia về các quy định chặt chẽ hơn điều chỉnh hoạt động của các quỹ đầu cơ lớn.",
+          "Giá hàng hóa bị chi phối bởi chi phí nguyên vật liệu thô, cũng như chi phí sản xuất và phân phối."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-grab",
+    "senses": [
+      {
+        "vi": "chộp lấy điều gì đó hoặc ai đó một cách đột ngột và mạnh bạo; tóm, chộp",
+        "examples": [
+          "Một kẻ cướp giật đã giật túi xách của cô ấy khi cô ấy đang đi bộ qua công viên.",
+          "Anh ấy nắm chặt cánh tay con để ngăn nó chạy ra đường."
+        ]
+      },
+      {
+        "vi": "nắm lấy cơ hội để có được, sử dụng hoặc tận hưởng điều gì đó nhanh chóng; chộp lấy, tranh thủ",
+        "examples": [
+          "Nếu bạn không chộp lấy cơ hội này, bạn có thể không gặp được cơ hội khác.",
+          "Chúng ta nên đến đó sớm, nếu không người khác sẽ giành mất chỗ ngồi tốt nhất.",
+          "Chúng ta hãy nhanh chóng tìm gì đó để ăn."
+        ]
+      },
+      {
+        "vi": "thu hút sự chú ý của ai đó; cuốn hút",
+        "examples": [
+          "Bạn phải thu hút sự chú ý của người đọc ngay từ câu đầu tiên."
+        ]
+      },
+      {
+        "vi": "một nỗ lực đột ngột để giữ, có được hoặc lấy điều gì đó; sự chộp lấy",
+        "examples": [
+          "Cả hai đứa trẻ đều chộp lấy cùng một chiếc bánh."
+        ]
+      },
+      {
+        "vi": "lấy hoặc nắm lấy điều gì đó hoặc ai đó một cách đột ngột; chộp, giật",
+        "examples": [
+          "Tôi nắm lấy sợi dây thừng và kéo mình ra khỏi mặt nước.",
+          "Chúng ta nên đến đó sớm, nếu không người khác sẽ giành mất chỗ ngồi tốt nhất.",
+          "Chúng ta hãy nhanh chóng tìm một chiếc bánh sandwich trước khi rời đi."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-gradually",
+    "senses": [
+      {
+        "vi": "từ từ qua một khoảng thời gian hoặc một quãng đường; dần dần",
+        "examples": [
+          "Dần dần, cô ấy nhận ra rằng anh ấy không nói cho cô ấy sự thật.",
+          "Bờ sông dốc dần xuống phía sông."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-grand",
+    "senses": [
+      {
+        "vi": "quan trọng và lớn về mức độ; to lớn, vĩ đại",
+        "examples": [
+          "Cô ấy có đủ loại ý tưởng lớn.",
+          "Công việc của ông ấy có một chức danh to, nhưng ông ấy chỉ hơn một thư ký một chút.",
+          "Là một nhà quản lý quốc gia, ông ấy đã cho thấy rằng những chi tiết nhỏ mới là điều quan trọng hơn là những cử chỉ lớn."
+        ]
+      },
+      {
+        "vi": "ấn tượng và lớn hoặc quan trọng; vĩ đại, bề thế",
+        "examples": [
+          "Cung điện Versailles rất bề thế.",
+          "Họ luôn tiếp đãi khách theo phong cách bề thế.",
+          "Lễ khai trương trọng thể của phòng trưng bày vào tuần tới sẽ có cả nghệ thuật và các ban nhạc địa phương."
+        ]
+      },
+      {
+        "vi": "được dùng trong tên của một nơi hoặc tòa nhà để cho thấy nó lớn hoặc đẹp và đáng được ngưỡng mộ",
+        "examples": [
+          "Khách sạn Grand",
+          "Hẻm núi lớn Grand Canyon",
+          "Kênh đào lớn Grand Canal"
+        ]
+      },
+      {
+        "vi": "xuất sắc hoặc thú vị; tuyệt vời",
+        "examples": [
+          "Chúng tôi đã có thời tiết tuyệt vời trong kỳ nghỉ.",
+          "Cháu trai tôi là một cậu bé tuyệt vời.",
+          "Bạn đã làm một công việc tuyệt vời."
+        ]
+      },
+      {
+        "vi": "1.000 bảng",
+        "examples": [
+          "Chiếc xe mới của John tốn của anh ấy 20.000 bảng!"
+        ]
+      },
+      {
+        "vi": "dạng rút gọn thân mật của grand piano (đại dương cầm)",
+        "examples": []
+      },
+      {
+        "vi": "quan trọng và lớn về mức độ hoặc kích thước; to lớn",
+        "examples": [
+          "Khi tôi làm hỏng chuyện, tôi làm hỏng ở quy mô lớn.",
+          "Mười nhà viết luận hàng đầu sẽ tranh giải thưởng lớn 10.000 đô la.",
+          "Nhà hàng mới sẽ tổ chức lễ khai trương trọng thể vào thứ Bảy."
+        ]
+      },
+      {
+        "vi": "hấp dẫn về phong cách và ngoại hình; uy nghi",
+        "examples": [
+          "Một cầu thang uy nghi dẫn lên tầng hai."
+        ]
+      },
+      {
+        "vi": "1.000 đô la",
+        "examples": [
+          "Ông ấy đã mất ba nghìn đô la trên thị trường chứng khoán vào tuần trước."
+        ]
+      },
+      {
+        "vi": "một nghìn đô la hoặc bảng",
+        "examples": [
+          "Riêng sách giáo trình đại học của tôi đã tốn vài nghìn."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-grant",
+    "senses": [
+      {
+        "vi": "một khoản tiền được đặc biệt là chính phủ cấp cho một người hoặc tổ chức cho một mục đích đặc biệt; trợ cấp, tài trợ",
+        "examples": [
+          "một khoản trợ cấp học tập/nghiên cứu",
+          "một khoản trợ cấp của chính quyền địa phương/chính phủ",
+          "Họ đã cấp cho cô ấy một khoản trợ cấp để đi du học một năm."
+        ]
+      },
+      {
+        "vi": "đưa hoặc cho phép ai đó điều gì đó, thường theo cách chính thức; ban cho, cấp",
+        "examples": [
+          "Họ đã cấp cho cô ấy thị thực nhập cảnh.",
+          "Ông ấy được cấp quy chế tị nạn.",
+          "Bà ấy chấp nhận yêu cầu/ước nguyện của họ."
+        ]
+      },
+      {
+        "vi": "chấp nhận rằng điều gì đó là đúng, thường trước khi thể hiện một quan điểm ngược lại; thừa nhận",
+        "examples": [
+          "Tôi thừa nhận rằng điều đó hẳn đã gây khó chịu, nhưng dù vậy tôi nghĩ cô ấy đã phản ứng thái quá.",
+          "Tôi thừa nhận đó là một tình huống khó khăn, nhưng tôi chắc chắn anh ấy có thể xử lý nó một cách tế nhị hơn."
+        ]
+      },
+      {
+        "vi": "tin rằng điều gì đó là sự thật mà thậm chí không suy nghĩ về nó; coi như điều hiển nhiên",
+        "examples": [
+          "Tôi không nhận ra rằng Melanie chưa học đại học - tôi cho là điều đó hiển nhiên."
+        ]
+      },
+      {
+        "vi": "Nếu bạn take situations or people for granted, bạn không nhận ra hoặc không thể hiện sự biết ơn đối với những gì bạn nhận được từ họ; coi là hiển nhiên",
+        "examples": [
+          "Một trong những vấn đề trong các mối quan hệ là sau một thời gian bạn coi nhau như điều hiển nhiên."
+        ]
+      },
+      {
+        "vi": "đưa, đồng ý đưa hoặc làm điều gì đó mà người khác đã yêu cầu, đặc biệt như một hành động chính thức; ban cho, cấp",
+        "examples": [
+          "Bà ấy đã được cấp quyền công dân Mỹ."
+        ]
+      },
+      {
+        "vi": "chấp nhận rằng điều gì đó là đúng, thường trước khi thể hiện một quan điểm trái ngược hoặc không đồng tình; thừa nhận",
+        "examples": [
+          "Tôi thừa nhận rằng điều đó hẳn đã gây khó chịu, nhưng dù vậy tôi nghĩ anh ấy đã làm quá lên vấn đề."
+        ]
+      },
+      {
+        "vi": "một khoản tiền được chính phủ, trường đại học hoặc tổ chức tư nhân cấp cho một tổ chức hoặc người khác cho một mục đích đặc biệt; trợ cấp",
+        "examples": [
+          "một khoản trợ cấp nghiên cứu/học tập"
+        ]
+      },
+      {
+        "vi": "một khoản tiền được cấp cho một người hoặc tổ chức cho một mục đích đặc biệt, đặc biệt là của chính phủ; trợ cấp",
+        "examples": [
+          "Phòng thí nghiệm nghiên cứu được thành lập với một khoản trợ cấp từ Bộ Y tế.",
+          "Công ty đã nhận được một khoản trợ cấp 10.000 đô la cho việc phát triển phần mềm.",
+          "Họ đã được trao một khoản trợ cấp cho nghiên cứu tế bào gốc."
+        ]
+      },
+      {
+        "vi": "ban cho hoặc cho phép điều gì đó một cách hợp pháp hoặc chính thức; cấp",
+        "examples": [
+          "Chỉ có hội đồng thành phố mới có thể cấp phép xây dựng trên khu đất đó.",
+          "Chính quyền đã cấp các giấy phép đặc biệt cho các công ty đang tiên phong trong công nghệ truyền thông.",
+          "Thỏa thuận dự thảo sẽ cấp cho hãng hàng không một số quyền mới khác trong châu Âu."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-guarantee",
+    "senses": [
+      {
+        "vi": "một lời hứa rằng điều gì đó sẽ được thực hiện hoặc sẽ xảy ra, đặc biệt là lời hứa bằng văn bản của một công ty để sửa chữa hoặc thay đổi một sản phẩm phát sinh lỗi trong một khoảng thời gian cụ thể; sự bảo đảm, bảo hành",
+        "examples": [
+          "Hệ thống có giá 99,95 bảng bao gồm vận chuyển, xử lý và bảo hành mười hai tháng.",
+          "Chiếc TV đi kèm bảo hành hai năm.",
+          "Họ không có gì bảo đảm sẽ có việc làm khi kết thúc khóa đào tạo."
+        ]
+      },
+      {
+        "vi": "một thỏa thuận chính thức để chịu trách nhiệm về điều gì đó, chẳng hạn như việc thanh toán khoản nợ của người khác; sự bảo lãnh",
+        "examples": []
+      },
+      {
+        "vi": "thứ có giá trị bạn đưa cho ai đó tạm thời trong khi bạn thực hiện điều mình đã hứa với họ, và họ sẽ giữ nếu bạn không thực hiện; vật thế chấp",
+        "examples": []
+      },
+      {
+        "vi": "Nếu một sản phẩm được guaranteed, công ty sản xuất nó hứa sẽ sửa chữa hoặc thay đổi nó nếu phát sinh lỗi trong một khoảng thời gian cụ thể; được bảo hành",
+        "examples": [
+          "Tủ lạnh được bảo hành trong ba năm."
+        ]
+      },
+      {
+        "vi": "hứa rằng điều gì đó sẽ xảy ra hoặc tồn tại; cam đoan, đảm bảo",
+        "examples": [
+          "European Airlines cam đoan phục vụ khách hàng của mình dịch vụ chất lượng cao nhất.",
+          "Nhãn trên bánh mì này nói rằng nó được đảm bảo không chứa chất bảo quản."
+        ]
+      },
+      {
+        "vi": "Nếu bạn guarantee ai đó's debt, bạn chính thức hứa chấp nhận trách nhiệm về khoản nợ đó nếu người đó không trả được; bảo lãnh",
+        "examples": []
+      },
+      {
+        "vi": "Nếu điều gì đó guarantees điều gì khác, nó làm cho chắc chắn rằng nó sẽ xảy ra; bảo đảm",
+        "examples": [
+          "Khoản đặt cọc 50 bảng bảo đảm rằng mọi người trả lại thuyền sau khi giờ thuê kết thúc."
+        ]
+      },
+      {
+        "vi": "Nếu điều gì đó được guaranteed to happen, chắc chắn nó sẽ xảy ra hoặc đạt được kết quả đó; chắc chắn",
+        "examples": [
+          "Chỉ cần nhìn vào bức tranh biển là chắc chắn khiến tôi buồn nôn."
+        ]
+      },
+      {
+        "vi": "một lời hứa rằng điều gì đó sẽ được thực hiện hoặc sẽ xảy ra, đặc biệt là lời hứa bằng văn bản của một công ty; bảo hành",
+        "examples": [
+          "Máy hút bụi đi kèm bảo hành hai năm."
+        ]
+      },
+      {
+        "vi": "Guarantee cũng là trạng thái chắc chắn về một kết quả cụ thể; sự bảo đảm",
+        "examples": [
+          "Dù bạn có bao nhiêu ngôi sao trong chương trình, không có gì bảo đảm nó sẽ thành công."
+        ]
+      },
+      {
+        "vi": "Nếu bạn guarantee điều gì đó, bạn hứa rằng một điều cụ thể sẽ xảy ra hoặc tồn tại; cam đoan",
+        "examples": [
+          "Tôi cam đoan rằng đội của chúng ta sẽ chơi hết mình và có cơ hội giành chức vô địch."
+        ]
+      },
+      {
+        "vi": "Nếu điều gì đó được guaranteed to happen hoặc có một kết quả cụ thể, chắc chắn nó sẽ xảy ra; chắc chắn",
+        "examples": [
+          "Ăn hết đồ ăn béo ngậy đó chắc chắn sẽ khiến bạn khó tiêu."
+        ]
+      },
+      {
+        "vi": "hứa rằng điều gì đó sẽ xảy ra hoặc là đúng; cam đoan",
+        "examples": [
+          "European Airlines cam đoan với khách hàng dịch vụ chất lượng cao nhất.",
+          "Chúng tôi cam đoan rằng sản phẩm của chúng tôi an toàn 100%.",
+          "Bánh mì của họ được đảm bảo không chứa chất bảo quản."
+        ]
+      },
+      {
+        "vi": "làm cho điều gì đó chắc chắn xảy ra hoặc đúng; bảo đảm",
+        "examples": [
+          "Thiết kế tốt không phải lúc nào cũng bảo đảm thành công.",
+          "Làm sao chúng ta bảo đảm rằng không ai có thể truy cập vào mạng nội bộ của chúng ta?"
+        ]
+      },
+      {
+        "vi": "nếu một công ty guarantees một sản phẩm hoặc dịch vụ, công ty đó đưa ra lời hứa bằng văn bản để hoàn lại tiền cho khách hàng hoặc sửa chữa, đổi sản phẩm nếu có vấn đề trong một khoảng thời gian cụ thể; bảo hành",
+        "examples": [
+          "Chúng tôi bảo hành tất cả công việc của mình trong sáu tháng."
+        ]
+      },
+      {
+        "vi": "đưa thứ gì đó có giá trị cho ai đó với thỏa thuận rằng họ có thể giữ nó nếu bạn không trả được khoản vay hoặc không thực hiện điều mình hứa; thế chấp",
+        "examples": [
+          "Nếu bạn bảo lãnh khoản vay, bạn sẽ mất doanh nghiệp nếu bạn vỡ nợ."
+        ]
+      },
+      {
+        "vi": "một lời hứa bằng văn bản của một công ty để hoàn lại tiền cho khách hàng hoặc sửa chữa, đổi sản phẩm nếu có vấn đề trong một khoảng thời gian cụ thể sau khi mua; bảo hành",
+        "examples": [
+          "Hệ thống có giá 99,95 bảng bao gồm bưu phí, đóng gói và bảo hành 12 tháng.",
+          "Tôi e là chúng tôi không thể thay chiếc TV vì nó không còn trong thời hạn bảo hành.",
+          "Máy tính xách tay có bảo hành hai năm."
+        ]
+      },
+      {
+        "vi": "điều gì đó làm cho điều khác chắc chắn xảy ra hoặc đúng; sự bảo đảm",
+        "examples": [
+          "Việc thử nghiệm trong phòng thí nghiệm một loại thuốc mới không phải là sự bảo đảm an toàn.",
+          "Không có gì bảo đảm rằng các cuộc thảo luận sẽ dẫn đến một thỏa thuận."
+        ]
+      },
+      {
+        "vi": "một lời hứa từ ai đó rằng điều gì đó sẽ được thực hiện hoặc sẽ xảy ra; lời cam đoan",
+        "examples": [
+          "CEO đã đưa ra cho nhân viên lời cam đoan rằng ông ấy sẽ giữ nhà máy mở cửa bằng mọi giá."
+        ]
+      },
+      {
+        "vi": "thứ có giá trị bạn đưa cho ai đó với thỏa thuận rằng họ có thể giữ nó nếu bạn không trả được khoản vay hoặc không thực hiện điều mình hứa; vật thế chấp",
+        "examples": [
+          "Người vay thế chấp cung cấp ngôi nhà như một vật thế chấp cho khoản vay."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-handle",
+    "senses": [
+      {
+        "vi": "một bộ phận của vật thể được thiết kế để giữ, di chuyển hoặc mang vật thể một cách dễ dàng; tay cầm, quai",
+        "examples": [
+          "một tay nắm cửa",
+          "quai của một chiếc vali",
+          "Tôi không nhấc được ấm đun nước lên - cái tay cầm quá nóng."
+        ]
+      },
+      {
+        "vi": "một cái tên của một người hoặc một nơi, đặc biệt là tên lạ; tên gọi",
+        "examples": [
+          "Đó là một cái tên hay ho để đi qua đời với!"
+        ]
+      },
+      {
+        "vi": "một cái tên mà ai đó được biết đến trên một số trang mạng xã hội; tên tài khoản",
+        "examples": [
+          "Trên trang web này, các tên tài khoản bắt đầu bằng ký hiệu @.",
+          "Bạn có thể theo dõi đội dưới tên tài khoản @ManUtd."
+        ]
+      },
+      {
+        "vi": "đối phó với, chịu trách nhiệm về, hoặc quản lý; xử lý, giải quyết",
+        "examples": [
+          "Tôi nghĩ anh ấy đã xử lý tình huống rất tốt.",
+          "Một số người rất giỏi máy tính, nhưng không biết cách cư xử với người khác.",
+          "Nếu bạn không thể đối phó được công việc thì tôi sẽ nhờ người khác làm."
+        ]
+      },
+      {
+        "vi": "nhặt thứ gì đó lên và chạm, giữ hoặc di chuyển nó bằng tay; sờ, cầm",
+        "examples": [
+          "Luôn rửa tay trước khi chế biến thực phẩm.",
+          "Xin đừng sờ vào những cái bình - chúng rất dễ vỡ."
+        ]
+      },
+      {
+        "vi": "vận hành hoặc điều khiển điều gì đó có thể khó khăn hoặc nguy hiểm; sử dụng",
+        "examples": [
+          "Bạn đã bao giờ sử dụng súng chưa?"
+        ]
+      },
+      {
+        "vi": "Nếu một chiếc xe xử lý tốt (handles well), nó dễ dàng và dễ chịu để lái; vận hành",
+        "examples": []
+      },
+      {
+        "vi": "mua và bán hàng hóa; buôn bán, giao dịch",
+        "examples": [
+          "Chúng tôi chỉ kinh doanh các sản phẩm mỹ phẩm chưa được thử nghiệm trên động vật.",
+          "Anh ta đã bị bắt vì tiêu thụ hàng hóa bị đánh cắp."
+        ]
+      },
+      {
+        "vi": "nhấc thứ gì đó lên và chạm, giữ hoặc di chuyển nó bằng tay; cầm, sờ",
+        "examples": [
+          "Xin hãy cầm những bức ảnh cũ một cách cẩn thận."
+        ]
+      },
+      {
+        "vi": "đối phó với, chịu trách nhiệm về, hoặc quản lý điều gì đó; xử lý, phụ trách",
+        "examples": [
+          "Ai phụ trách marketing trong công ty của bạn?",
+          "Một số nhà quản lý không biết cách đối xử với mọi người."
+        ]
+      },
+      {
+        "vi": "một bộ phận của vật thể được thiết kế để giữ, di chuyển hoặc mang vật thể; tay cầm, cán",
+        "examples": [
+          "cán của một cái xẻng",
+          "Tôi không nhấc được cái nồi lên - cái tay cầm quá nóng."
+        ]
+      },
+      {
+        "vi": "đối phó với điều gì đó khó khăn; xử lý",
+        "examples": [
+          "Đó là một công việc dạy tôi cách xử lý áp lực và biến nó thành lợi thế của mình."
+        ]
+      },
+      {
+        "vi": "xử lý điều gì đó hoặc ai đó như tiền, hàng hóa hoặc khách hàng; giải quyết, phụ trách",
+        "examples": [
+          "Cố vấn tài chính của bạn có thể xử lý tất cả các chi tiết của việc mua cổ phiếu."
+        ]
+      },
+      {
+        "vi": "chịu trách nhiệm tổ chức hoặc quản lý điều gì đó hoặc ai đó; phụ trách",
+        "examples": [
+          "Văn phòng ở châu Âu cũng phụ trách marketing cho khu vực này."
+        ]
+      },
+      {
+        "vi": "di chuyển hoặc lưu trữ hàng hóa; xử lý, vận chuyển",
+        "examples": [
+          "Công ty phân phối xử lý khoảng 45% tổng lượng sữa được sản xuất ở Anh.",
+          "Anh ta thừa nhận đã tiêu thụ hàng hóa bị đánh cắp."
+        ]
+      },
+      {
+        "vi": "dùng tay để di chuyển hoặc giữ thứ gì đó; cầm, xử lý",
+        "examples": [
+          "Nhân viên được đào tạo và trang bị để xử lý các vật liệu nguy hiểm."
+        ]
+      },
+      {
+        "vi": "hiểu điều gì đó hoặc có thể đối phó với điều gì đó; nắm được vấn đề",
+        "examples": [
+          "Bằng cách đến sớm và về muộn, cô ấy bắt đầu nắm được vấn đề."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-harm",
+    "senses": [
+      {
+        "vi": "tổn thương hoặc thiệt hại về thể chất hoặc khác; tác hại",
+        "examples": [
+          "Nó không phải là ý định của tôi để gây ra bất kỳ tác hại nào.",
+          "Bỏ bữa một lần thỉnh thoảng chưa bao giờ gây hại cho bất kỳ ai.",
+          "Một lỗi lầm như thế sẽ gây hại rất nhiều cho uy tín của anh ấy."
+        ]
+      },
+      {
+        "vi": "làm tổn thương ai đó hoặc làm hỏng điều gì đó; gây hại",
+        "examples": [
+          "May mắn thay, không ai bị thương trong vụ tai nạn.",
+          "Uy tín của chính phủ đã bị tổn hại bởi một loạt vụ bê bối."
+        ]
+      },
+      {
+        "vi": "tổn thương hoặc thiệt hại về thể chất hoặc khác; tác hại",
+        "examples": [
+          "Bỏ bữa một lần thỉnh thoảng sẽ chẳng gây hại gì cho bạn.",
+          "May mắn thay, cô ấy không gặp phải bất kỳ tổn hại nào khi chiếc xe trượt bánh.",
+          "Có lẽ Jim có thể giúp bạn - hỏi thì chẳng có hại gì."
+        ]
+      },
+      {
+        "vi": "thiệt hại gây ra cho điều gì đó; tổn hại",
+        "examples": [
+          "Hội đồng quản trị không chứng minh được tổn hại không thể khắc phục trong vụ kiện của họ chống lại hội đồng thành phố.",
+          "Những tổn hại liên quan đến biến đổi khí hậu là nghiêm trọng và được công nhận rộng rãi.",
+          "Trái phiếu mang lại lợi ích lớn cho người phát hành mà không gây hại gì cho nhà đầu tư."
+        ]
+      },
+      {
+        "vi": "được dùng để nói rằng một hành động không hữu ích và có thể làm cho tình huống tồi tệ hơn; hại nhiều hơn lợi",
+        "examples": [
+          "Việc đình chỉ các khoản thanh toán nợ chính phủ sẽ gây hại nhiều hơn là có lợi."
+        ]
+      },
+      {
+        "vi": "làm hỏng điều gì đó hoặc làm cho điều gì đó tồi tệ hơn; gây hại",
+        "examples": [
+          "Các nhà kinh tế cảnh báo rằng kiểu chi tiêu như vậy không thể duy trì mà không gây hại cho nền kinh tế.",
+          "gây hại cho kinh doanh/ngành công nghiệp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-harmful",
+    "senses": [
+      {
+        "vi": "gây hại; có hại",
+        "examples": [
+          "Nhóm hóa chất này được biết là có hại cho người bị hen suyễn.",
+          "Điều quan trọng là phải bảo vệ làn da của bạn khỏi các tác hại của ánh nắng mặt trời.",
+          "Thực phẩm phải được đun nóng đến nhiệt độ cao để tiêu diệt vi khuẩn có hại."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-hearing",
+    "senses": [
+      {
+        "vi": "một cuộc họp chính thức được tổ chức để thu thập các sự kiện về một sự kiện hoặc vấn đề; phiên điều trần",
+        "examples": [
+          "phiên điều trần công khai",
+          "Một phiên điều trần kỷ luật sẽ xem xét các cáo buộc vi phạm chuyên môn nghiêm trọng chống lại ba bác sĩ phẫu thuật.",
+          "phiên điều trần công khai"
+        ]
+      },
+      {
+        "vi": "một dịp bạn lắng nghe những gì ai đó muốn nói hoặc cho họ cơ hội bày tỏ ý kiến; việc lắng nghe",
+        "examples": [
+          "Tôi nghĩ chúng ta nên lắng nghe anh ấy.",
+          "Ông ấy có lắng nghe thấu đáo các khiếu nại của bạn không?",
+          "Học sinh có nguy cơ bị đuổi học có quyền được xét xử công bằng."
+        ]
+      },
+      {
+        "vi": "khả năng nghe; thính giác",
+        "examples": [
+          "Ông ấy đang già đi và thính giác của ông ấy không còn tốt.",
+          "Âm thanh trên 80 decibel có thể làm hỏng thính giác của bạn.",
+          "Cô ấy trở thành một nghệ sĩ bộ gõ nổi tiếng bất chấp việc mất thính giác."
+        ]
+      },
+      {
+        "vi": "có khả năng nghe; biết nghe",
+        "examples": [
+          "Chúng tôi muốn tạo ra thứ gì đó mà cả khán giả khiếm thính và nghe được đều có thể thưởng thức."
+        ]
+      },
+      {
+        "vi": "khả năng nghe âm thanh; thính giác",
+        "examples": [
+          "Từ khi ông ấy lớn tuổi hơn, thính giác của ông ấy không còn được như trước."
+        ]
+      },
+      {
+        "vi": "một cuộc họp chính thức được tổ chức để thu thập các sự kiện về một sự kiện hoặc vấn đề; phiên điều trần",
+        "examples": [
+          "Một tiểu ban Thượng viện đang tổ chức các phiên điều trần về cuộc khủng hoảng thế chấp."
+        ]
+      },
+      {
+        "vi": "một cuộc họp của một nhóm người, ví dụ thẩm phán hoặc chính trị gia, để nghe các sự kiện liên quan đến một vấn đề pháp lý hoặc chủ đề công chúng quan tâm trước khi họ đưa ra quyết định về nó; phiên xét xử, phiên điều trần",
+        "examples": [
+          "Một phiên xét xử trước Thẩm phán L.A. Harris Jr. được lên lịch vào thứ Tư.",
+          "Các phiên điều trần của Quốc hội/Thượng viện/ủy ban về các khuyến nghị của Ủy ban sẽ bắt đầu vào tháng tới.",
+          "Với một phiên điều trần sơ bộ, bị cáo có cơ hội xem bằng chứng chống lại mình."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-heaven",
+    "senses": [
+      {
+        "vi": "trong một số tôn giáo, nơi, đôi khi được tưởng tượng là ở trên trời, nơi Chúa hoặc các vị thần sống và nơi những người tốt được tin là sẽ đến sau khi chết, để họ có thể tận hưởng hạnh phúc hoàn hảo; thiên đường",
+        "examples": []
+      },
+      {
+        "vi": "một tình huống mang lại cho bạn niềm vui lớn; thiên đường, hạnh phúc",
+        "examples": [
+          "Tôi chỉ nằm tắm nắng trong một tuần và không làm gì cả - đó là thiên đường."
+        ]
+      },
+      {
+        "vi": "bầu trời",
+        "examples": [
+          "Chúng tôi nhìn chằm chằm lên bầu trời cố gắng nhìn thấy sao chổi."
+        ]
+      },
+      {
+        "vi": "(trong một số tôn giáo) nơi Chúa hoặc các vị thần sống hoặc nơi những người tốt được tin là sẽ đến sau khi chết, đôi khi được cho là ở trên trời; thiên đường",
+        "examples": []
+      },
+      {
+        "vi": "Heaven cũng là điều gì đó mang lại cho bạn niềm vui lớn; niềm hạnh phúc",
+        "examples": [
+          "Thật là hạnh phúc khi nằm đó dưới ánh nắng lắng nghe chim hót."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-heel",
+    "senses": [
+      {
+        "vi": "phần phía sau tròn của bàn chân; gót chân",
+        "examples": []
+      },
+      {
+        "vi": "phần của tất hoặc giày che gót chân",
+        "examples": []
+      },
+      {
+        "vi": "phần nâng lên ở phía sau của một chiếc giày, dưới gót chân; gót giày",
+        "examples": []
+      },
+      {
+        "vi": "một người đối xử tệ bạc và bất công với người khác; đồ đểu",
+        "examples": [
+          "Tôi cảm thấy mình thật là đồ vô lại khi thấy mình đã làm cho cô ấy buồn lòng."
+        ]
+      },
+      {
+        "vi": "phần nâng lên của lòng bàn tay gần cổ tay; gò bàn tay",
+        "examples": []
+      },
+      {
+        "vi": "phần cuối của một ổ bánh mì, thường bị bỏ lại sau khi phần còn lại đã được ăn",
+        "examples": []
+      },
+      {
+        "vi": "phần cuối của một cây vĩ cầm, mà người chơi cầm",
+        "examples": [
+          "Khi bạn chơi nhiều nốt ở tốc độ nhanh, bạn hiếm khi chơi ở phần gốc của cây vĩ; bạn chơi ở phần đầu cây vĩ, nơi bạn có thể di chuyển nhanh hơn.",
+          "Họ được yêu cầu chơi giai điệu bằng toàn bộ cây vĩ, bắt đầu từ phần gốc của cây vĩ."
+        ]
+      },
+      {
+        "vi": "sửa gót của một chiếc giày; đóng gót",
+        "examples": []
+      },
+      {
+        "vi": "Trong bóng bầu dục, to heel the ball là đá quả bóng về phía sau bằng gót chân.",
+        "examples": []
+      },
+      {
+        "vi": "dùng để ra lệnh cho chó đến đứng gần bạn hoặc đi sát bên bạn khi bạn đi; gót (sát gót)",
+        "examples": []
+      },
+      {
+        "vi": "The heel of your hand là phần lòng bàn tay nâng lên, phía trong gần cổ tay; gò bàn tay",
+        "examples": []
+      },
+      {
+        "vi": "phần của tất hoặc giày che phần phía sau tròn của bàn chân, hoặc phần đáy giày nâng phần sau của bàn chân cao hơn phần trước",
+        "examples": []
+      },
+      {
+        "vi": "Nếu bạn nói \"Heel!\" với một con chó, bạn đang ra lệnh cho nó đi sát bạn; sát gót",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-hell",
+    "senses": [
+      {
+        "vi": "một nơi, tình huống hoặc trải nghiệm cực kỳ khó chịu hoặc khó khăn; địa ngục",
+        "examples": [
+          "Công việc hiện đang là địa ngục trần gian.",
+          "Vài tháng qua thực sự là địa ngục."
+        ]
+      },
+      {
+        "vi": "trong một số tôn giáo, nơi mà một số người được tin sẽ đến sau khi chết để bị trừng phạt vĩnh viễn vì những điều xấu họ đã làm trong cuộc sống; địa ngục",
+        "examples": [
+          "Tôi sẽ xuống Địa ngục vì điều này."
+        ]
+      },
+      {
+        "vi": "gây ra nhiều vấn đề cho ai đó và khiến họ rất bất hạnh; làm khổ",
+        "examples": [
+          "Tôi đã làm việc cho bà ấy hai năm và bà ấy đã biến cuộc sống của tôi thành địa ngục."
+        ]
+      },
+      {
+        "vi": "dùng để thể hiện sự tức giận hoặc để nhấn mạnh; chết tiệt",
+        "examples": [
+          "Ôi chết tiệt, tôi quên mất chìa khóa rồi!",
+          "Cái tiếng ồn quái quỷ gì thế?",
+          "Chúng tôi không hề có hy vọng đạt được thời hạn quá gấp gáp như vậy."
+        ]
+      },
+      {
+        "vi": "(trong một số tôn giáo) nơi mà một số người được tin là sẽ đến sau khi chết để bị trừng phạt vĩnh viễn vì những điều xấu họ đã làm; địa ngục",
+        "examples": []
+      },
+      {
+        "vi": "một nơi, tình huống hoặc trải nghiệm cực kỳ khó chịu hoặc khó khăn; địa ngục",
+        "examples": [
+          "Kỳ nghỉ đối với tôi là địa ngục.",
+          "Chúng tôi đã trải qua địa ngục trong trận lụt."
+        ]
+      },
+      {
+        "vi": "dùng để thể hiện sự tức giận, hoặc để nhấn mạnh một cách diễn đạt; chết tiệt, điên",
+        "examples": [
+          "Ôi chết tiệt, tôi quên chìa khóa rồi!",
+          "Bố cô ấy tức điên lên."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-hesitate",
+    "senses": [
+      {
+        "vi": "dừng lại trước khi bạn làm hoặc nói điều gì đó, thường vì bạn không chắc chắn hoặc lo lắng về nó; do dự, ngập ngừng",
+        "examples": [
+          "Cô ấy hơi ngập ngừng một chút trước khi trả lời câu hỏi của thám tử.",
+          "\"Em có yêu anh không?\" cô hỏi. Anh ấy do dự rồi nói, \"Anh không chắc.\"",
+          "Nếu bạn cần bất cứ điều gì, đừng ngần ngại gọi cho tôi."
+        ]
+      },
+      {
+        "vi": "dừng lại trước khi bạn làm hoặc nói điều gì đó, thường vì bạn không chắc chắn hoặc lo lắng; ngần ngại",
+        "examples": [
+          "Nếu bạn cần bất cứ điều gì, đừng ngần ngại gọi cho tôi."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-hollow",
+    "senses": [
+      {
+        "vi": "có một lỗ hoặc khoảng trống bên trong; rỗng",
+        "examples": [
+          "một ống rỗng",
+          "Các khối rỗng được sử dụng vì chúng nhẹ hơn.",
+          "một khúc gỗ rỗng"
+        ]
+      },
+      {
+        "vi": "Nếu bạn có hollow cheeks hoặc eyes, má của bạn hõm vào hoặc mắt bạn trông trũng sâu vì bạn già, mệt mỏi hoặc bệnh tật; hõm, trũng",
+        "examples": [
+          "Ông ấy là một người đàn ông lớn tuổi với đôi má hõm."
+        ]
+      },
+      {
+        "vi": "(nói về tình huống, cảm xúc hoặc lời nói) không có giá trị, hoặc không đúng hoặc không chân thành; trống rỗng",
+        "examples": [
+          "Đó là một chiến thắng rỗng tuếch - cô ấy thắng kiện, nhưng mất hết tiền tiết kiệm vào phí luật sư.",
+          "Ngay cả tình dục cũng trở thành một thú vui rỗng tuếch.",
+          "Những ý định tốt đẹp của họ sẽ trở thành hiện thực hay chúng chỉ là những lời hứa suông?"
+        ]
+      },
+      {
+        "vi": "(nói về âm thanh) như thể được tạo ra bằng cách đập vào một vật chứa rỗng; rỗng, vang",
+        "examples": [
+          "một âm thanh rỗng",
+          "Thân cây này phát ra âm thanh rỗng khi gõ vào."
+        ]
+      },
+      {
+        "vi": "một lỗ hoặc khoảng trống trong một vật gì đó, hoặc một vùng trũng trên bề mặt; hốc, chỗ lõm",
+        "examples": [
+          "Con chó tìm thấy một cái hốc dưới đất để trú ẩn khỏi gió."
+        ]
+      },
+      {
+        "vi": "một thung lũng",
+        "examples": [
+          "Chúng tôi thường đi bộ những quãng đường dài trong thung lũng.",
+          "Thung Lũng Sleepy Hollow"
+        ]
+      },
+      {
+        "vi": "có một khoảng trống bên trong hoặc trên bề mặt của một vật thể; rỗng",
+        "examples": [
+          "một cái cây rỗng",
+          "Đôi má hõm và sự xanh xao của ông ấy khiến ông ấy trông có vẻ bệnh tật."
+        ]
+      },
+      {
+        "vi": "Nếu một âm thanh là hollow, nó phát ra như thể được tạo ra bằng cách đập vào một vật chứa rỗng; trầm rỗng",
+        "examples": [
+          "tiếng sấm rền trầm rỗng"
+        ]
+      },
+      {
+        "vi": "(nói về tình huống, cảm xúc hoặc lời nói) thiếu giá trị; không đúng hoặc không chân thành; rỗng tuếch",
+        "examples": [
+          "một chiến thắng rỗng tuếch",
+          "những lời hứa suông",
+          "Những phản đối của họ nghe có vẻ rỗng tuếch."
+        ]
+      },
+      {
+        "vi": "một khoảng trống bên trong một vật gì đó; một cái lỗ; hốc",
+        "examples": []
+      },
+      {
+        "vi": "A hollow cũng là một thung lũng nhỏ; thung lũng",
+        "examples": [
+          "Chúng tôi đã đi bộ dọc theo Thung lũng Bear hồi cuối tuần."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-holy",
+    "senses": [
+      {
+        "vi": "liên quan đến một tôn giáo hoặc một vị thần; thánh",
+        "examples": [
+          "kinh thánh/nghi lễ thiêng liêng"
+        ]
+      },
+      {
+        "vi": "rất sùng đạo hoặc trong sạch; thánh thiện",
+        "examples": [
+          "một người thánh thiện"
+        ]
+      },
+      {
+        "vi": "được coi là trong sạch hoặc tốt lành vì liên quan đến những gì một tôn giáo coi trọng; thánh",
+        "examples": [
+          "kinh thánh",
+          "Jerusalem là một thành phố thánh đối với người Cơ đốc giáo, người Hồi giáo và người Do Thái."
+        ]
+      },
+      {
+        "vi": "dùng để nhấn mạnh một từ khác, và đôi khi để tránh việc chửi thề; thánh (dùng nhấn mạnh)",
+        "examples": [
+          "Cháu trai tôi là một đứa trẻ nghịch ngợm khủng khiếp."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-honour",
+    "senses": [
+      {
+        "vi": "một phẩm chất kết hợp sự tôn trọng, lòng tự hào và sự trung thực; danh dự",
+        "examples": [
+          "một người trọng danh dự",
+          "Chúng tôi chiến đấu vì danh dự của đất nước mình."
+        ]
+      },
+      {
+        "vi": "để kỷ niệm hoặc thể hiện sự kính trọng lớn lao đối với ai đó hoặc điều gì đó; để vinh danh",
+        "examples": [
+          "một bữa tiệc để vinh danh tổng thống"
+        ]
+      },
+      {
+        "vi": "cảm thấy mình phải làm điều gì đó vì nó đúng về mặt đạo đức, ngay cả khi bạn không muốn làm; có nghĩa vụ danh dự",
+        "examples": [
+          "Tôi cảm thấy có nghĩa vụ danh dự phải nói cho anh ấy biết sự thật."
+        ]
+      },
+      {
+        "vi": "làm cho ai đó tự hào và hạnh phúc bằng cách làm hoặc trở thành điều gì đó; vinh hạnh",
+        "examples": [
+          "Cô có vinh dự cùng tôi dự Vũ hội Năm Mới không?"
+        ]
+      },
+      {
+        "vi": "cách xưng hô hoặc đề cập đến một thẩm phán; thưa ngài",
+        "examples": [
+          "Vâng, thưa Ngài.",
+          "Vụ án được xử lý bởi Thẩm phán Kirkham."
+        ]
+      },
+      {
+        "vi": "một phần thưởng, giải thưởng hoặc danh hiệu công khai thể hiện sự ngưỡng mộ hoặc kính trọng; vinh dự",
+        "examples": [
+          "Cô ấy nhận được một vinh dự cho những đóng góp của mình cho cộng đồng.",
+          "Các vinh dự là món quà cá nhân của Nữ hoàng.",
+          "Ông ấy được chôn cất với đầy đủ nghi lễ quân sự tôn vinh."
+        ]
+      },
+      {
+        "vi": "một khóa học hoặc bằng đại học ở cấp độ cao hơn so với khóa thông thường; chương trình danh dự",
+        "examples": [
+          "Anh ấy tốt nghiệp với bằng danh dự hạng nhì ngành vật lý.",
+          "Thông thường một sinh viên sẽ tốt nghiệp ở tuổi 22 sau một khóa học danh dự bốn năm."
+        ]
+      },
+      {
+        "vi": "Nếu bạn hoàn thành một bằng cấp ở trường hoặc đại học với xếp loại danh dự (with honours), bạn đạt được một tiêu chuẩn cao; loại giỏi",
+        "examples": [
+          "Cô ấy tốt nghiệp loại giỏi vào tháng 6 năm 1970."
+        ]
+      },
+      {
+        "vi": "trong môn golf, việc được đánh bóng đầu tiên cho một lỗ cụ thể; quyền đánh bóng",
+        "examples": [
+          "Anh ấy có quyền đánh bóng tại lỗ phát bóng 12 dài và có cú đánh tốt nhất của mình.",
+          "Nếu tôi tình cờ thắng một lỗ, cô ấy nhường cho tôi quyền đánh bóng ở lỗ phát bóng tiếp theo."
+        ]
+      },
+      {
+        "vi": "một lá bài hình, hoặc lá bài mười trong trò chơi bài bridge; quân bài lớn",
+        "examples": [
+          "Thay vì bắt đầu với một lá bài thấp, nhiều người chơi thích đánh quân bài cao nhất của mình.",
+          "Cô ấy có một chuỗi dài các lá bài cơ bao gồm các quân bài cao nhất."
+        ]
+      },
+      {
+        "vi": "thể hiện sự kính trọng lớn đối với ai đó hoặc điều gì đó, đặc biệt ở nơi công cộng; vinh dự",
+        "examples": [
+          "Chúng tôi rất vinh dự có bạn đến tối nay.",
+          "Tôi sẽ rất vinh dự được gặp ông ấy."
+        ]
+      },
+      {
+        "vi": "Tôn trọng một lời hứa hoặc thỏa thuận là làm những gì bạn đã nói bạn sẽ làm; tôn trọng, thực hiện",
+        "examples": [
+          "Họ quyết định không thực hiện một đơn đặt hàng máy bay hiện có."
+        ]
+      },
+      {
+        "vi": "trao cho ai đó lời khen ngợi công khai hoặc một phần thưởng; vinh danh",
+        "examples": [
+          "Ông ấy được vinh danh vì lòng dũng cảm.",
+          "Ông ấy được vinh danh bằng tước hiệu hiệp sĩ."
+        ]
+      },
+      {
+        "vi": "làm những gì bạn đã hứa hoặc đồng ý làm; tôn trọng, thực hiện",
+        "examples": [
+          "Tất cả các hợp đồng hiện có sẽ được tôn trọng.",
+          "tôn trọng một cam kết/lời cam đoan/lời hứa"
+        ]
+      },
+      {
+        "vi": "cho phép một tấm séc, vé, v.v. được sử dụng; thanh toán, chấp nhận",
+        "examples": [
+          "Ngân hàng có nghĩa vụ theo hợp đồng phải thanh toán tấm séc ngay cả khi điều này khiến tài khoản bị thấu chi."
+        ]
+      },
+      {
+        "vi": "trả số tiền còn nợ; thanh toán",
+        "examples": [
+          "thanh toán một khoản bồi thường/món nợ"
+        ]
+      },
+      {
+        "vi": "sự kính trọng mà mọi người dành cho một người hoặc một tổ chức; danh dự, uy tín",
+        "examples": [
+          "Các ngân hàng đầu tư hàng đầu thế giới đang cạnh tranh để giành vinh dự và thu nhập đến từ việc thắng các hợp đồng này.",
+          "một huy hiệu danh dự Xếp hạng tín dụng cao là một huy hiệu danh dự cho kho bạc của các nền kinh tế phát triển."
+        ]
+      },
+      {
+        "vi": "một phần thưởng, giải thưởng hoặc danh hiệu thể hiện sự ngưỡng mộ hoặc kính trọng; vinh dự",
+        "examples": [
+          "được trao/nhận một vinh dự",
+          "một vinh dự lớn/cao/quý Bà ấy đã được chính phủ Mỹ trao một trong những vinh dự cao nhất trong lĩnh vực kinh doanh và công nghệ."
+        ]
+      },
+      {
+        "vi": "một cấp độ bằng đại học ở tiêu chuẩn cao hơn cấp độ cơ bản; loại giỏi",
+        "examples": [
+          "một bằng loại giỏi",
+          "tốt nghiệp loại giỏi"
+        ]
+      },
+      {
+        "vi": "danh hiệu tôn kính được dùng khi nói chuyện với một thẩm phán; thưa Ngài",
+        "examples": [
+          "\"Tôi phản đối, thưa Ngài\", ông ấy nói."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-household",
+    "senses": [
+      {
+        "vi": "một nhóm người, thường là một gia đình, sống cùng nhau; hộ gia đình",
+        "examples": [
+          "Đến những năm 1960, hầu hết các hộ gia đình đã có TV.",
+          "việc vặt trong nhà",
+          "chi phí sinh hoạt gia đình"
+        ]
+      },
+      {
+        "vi": "một nhóm người, thường là một gia đình, sống cùng nhau trong một ngôi nhà hoặc căn hộ; hộ gia đình",
+        "examples": [
+          "Hiện nay trung bình có 2,5 người mỗi hộ gia đình trong tiểu bang.",
+          "một hộ gia đình có thu nhập cao/thu nhập thấp/thu nhập trung bình",
+          "Đôi khi tôi tự hỏi làm sao vợ chồng tôi xoay xở được như một hộ gia đình chỉ có một nguồn thu nhập."
+        ]
+      },
+      {
+        "vi": "liên quan đến một ngôi nhà hoặc căn hộ và những người sống ở đó; của hộ gia đình",
+        "examples": [
+          "Người thuê nhà ở công được yêu cầu trả 30% thu nhập hộ gia đình của họ cho tiền thuê.",
+          "Không có gì ngạc nhiên khi nợ hộ gia đình đang tăng.",
+          "hóa đơn/chi phí/chi tiêu của hộ gia đình Chi tiêu trung bình hàng năm của hộ gia đình cho thực phẩm là 2.030 đô la."
+        ]
+      },
+      {
+        "vi": "được dùng để mô tả điều gì đó được sử dụng trong nhà; gia dụng",
+        "examples": [
+          "một thiết bị/dụng cụ/sản phẩm gia dụng",
+          "tiêu thụ/sử dụng của hộ gia đình Trong hai thập kỷ qua, lượng nước tiêu thụ bình quân đầu người của hộ gia đình ở London đã tăng 22%."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-housing",
+    "senses": [
+      {
+        "vi": "nhà cửa cho mọi người sinh sống; nhà ở",
+        "examples": [
+          "Có sự thiếu hụt nhà ở giá rẻ trong khu vực."
+        ]
+      },
+      {
+        "vi": "một vỏ hoặc lớp bao quanh máy móc hoặc bộ phận của máy móc; vỏ, vỏ bọc",
+        "examples": [
+          "Động cơ có vẻ còn nguyên vẹn ngoại trừ việc mất vỏ bọc.",
+          "Các vỏ bọc cáp dưới nước phải có khả năng chống ăn mòn từ nước mặn."
+        ]
+      },
+      {
+        "vi": "các tòa nhà mà mọi người sống trong đó, hoặc việc cung cấp chỗ ở cho mọi người; nhà ở",
+        "examples": [
+          "nhà ở giá cả phải chăng/đắt đỏ"
+        ]
+      },
+      {
+        "vi": "nhà cửa cho mọi người sống, được dùng đặc biệt khi nói về giá cả hoặc tình trạng của chúng; nhà ở, chỗ ở",
+        "examples": [
+          "Cần phải cung cấp nhà ở cho công nhân trong các ngành công nghiệp mới.",
+          "55% người trả lời sống trong nhà thuê và 30% là chủ sở hữu.",
+          "Thiếu khả năng tiếp cận nhà ở giá rẻ là một vấn đề đối với người trẻ trong khu vực."
+        ]
+      },
+      {
+        "vi": "quá trình cung cấp chỗ ở cho mọi người; việc lên kế hoạch nhà ở",
+        "examples": [
+          "Vị trí này sẽ phù hợp với người hiện đang làm trong lĩnh vực nhà ở hoặc quy hoạch đô thị.",
+          "một ủy ban/bộ phận/cán bộ nhà ở"
+        ]
+      },
+      {
+        "vi": "một vỏ cứng được dùng để bảo vệ một phương tiện hoặc máy móc; vỏ bảo vệ",
+        "examples": [
+          "Vỏ bọc động cơ quay ngăn ngừa sự mài mòn."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-humorous",
+    "senses": [
+      {
+        "vi": "buồn cười, hoặc làm bạn cười; hài hước",
+        "examples": [
+          "Cuốn sách mới nhất của cô ấy là một cái nhìn hài hước về cuộc sống tuổi teen."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-humour",
+    "senses": [
+      {
+        "vi": "khả năng tìm thấy điều buồn cười, cách mọi người nhận thấy một số điều buồn cười, hoặc phẩm chất của sự buồn cười; sự hài hước",
+        "examples": [
+          "Anh ấy có một khiếu hài hước tuyệt vời.",
+          "Tôi phải nói rằng tôi thấy sự hài hước trẻ con của anh ấy khá tẻ nhạt."
+        ]
+      },
+      {
+        "vi": "trạng thái cảm xúc của bạn; tâm trạng",
+        "examples": [
+          "Bạn có vẻ đang có tâm trạng rất tốt hôm nay.",
+          "Cô ấy có tâm trạng không tốt và trả lời anh ấy một cách cụt lủn."
+        ]
+      },
+      {
+        "vi": "làm những gì ai đó muốn để họ không trở nên khó chịu hoặc buồn bực; chiều lòng",
+        "examples": [
+          "Tôi nộp đơn xin việc chỉ để chiều lòng cha mẹ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-hunting",
+    "senses": [
+      {
+        "vi": "đuổi theo và giết một con vật hoặc con chim để lấy thức ăn, thể thao hoặc lợi nhuận; việc đi săn",
+        "examples": [
+          "săn hươu",
+          "một con chó săn/súng săn"
+        ]
+      },
+      {
+        "vi": "ở Anh, việc đuổi theo và giết động vật, đặc biệt là cáo, để thể thao, dùng chó và cưỡi ngựa; môn săn cáo",
+        "examples": []
+      },
+      {
+        "vi": "hoạt động hoặc môn thể thao đuổi theo hoặc tìm kiếm động vật hoang dã hoặc chim với ý định giết hoặc bắt chúng; việc đi săn",
+        "examples": [
+          "Cha tôi và tôi đều thích đi săn."
+        ]
+      },
+      {
+        "vi": "hoạt động tìm kiếm điều gì đó hoặc ai đó; việc tìm kiếm",
+        "examples": [
+          "Họ dành những ngày cuối tuần để tìm nhà.",
+          "Các cố vấn nghề nghiệp đưa ra các chiến lược tìm việc làm."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-illustrate",
+    "senses": [
+      {
+        "vi": "vẽ hình minh họa cho một cuốn sách, tạp chí, v.v.; minh họa",
+        "examples": [
+          "một cuốn sách/bản thảo cổ được minh họa đẹp"
+        ]
+      },
+      {
+        "vi": "làm cho ý nghĩa hoặc sự thật của điều gì đó rõ ràng hơn, đặc biệt bằng cách đưa ra ví dụ; minh họa",
+        "examples": [
+          "Giảng viên minh họa quan điểm của mình bằng một sơ đồ trên bảng đen.",
+          "Cuộc xung đột mới nhất này minh họa thêm cho điểm yếu của Liên Hợp Quốc.",
+          "Triển lãm sẽ minh họa cách sự sống tiến hóa từ nước."
+        ]
+      },
+      {
+        "vi": "thêm hình minh họa vào điều gì đó, chẳng hạn như một cuốn sách; vẽ minh họa",
+        "examples": [
+          "Cô ấy viết sách thiếu nhi và cũng tự vẽ minh họa cho chúng."
+        ]
+      },
+      {
+        "vi": "To illustrate cũng có nghĩa là làm cho ý nghĩa hoặc sự thật của điều gì đó rõ ràng hơn bằng cách đưa ra ví dụ; minh họa",
+        "examples": [
+          "Để minh họa quan điểm của mình, cô ấy kể một câu chuyện về cảm giác của gia đình cô ấy khi họ chuyển đến đây."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-illustration",
+    "senses": [
+      {
+        "vi": "một bức tranh trong sách, tạp chí, v.v. hoặc quá trình minh họa điều gì đó; hình minh họa",
+        "examples": [
+          "một hình minh họa cả trang",
+          "các hình minh họa màu/đen trắng"
+        ]
+      },
+      {
+        "vi": "một ví dụ giải thích hoặc chứng minh điều gì đó; ví dụ minh họa",
+        "examples": [
+          "Sự chậm trễ này là một ví dụ hoàn hảo giải thích tại sao chúng ta cần một hệ thống máy tính mới.",
+          "Một vài ví dụ được đưa ra, như một sự minh họa."
+        ]
+      },
+      {
+        "vi": "một bức tranh; hình minh họa",
+        "examples": [
+          "Nhìn hình minh họa ở trang 37."
+        ]
+      },
+      {
+        "vi": "An illustration cũng là một ví dụ làm cho điều gì đó dễ hiểu hơn, hoặc việc đưa ra các ví dụ như vậy; ví dụ minh họa",
+        "examples": [
+          "Đó là một ví dụ minh họa hoàn hảo cho vấn đề."
+        ]
+      },
+      {
+        "vi": "một ví dụ cho thấy điều gì đó; sự minh họa",
+        "examples": [
+          "Trong sự minh họa của chúng tôi về việc khoản đầu tư ban đầu của bạn có thể trị giá bao nhiêu khi đáo hạn, chúng tôi giả định mức lợi suất 8%."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-imagination",
+    "senses": [
+      {
+        "vi": "khả năng hình thành hình ảnh trong tâm trí; trí tưởng tượng",
+        "examples": [
+          "Con trai út của tôi có trí tưởng tượng rất phong phú.",
+          "Tôi không bao giờ có thể bịa ra câu chuyện - tôi hoàn toàn thiếu trí tưởng tượng.",
+          "Tôi muốn chọn những hình ảnh biểu tượng thu hút được trí tưởng tượng của mọi người."
+        ]
+      },
+      {
+        "vi": "điều gì đó bạn nghĩ là tồn tại hoặc đúng, mặc dù thực tế nó không có thật hoặc không đúng; sự tưởng tượng",
+        "examples": [
+          "Phải chăng cô ấy đang để ý đến anh ấy nhiều lắm hay chỉ là tưởng tượng của tôi?",
+          "Tôi tưởng tượng hay là David đang cư xử kỳ lạ vào lúc này?"
+        ]
+      },
+      {
+        "vi": "khả năng nghĩ ra ý tưởng mới; óc sáng tạo",
+        "examples": [
+          "Đó là một công việc cần người có một chút óc sáng tạo."
+        ]
+      },
+      {
+        "vi": "khả năng hình thành hình ảnh tinh thần về người hoặc vật, hoặc có ý tưởng mới; trí tưởng tượng",
+        "examples": [
+          "Rafael có trí tưởng tượng rất phong phú."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-impatient",
+    "senses": [
+      {
+        "vi": "dễ cáu kỉnh với lỗi lầm của ai đó hoặc vì bạn phải chờ đợi; thiếu kiên nhẫn",
+        "examples": [
+          "Anh ấy là một giáo viên giỏi, nhưng hơi dễ mất kiên nhẫn với những người học chậm.",
+          "Bạn sẽ chẳng ổn nếu chăm sóc trẻ con - bạn quá thiếu kiên nhẫn!"
+        ]
+      },
+      {
+        "vi": "muốn điều gì đó xảy ra càng sớm càng tốt; nóng lòng",
+        "examples": [
+          "Anh ấy có rất nhiều ý tưởng thú vị và anh ấy nóng lòng muốn bắt đầu.",
+          "Người dân ngày càng nóng lòng muốn có sự thay đổi ở đất nước này."
+        ]
+      },
+      {
+        "vi": "không sẵn lòng chờ đợi điều gì đó xảy ra và trở nên khó chịu vì sự chậm trễ; thiếu kiên nhẫn",
+        "examples": [
+          "Đừng mất kiên nhẫn, bạn sẽ đến lượt.",
+          "Cô ấy trở nên mất kiên nhẫn với những người khác."
+        ]
+      },
+      {
+        "vi": "Impatient cũng có thể có nghĩa là nóng lòng muốn điều gì đó xảy ra; nôn nóng",
+        "examples": [
+          "Anh ấy nôn nóng muốn trở thành ông chủ mới."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-imply",
+    "senses": [
+      {
+        "vi": "truyền đạt một ý tưởng hoặc cảm xúc mà không nói trực tiếp; ám chỉ",
+        "examples": [
+          "Có phải bạn đang ám chỉ rằng tôi béo không?",
+          "Tôi không ám chỉ điều gì về việc nấu ăn của bạn, nhưng chúng ta ăn ngoài tối nay được không?",
+          "Tôi phát hiện ra một lời chỉ trích ngầm về cách ông ấy được đối xử."
+        ]
+      },
+      {
+        "vi": "được dùng để cho thấy rằng tên, lời giải thích, v.v. của điều gì đó cho bạn biết điều gì đó khác về nó; ngụ ý",
+        "examples": [
+          "Các khoản vay lãi suất thay đổi, như tên gọi ngụ ý, có lãi suất thay đổi."
+        ]
+      },
+      {
+        "vi": "bao hàm điều gì đó hoặc làm cho nó trở thành cần thiết; kéo theo",
+        "examples": [
+          "Chủ nghĩa xã hội kéo theo sự bình đẳng."
+        ]
+      },
+      {
+        "vi": "gợi ý điều gì đó mà không nói trực tiếp, hoặc bao hàm điều gì đó như một phần hoặc điều kiện cần thiết; ngụ ý, kéo theo",
+        "examples": [
+          "Ông ấy ngụ ý rằng lỗi là của tôi.",
+          "Dân chủ kéo theo bầu cử tự do."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-impose",
+    "senses": [
+      {
+        "vi": "chính thức buộc một quy tắc, thuế, hình phạt, v.v. phải được tuân theo hoặc nhận; áp đặt, đánh (thuế)",
+        "examples": [
+          "Thuế rất cao gần đây đã được đánh vào thuốc lá.",
+          "Các thẩm phán đang áp các khoản phạt ngày càng nặng cho các vi phạm lái xe nhẹ.",
+          "Hội đồng đã áp dụng lệnh cấm rượu trong các công viên của thành phố."
+        ]
+      },
+      {
+        "vi": "buộc ai đó chấp nhận điều gì đó, đặc biệt là một niềm tin hoặc cách sống; áp đặt",
+        "examples": [
+          "Tôi không muốn họ áp đặt niềm tin tôn giáo của họ lên các con tôi.",
+          "Chúng ta phải áp đặt một số trật tự vào cách văn phòng này được điều hành."
+        ]
+      },
+      {
+        "vi": "mong đợi ai đó làm điều gì đó cho bạn hoặc dành thời gian cho bạn khi họ không muốn hoặc khi không tiện cho họ; làm phiền, quấy rầy",
+        "examples": [
+          "Bạn có chắc tôi đến tối nay là ổn không? Tôi không muốn làm phiền.",
+          "Cô ấy luôn quấy rầy người khác - nhờ vả và bắt mọi người làm việc cho cô ấy."
+        ]
+      },
+      {
+        "vi": "thiết lập điều gì đó như một quy tắc phải tuân theo, hoặc buộc chấp nhận điều gì đó; áp đặt",
+        "examples": [
+          "Những người định cư thường áp đặt văn hóa của họ lên các dân tộc ở các quốc gia họ chinh phục."
+        ]
+      },
+      {
+        "vi": "gây bất tiện cho ai đó hoặc cố gắng dành thời gian với họ khi họ không muốn; quấy rầy, làm phiền",
+        "examples": [
+          "Cô ấy luôn quấy rầy người khác để được giúp đỡ.",
+          "Tôi hy vọng tôi không làm phiền khi ở lại thêm một đêm."
+        ]
+      },
+      {
+        "vi": "ban hành một luật, thuế, quy tắc hoặc hình phạt mới; áp đặt, ban hành",
+        "examples": [
+          "Họ đang kêu gọi cơ quan quản lý áp đặt lệnh cấm quảng cáo trên truyền hình nhắm vào trẻ dưới 12 tuổi.",
+          "áp dụng một khoản phạt/thuế quan/thuế"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-impress",
+    "senses": [
+      {
+        "vi": "khiến ai đó ngưỡng mộ hoặc kính trọng bạn; gây ấn tượng",
+        "examples": [
+          "Tôi nhớ khi tôi còn là một đứa trẻ, tôi rất ấn tượng với việc cô ấy có bao nhiêu đồ chơi.",
+          "Mẹ của bạn rõ ràng không ấn tượng với hành vi của chúng ta trong nhà hàng.",
+          "Anh ấy cố gắng gây ấn tượng với tôi bằng kiến thức sâu rộng về rượu vang."
+        ]
+      },
+      {
+        "vi": "khiến ai đó cảm thấy ngưỡng mộ hoặc kính trọng; gây ấn tượng",
+        "examples": [
+          "Cô ấy gây ấn tượng với chúng tôi bằng sự chân thành của mình."
+        ]
+      },
+      {
+        "vi": "Nếu bạn impress something on someone, bạn khiến họ hiểu được tầm quan trọng hoặc giá trị của nó; khắc sâu",
+        "examples": [
+          "Ông ấy luôn khắc sâu vào chúng tôi sự cần thiết phải cố gắng hết sức."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-impressed",
+    "senses": [
+      {
+        "vi": "thì quá khứ đơn và quá khứ phân từ của impress",
+        "examples": []
+      },
+      {
+        "vi": "khiến ai đó ngưỡng mộ hoặc kính trọng bạn; gây ấn tượng",
+        "examples": [
+          "Tôi nhớ khi tôi còn là một đứa trẻ, tôi rất ấn tượng với việc cô ấy có bao nhiêu đồ chơi.",
+          "Mẹ của bạn rõ ràng không ấn tượng với hành vi của chúng ta trong nhà hàng.",
+          "Anh ấy cố gắng gây ấn tượng với tôi bằng kiến thức sâu rộng về rượu vang."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-inch",
+    "senses": [
+      {
+        "vi": "một đơn vị dùng để đo chiều dài, xấp xỉ bằng 2,54 cm, đôi khi được biểu thị bằng ký hiệu ″; inch",
+        "examples": [
+          "Mười hai inch bằng một foot.",
+          "Anh ấy có một vết cắt dài một inch phía trên mắt trái.",
+          "Tuyết dày sáu inch ở một số nơi."
+        ]
+      },
+      {
+        "vi": "di chuyển rất chậm hoặc trong nhiều giai đoạn ngắn; nhích từng chút",
+        "examples": [
+          "Chúng ta đang dần tiến tới một thỏa thuận.",
+          "Tỷ lệ tội phạm đã nhích lên trong những năm gần đây.",
+          "Giá cổ phiếu nhích cao hơn trong ngày."
+        ]
+      },
+      {
+        "vi": "một đơn vị đo chiều dài bằng 1/12 foot hoặc 2,54 cm; inch",
+        "examples": []
+      },
+      {
+        "vi": "di chuyển rất chậm, hoặc theo nhiều giai đoạn ngắn; nhích",
+        "examples": [
+          "Giá cổ phiếu nhích cao hơn suốt buổi chiều.",
+          "Mike nhích từng chút chiếc tủ sách vào đúng vị trí."
+        ]
+      },
+      {
+        "vi": "một đơn vị đo bằng một phần mười hai foot hoặc 2,54 cm; inch",
+        "examples": [
+          "Mười tám inch tuyết đã làm gián đoạn việc giao hàng khắp vùng Trung Tây.",
+          "Màn hình máy tính bảng đo 9,4 inch theo đường chéo.",
+          "Tấm ốp kim loại tấm tốn kém hơn mỗi inch vuông so với nhựa gia cố."
+        ]
+      },
+      {
+        "vi": "di chuyển rất chậm hoặc theo nhiều giai đoạn ngắn; nhích",
+        "examples": [
+          "Các thùng hàng nhích từng chút dọc theo băng chuyền trên đường ra khỏi kho.",
+          "Các nhà lập pháp càng lúc càng tiến gần đến việc bịt lỗ hổng trong luật.",
+          "Cổ phiếu từ từ nhích lên trong tháng Ba."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-incident",
+    "senses": [
+      {
+        "vi": "một sự kiện khó chịu hoặc bất thường; sự cố, vụ việc",
+        "examples": [
+          "một sự cố cá biệt/nghiêm trọng/không may",
+          "Một thanh niên bị thương nghiêm trọng trong một vụ xả súng vào tối thứ Bảy."
+        ]
+      },
+      {
+        "vi": "không có gì khó chịu hoặc bất thường xảy ra; không có sự cố",
+        "examples": [
+          "Bất chấp lo ngại về bạo lực, cuộc biểu tình đã diễn ra mà không có sự cố nào."
+        ]
+      },
+      {
+        "vi": "chạm hoặc đập vào bề mặt của vật gì đó (nói về tia sáng, sóng); tới, chiếu tới",
+        "examples": [
+          "một tia/sóng tới"
+        ]
+      },
+      {
+        "vi": "một sự kiện, đặc biệt là sự kiện khó chịu hoặc bất thường; sự cố",
+        "examples": [
+          "Nhiều công ty vận chuyển không báo cáo các vụ cướp biển, vì sợ làm tăng phí bảo hiểm.",
+          "Cuộc biểu tình đã diễn ra mà không có sự cố nào."
+        ]
+      },
+      {
+        "vi": "chạm hoặc đập vào bề mặt của vật gì đó; sự tới (tia)",
+        "examples": []
+      },
+      {
+        "vi": "An incident ray or incident wave là một chùm ánh sáng hoặc năng lượng khác chiếu vào một bề mặt; tia tới, sóng tới",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-income",
+    "senses": [
+      {
+        "vi": "số tiền kiếm được từ công việc hoặc nhận được từ các khoản đầu tư; thu nhập",
+        "examples": [
+          "Thu nhập trung bình đã tăng 4,5% trong năm qua.",
+          "Cần nhiều sự hỗ trợ hơn cho những người có thu nhập thấp.",
+          "Năm nay tôi không có được nhiều thu nhập từ cổ phiếu của mình."
+        ]
+      },
+      {
+        "vi": "lợi nhuận của một công ty trong một khoảng thời gian cụ thể; thu nhập, doanh thu",
+        "examples": [
+          "Thu nhập của công ty đã cải thiện rất nhiều: lợi nhuận tăng hơn 50% năm ngoái."
+        ]
+      },
+      {
+        "vi": "số tiền kiếm được từ công việc hoặc nhận được từ các khoản đầu tư; thu nhập",
+        "examples": []
+      },
+      {
+        "vi": "số tiền kiếm được bởi một người, công ty, chính phủ, v.v. trong một khoảng thời gian cụ thể; thu nhập",
+        "examples": [
+          "Để đủ điều kiện, bạn phải có mức thu nhập 24.000 đô la trở xuống.",
+          "Sở thích của bạn có thể trở thành một cách làm việc bán thời gian để kiếm thu nhập.",
+          "Khoảng 40.000 gia đình nông dân tạo ra thu nhập từ việc trồng táo."
+        ]
+      }
+    ]
+  }
+]

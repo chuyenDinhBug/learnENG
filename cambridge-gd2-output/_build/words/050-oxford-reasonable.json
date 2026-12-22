@@ -1,0 +1,118 @@
+{
+ "id": "oxford-reasonable",
+ "lemma": "reasonable",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˈriː.zən.ə.bəl/",
+  "us": "/ˈriː.zən.ə.bəl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "based on or using good judgment and therefore fair and practical:",
+   "ipa": {
+    "uk": "ˈriː.zən.ə.bəl",
+    "us": "ˈriː.zən.ə.bəl"
+   },
+   "examples": [
+    "If you tell him what happened, I'm sure he'll understand - he's a reasonable man.",
+    "He went free because the jury decided there was a reasonable doubt about his guilt."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B1",
+   "pos": "idiom",
+   "senseEn": "acceptable:",
+   "ipa": {
+    "uk": "ˈriː.zən.ə.bəl",
+    "us": "ˈriː.zən.ə.bəl"
+   },
+   "examples": [
+    "We had a reasonable journey.",
+    "We have a strong team and a reasonable chance of winning the game."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B1",
+   "pos": "idiom",
+   "senseEn": "not too expensive:",
+   "ipa": {
+    "uk": "ˈriː.zən.ə.bəl",
+    "us": "ˈriː.zən.ə.bəl"
+   },
+   "examples": [
+    "Tomatoes are very reasonable at this time of year."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "based on or using good judgment, and therefore fair and practical:",
+   "ipa": null,
+   "examples": [
+    "Johnson was a reasonable man.",
+    "It seemed like a reasonable question/explanation."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "Reasonable also means not expensive:",
+   "ipa": null,
+   "examples": [
+    "You can still get a good house for a very reasonable price."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "Reasonable also means satisfactory or not bad:",
+   "ipa": null,
+   "examples": [
+    "He could read French with reasonable fluency."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "a reasonable price, value, or offer seems fair and not too expensive:",
+   "ipa": null,
+   "examples": [
+    "In the context of current robust economic growth, these shares look reasonable value.",
+    "a reasonable price/offer/deal"
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "sensible and fair:",
+   "ipa": null,
+   "examples": [
+    "We believe that our audits provide a reasonable basis for the opinion expressed above.",
+    "a reasonable approach/assumption/argument",
+    "it is reasonable to assume/expect/suppose, etc. According to financial experts, it is reasonable to expect rates to climb to 3% over the next year."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "a reasonable amount, rate, etc. is neither too large nor too small:",
+   "ipa": null,
+   "examples": [
+    "Most economists forecast reasonable growth in GDP next year.",
+    "Overall pricing of products should reflect the cost of producing them, along with a reasonable profit margin for the business."
+   ]
+  }
+ ]
+}

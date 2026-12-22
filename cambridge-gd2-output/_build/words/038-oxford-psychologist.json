@@ -1,0 +1,35 @@
+{
+ "id": "oxford-psychologist",
+ "lemma": "psychologist",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/saɪˈkɒl.ə.dʒɪst/",
+  "us": "/saɪˈkɑː.lə.dʒɪst/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone who studies the human mind and human emotions and behaviour, and how different situations have an effect on people:",
+   "ipa": {
+    "uk": "saɪˈkɒl.ə.dʒɪst",
+    "us": "saɪˈkɑː.lə.dʒɪst"
+   },
+   "examples": [
+    "a child psychologist",
+    "an educational psychologist",
+    "She spent 15 years as a clinical psychologist."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone who studies the mind and emotions and their relationship to behavior",
+   "ipa": null,
+   "examples": []
+  }
+ ]
+}

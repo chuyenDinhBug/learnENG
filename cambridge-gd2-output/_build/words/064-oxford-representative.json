@@ -1,0 +1,140 @@
+{
+ "id": "oxford-representative",
+ "lemma": "representative",
+ "cefr": "B2",
+ "pos": "phrasal verb",
+ "ipa": {
+  "uk": "/ˌrep.rɪˈzen.tə.tɪv/",
+  "us": "/ˌrep.rɪˈzen.t̬ə.t̬ɪv/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "someone who speaks or does something officially for another person or group of people:",
+   "ipa": {
+    "uk": "ˌrep.rɪˈzen.tə.tɪv",
+    "us": "ˌrep.rɪˈzen.t̬ə.t̬ɪv"
+   },
+   "examples": [
+    "The firm has representatives in every major city."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone who has been elected to the US House of Representatives",
+   "ipa": {
+    "uk": "ˌrep.rɪˈzen.tə.tɪv",
+    "us": "ˌrep.rɪˈzen.t̬ə.t̬ɪv"
+   },
+   "examples": []
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "typical of, or the same as, others in a larger group of people or things:",
+   "ipa": {
+    "uk": "ˌrep.rɪˈzen.tə.tɪv",
+    "us": "ˌrep.rɪˈzen.t̬ə.t̬ɪv"
+   },
+   "examples": [
+    "Are your views/opinions representative of all the workers here?",
+    "a representative sample/cross-section/selection"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "A representative system of government is one in which people vote for politicians to represent them.",
+   "ipa": {
+    "uk": "ˌrep.rɪˈzen.tə.tɪv",
+    "us": "ˌrep.rɪˈzen.t̬ə.t̬ɪv"
+   },
+   "examples": []
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a member of the US House of Representatives; a congressman or congresswoman",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person who represents another person or a group:",
+   "ipa": null,
+   "examples": [
+    "The company has representatives in most European capitals."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "A representative is also a member of a law-making group.",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "serving to describe, esp. a larger group of the same type:",
+   "ipa": null,
+   "examples": [
+    "A good political poll is based on a representative sampling of voters."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone whose job is to sell a company's products or services, especially by visiting or phoning customers:",
+   "ipa": null,
+   "examples": [
+    "We'll increase our team of representatives to help meet sales targets.",
+    "All shops are visited regularly by one of our sales representatives."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person who is chosen to speak or act for other people:",
+   "ipa": null,
+   "examples": [
+    "Staff have been invited to elect a representative to attend management meetings.",
+    "A representative of the oil company made a press statement."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "typical of a large group of people or things:",
+   "ipa": null,
+   "examples": [
+    "How representative are the views of these customers?",
+    "representative of sth These remarks are not representative of the views of management."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a small group that contains the same mixture of people or things that is found in a bigger group, so that it is able to provide useful information about the bigger group :",
+   "ipa": null,
+   "examples": [
+    "The survey was sent to a representative sample of US households."
+   ]
+  }
+ ]
+}

@@ -124,6 +124,40 @@ Biến đặt trong shell:
 | `YT_DLP_PATH` | Đường dẫn tới `yt-dlp` |
 | `CRAWL_CONCURRENCY` | Số luồng của `firecrawl:cambridge` (mặc định 6) |
 
+### Cách lấy key
+
+Giao diện các trang này có thể thay đổi theo thời gian; hạn mức miễn phí xem trên trang của từng dịch vụ.
+
+**Unsplash (`UNSPLASH_ACCESS_KEY`)**
+
+1. Đăng ký hoặc đăng nhập tại https://unsplash.com/join.
+2. Mở https://unsplash.com/oauth/applications, chọn **New Application**.
+3. Đồng ý điều khoản API, đặt tên và mô tả ứng dụng.
+4. Trong trang ứng dụng vừa tạo, mục **Keys**, sao chép **Access Key** (không cần Secret Key).
+
+Ứng dụng mới ở chế độ Demo nên giới hạn số lượt gọi mỗi giờ khá thấp, đủ cho dùng cá nhân.
+
+**OpenRouter (`VITE_OPENROUTER_API_KEY`)**
+
+1. Đăng nhập tại https://openrouter.ai.
+2. Mở https://openrouter.ai/settings/keys, chọn **Create Key**.
+3. Sao chép key ngay (dạng `sk-or-...`), key chỉ hiện một lần.
+
+App mặc định dùng model `openrouter/free`. Model miễn phí có giới hạn lượt gọi và chất lượng không ổn định.
+
+**Firecrawl (`FIRECRAWL_API_KEY`)**
+
+1. Đăng ký tại https://www.firecrawl.dev.
+2. Mở https://www.firecrawl.dev/app/api-keys, sao chép key (dạng `fc-...`).
+
+Chỉ cần khi chạy `npm run firecrawl:*`.
+
+**OpenAI (không đặt trong `.env.local`)**
+
+Muốn dùng OpenAI thay OpenRouter: tạo key tại https://platform.openai.com/api-keys (tính phí theo lượng dùng), rồi nhập trong **Cài đặt → Trợ lí AI**.
+
+Sau khi sửa `.env.local`, khởi động lại `npm run dev`. Nếu trước đó đã lưu cấu hình AI trong Cài đặt thì cấu hình đã lưu được ưu tiên hơn key trong file. Không commit hay gửi key cho người khác.
+
 ## Phạm vi của bản dev và bản build
 
 Một số tính năng chạy qua middleware của Vite dev server, nên **chỉ có khi `npm run dev`**:
@@ -204,6 +238,7 @@ src/
   repositories/    IndexedDB, sao lưu
 scripts/           Vite plugin và script crawl, làm giàu dữ liệu
 public/data/       Dữ liệu học
+cambridge-gd2-output/  Nghĩa tiếng Việt theo từng sense Cambridge (theo lô)
 tests/unit/        Unit test
 specs/             Đặc tả ứng dụng ban đầu
 docs/superpowers/  Đặc tả và kế hoạch theo tính năng

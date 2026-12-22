@@ -1,0 +1,60 @@
+{
+ "id": "oxford-reputation",
+ "lemma": "reputation",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˌrep.jəˈteɪ.ʃən/",
+  "us": "/ˌrep.jəˈteɪ.ʃən/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "the opinion that people in general have about someone or something, or how much respect or admiration someone or something receives, based on past behaviour or character:",
+   "ipa": {
+    "uk": "ˌrep.jəˈteɪ.ʃən",
+    "us": "ˌrep.jəˈteɪ.ʃən"
+   },
+   "examples": [
+    "The company has a worldwide reputation for quality.",
+    "She has the reputation of being a good doctor.",
+    "His reputation was destroyed when he was caught stealing some money."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the general opinion that people have about someone or something:",
+   "ipa": null,
+   "examples": [
+    "a good/bad reputation",
+    "His work in Congress won him a reputation as reliable and industrious."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the opinion that people have of someone or something, based on past behaviour or character:",
+   "ipa": null,
+   "examples": [
+    "The bank's professional reputation was badly damaged by the affair.",
+    "have a good/bad reputation He had a very good reputation in the industry.",
+    "have a reputation as sth She has a reputation as a tough negotiator."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to know someone or something because of what people say about them, rather than by having direct experience of them:",
+   "ipa": null,
+   "examples": [
+    "He knew Hindman by reputation before interviewing him for the post."
+   ]
+  }
+ ]
+}

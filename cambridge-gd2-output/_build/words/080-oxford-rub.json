@@ -1,0 +1,75 @@
+{
+ "id": "oxford-rub",
+ "lemma": "rub",
+ "cefr": "B2",
+ "pos": "phrasal verb",
+ "ipa": {
+  "uk": "/rʌb/",
+  "us": "/rʌb/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "to press or be pressed against something with a circular or up-and-down repeated movement:",
+   "ipa": {
+    "uk": "rʌb",
+    "us": "rʌb"
+   },
+   "examples": [
+    "She yawned and rubbed her eyes sleepily.",
+    "rub at He rubbed at the stain on his trousers and made it worse.",
+    "rub something into something We rubbed some polish into the surface of the wood."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the act of rubbing something:",
+   "ipa": {
+    "uk": "rʌb",
+    "us": "rʌb"
+   },
+   "examples": [
+    "give something a rub He gave her hair a good rub to dry it."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a mixture of spices that is rubbed into meat or other foods before they are cooked to give them more flavour:",
+   "ipa": {
+    "uk": "rʌb",
+    "us": "rʌb"
+   },
+   "examples": [
+    "Smear the rub over both sides of the chicken breast.",
+    "Try this spicy rub on chicken, pork, or fish."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to press or be pressed against something with a repeated circular, side to side, or up and down movement:",
+   "ipa": null,
+   "examples": [
+    "[ T ] I rubbed the place where I bumped my head.",
+    "[ T ] If you rub linseed oil into the wood, it will protect it."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "The rub is something that prevents success:",
+   "ipa": null,
+   "examples": [
+    "She got good reviews for her original cooking, but the rub was that people wanted very traditional dishes."
+   ]
+  }
+ ]
+}

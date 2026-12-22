@@ -1,0 +1,86 @@
+{
+ "id": "oxford-presence",
+ "lemma": "presence",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˈprez.əns/",
+  "us": "/ˈprez.əns/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "the fact that someone or something is in a place:",
+   "ipa": {
+    "uk": "ˈprez.əns",
+    "us": "ˈprez.əns"
+   },
+   "examples": [
+    "presence of She was overawed by the presence of so many people.",
+    "The presence of pollen in the atmosphere causes hay fever in some people.",
+    "in someone’s presence He's usually quite polite in my presence."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C2",
+   "pos": "idiom",
+   "senseEn": "a feeling that someone is still in a place although they are not there or are dead:",
+   "ipa": {
+    "uk": "ˈprez.əns",
+    "us": "ˈprez.əns"
+   },
+   "examples": [
+    "His daughter's presence seemed to fill her empty bedroom."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C2",
+   "pos": "idiom",
+   "senseEn": "a group of police or soldiers who are watching or controlling a situation:",
+   "ipa": {
+    "uk": "ˈprez.əns",
+    "us": "ˈprez.əns"
+   },
+   "examples": [
+    "The United Nations has maintained a presence in the region for some time.",
+    "There was a strong police presence at the demonstration."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "C2",
+   "pos": "idiom",
+   "senseEn": "a quality that makes people notice or admire you, even when you are not speaking:",
+   "ipa": {
+    "uk": "ˈprez.əns",
+    "us": "ˈprez.əns"
+   },
+   "examples": [
+    "stage presence",
+    "brooding presence He stood there in the corner of the room, a dark, brooding (= worrying) presence."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "Presence is also a person’s ability to make his or her character known to others:",
+   "ipa": null,
+   "examples": [
+    "[ U ] He writes better, he reports better, and his presence on camera is better."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "If a country or organization has a presence somewhere, some of its members are there.",
+   "ipa": null,
+   "examples": []
+  }
+ ]
+}

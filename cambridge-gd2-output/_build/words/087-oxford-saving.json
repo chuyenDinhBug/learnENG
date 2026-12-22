@@ -1,0 +1,109 @@
+{
+ "id": "oxford-saving",
+ "lemma": "saving",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈseɪ.vɪŋ/",
+  "us": "/ˈseɪ.vɪŋ/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the money that you keep in an account in a bank or similar financial organization:",
+   "ipa": {
+    "uk": "ˈseɪ.vɪŋ",
+    "us": "ˈseɪ.vɪŋ"
+   },
+   "examples": [
+    "He spent all his savings on an expensive car."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C1",
+   "pos": "noun",
+   "senseEn": "an amount of money that you do not need to spend:",
+   "ipa": {
+    "uk": "ˈseɪ.vɪŋ",
+    "us": "ˈseɪ.vɪŋ"
+   },
+   "examples": [
+    "You can make huge savings (= save a lot of money) by buying food in bulk."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "making it possible to use less of the stated thing:",
+   "ipa": {
+    "uk": "-seɪ.vɪŋ",
+    "us": "-seɪ.vɪŋ"
+   },
+   "examples": [
+    "a time-saving recipe",
+    "a money-saving offer",
+    "a labour-saving device"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an amount of something that you do not use or spend:",
+   "ipa": null,
+   "examples": [
+    "Their intention is to keep costs down and this saving can be passed on to customers.",
+    "a saving/savings on sth The company claims to be able to deliver savings on cars of as much as 50%.",
+    "make a saving/make savings Young drivers can make considerable savings on their car insurance by taking a few simple steps."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "money that you keep, usually in a bank account, instead of spending it:",
+   "ipa": null,
+   "examples": [
+    "Savers should ask branches if they could make more money by moving their savings into newer accounts."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the activity of keeping money so that you can use it in the future:",
+   "ipa": null,
+   "examples": [
+    "We try to teach children the importance of regular saving.",
+    "The current voluntary system is unlikely to deliver a solution to the problem of inadequate pension saving."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a situation in which total income is greater than money spent:",
+   "ipa": null,
+   "examples": [
+    "domestic/household saving The resulting decline in economic growth should of course be blamed on the low rate of domestic saving and not on the falling dollar.",
+    "National saving would be unaffected by the reform."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "suffix",
+   "senseEn": "used to describe something that allows you to use less of a particular thing:",
+   "ipa": null,
+   "examples": [
+    "The card comes complete with two money-saving offers.",
+    "energy-saving features/materials/technologies",
+    "a time-saving device"
+   ]
+  }
+ ]
+}

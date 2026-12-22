@@ -1,0 +1,38 @@
+{
+ "id": "oxford-overall",
+ "lemma": "overall",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˌəʊ.vəˈrɔːl/",
+  "us": "/ˌoʊ.vɚˈɑːl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "in general rather than in particular, or including all the people or things in a particular group or situation:",
+   "ipa": {
+    "uk": "ˌəʊ.vəˈrɔːl",
+    "us": "ˌoʊ.vɚˈɑːl"
+   },
+   "examples": [
+    "The overall situation is good, despite a few minor problems.",
+    "Overall, it has been a good year.",
+    "The overall winner, after ten games, will receive $250,000."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "in general rather than in particular, or including all the people or things in a particular group or situation:",
+   "ipa": null,
+   "examples": [
+    "The overall situation is good.",
+    "The second act was a little long, but overall it was a good performance."
+   ]
+  }
+ ]
+}

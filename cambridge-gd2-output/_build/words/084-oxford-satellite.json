@@ -1,0 +1,97 @@
+{
+ "id": "oxford-satellite",
+ "lemma": "satellite",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈsæt.əl.aɪt/",
+  "us": "/ˈsæt̬.əl.aɪt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a device sent up into space to travel around the earth, used for collecting information or communicating by radio, television, etc.:",
+   "ipa": {
+    "uk": "ˈsæt.əl.aɪt",
+    "us": "ˈsæt̬.əl.aɪt"
+   },
+   "examples": [
+    "by satellite The World Cup was transmitted around the world by satellite.",
+    "spy satellite",
+    "weather satellite"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a natural object moving around a larger object in space:",
+   "ipa": {
+    "uk": "ˈsæt.əl.aɪt",
+    "us": "ˈsæt̬.əl.aɪt"
+   },
+   "examples": [
+    "The moon is Earth's satellite."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a country controlled by or depending on a more powerful country",
+   "ipa": {
+    "uk": "ˈsæt.əl.aɪt",
+    "us": "ˈsæt̬.əl.aɪt"
+   },
+   "examples": []
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a natural object moving around a larger object in space, or an artificial object sent up into space to travel around the earth:",
+   "ipa": null,
+   "examples": [
+    "a spy/weather satellite",
+    "The moon is a satellite of the earth."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a piece of equipment that is sent up into space to travel round the Earth, used for collecting information or communicating by radio, television, etc.:",
+   "ipa": null,
+   "examples": [
+    "The cost of launching a satellite into orbit is vast.",
+    "by satellite He will address the Trade Convention by satellite on Friday.",
+    "satellite radio/phone/communications"
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "→  satellite television :",
+   "ipa": null,
+   "examples": [
+    "on satellite The match will only be shown on satellite.",
+    "Their satellite and cable division sells programme sponsorship.",
+    "a satellite broadcaster/provider/company"
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an organization or place that is controlled by or depends on a bigger or more powerful place:",
+   "ipa": null,
+   "examples": [
+    "a satellite of sth The company is an overseas satellite of South Africa's Anglo American Corporation.",
+    "a satellite state/city"
+   ]
+  }
+ ]
+}

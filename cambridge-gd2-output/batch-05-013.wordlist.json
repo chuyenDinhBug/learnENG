@@ -1,0 +1,1610 @@
+[
+  {
+    "id": "oxford-wherever",
+    "lemma": "wherever",
+    "cefr": "B2",
+    "pos": "adverb",
+    "ipa": {
+      "uk": "/weəˈrev.ər/",
+      "us": "/werˈev.ɚ/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B1",
+        "pos": "adverb",
+        "senseEn": "to or in any or every place:",
+        "ipa": {
+          "uk": "weəˈrev.ər",
+          "us": "werˈev.ɚ"
+        },
+        "examples": [
+          "We can go wherever you like.",
+          "Wherever I go I always seem to bump into him.",
+          "All across Europe, wherever you look, marriage is in decline and divorce rates are soaring."
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "adverb",
+        "senseEn": "in every case:",
+        "ipa": {
+          "uk": "weəˈrev.ər",
+          "us": "werˈev.ɚ"
+        },
+        "examples": [
+          "Wherever possible I use honey instead of sugar."
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "adverb",
+        "senseEn": "used instead of \"where\" to add emphasis to a phrase, usually expressing surprise:",
+        "ipa": {
+          "uk": "weəˈrev.ər",
+          "us": "werˈev.ɚ"
+        },
+        "examples": [
+          "Wherever did you find that hat!",
+          "Wherever did you get that idea!",
+          "Wherever does he get the money from to go on all these exotic journeys?"
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "pos": "conjunction",
+        "senseEn": "to or in any or every place:",
+        "ipa": null,
+        "examples": [
+          "We can go wherever you like."
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "pos": "conjunction",
+        "senseEn": "Wherever can also mean in all types of situations:",
+        "ipa": null,
+        "examples": [
+          "We try to save money wherever possible, for instance by using coupons when we buy groceries."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-whisper",
+    "lemma": "whisper",
+    "cefr": "B2",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈwɪs.pər/",
+      "us": "/ˈwɪs.pɚ/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to speak very quietly, using the breath but not the voice, so that only the person close to you can hear you:",
+        "ipa": {
+          "uk": "ˈwɪs.pər",
+          "us": "ˈwɪs.pɚ"
+        },
+        "examples": [
+          "She leaned over and whispered something in his ear.",
+          "What are you two girls whispering about?",
+          "[ + speech ] \"Where are the toilets?\" she whispered."
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to suggest privately that something might be true:",
+        "ipa": {
+          "uk": "ˈwɪs.pər",
+          "us": "ˈwɪs.pɚ"
+        },
+        "examples": [
+          "People are whispering that she's going to retire next year."
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a way of speaking very quietly, using the breath but not the voice, so that only the person close to you can hear you:",
+        "ipa": {
+          "uk": "ˈwɪs.pər",
+          "us": "ˈwɪs.pɚ"
+        },
+        "examples": [
+          "I heard whispers outside my room.",
+          "She said it in a whisper so I presumed it wasn't common knowledge. \"You see,\" she said, lowering her voice to a whisper, \"he hasn't been well recently.\""
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a soft, low noise:",
+        "ipa": {
+          "uk": "ˈwɪs.pər",
+          "us": "ˈwɪs.pɚ"
+        },
+        "examples": [
+          "The silence was broken only by the whisper of the leaves in the gentle breeze."
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a suggestion or piece of information that you hear privately from someone:",
+        "ipa": {
+          "uk": "ˈwɪs.pər",
+          "us": "ˈwɪs.pɚ"
+        },
+        "examples": [
+          "I've heard a whisper that they're heading for divorce."
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to say something very quietly, using the breath but not the voice:",
+        "ipa": null,
+        "examples": [
+          "[ I ] What are you girls whispering about?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-whom",
+    "lemma": "whom",
+    "cefr": "B2",
+    "pos": "pronoun",
+    "ipa": {
+      "uk": "/huːm/",
+      "us": "/huːm/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "pos": "pronoun",
+        "senseEn": "used instead of \"who\" as the object of a verb or preposition:",
+        "ipa": {
+          "uk": "huːm",
+          "us": "huːm"
+        },
+        "examples": [
+          "I met a man with whom I used to work.",
+          "He took out a photo of his son, whom he adores.",
+          "There were 500 passengers, of whom 121 drowned."
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "pronoun",
+        "senseEn": "used as the object of a verb or after a preposition when referring to a particular person or when adding information about a person just mentioned:",
+        "ipa": null,
+        "examples": [
+          "The Kenyans have three runners in the race, any of whom could win.",
+          "He took out a photo of his son, whom he adores."
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "pronoun",
+        "senseEn": "used esp. in questions as the object of a verb or after a preposition, when asking which person or people, or when asking what someone’s name is:",
+        "ipa": null,
+        "examples": [
+          "Of whom can it truly be said that they have never been dishonest?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-widely",
+    "lemma": "widely",
+    "cefr": "B2",
+    "pos": "idiom",
+    "ipa": {
+      "uk": "/ˈwaɪd.li/",
+      "us": "/ˈwaɪd.li/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "pos": "idiom",
+        "senseEn": "including a lot of different places, people, subjects, etc.:",
+        "ipa": {
+          "uk": "ˈwaɪd.li",
+          "us": "ˈwaɪd.li"
+        },
+        "examples": [
+          "They have both travelled widely.",
+          "His plays are still widely performed in the USA.",
+          "French used to be widely spoken in Cambodia."
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "adverb",
+        "senseEn": "to be very different:",
+        "ipa": {
+          "uk": "ˈwaɪd.li",
+          "us": "ˈwaɪd.li"
+        },
+        "examples": [
+          "Prices vary widely from shop to shop."
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "adverb",
+        "senseEn": "by many:",
+        "ipa": null,
+        "examples": [
+          "French was widely spoken there."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wildlife",
+    "lemma": "wildlife",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈwaɪld.laɪf/",
+      "us": "/ˈwaɪld.laɪf/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B1",
+        "pos": "noun",
+        "senseEn": "animals and plants that grow independently of people, usually in natural conditions:",
+        "ipa": {
+          "uk": "ˈwaɪld.laɪf",
+          "us": "ˈwaɪld.laɪf"
+        },
+        "examples": [
+          "a documentary on Peruvian wildlife",
+          "wildlife groups/conservation"
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "animals that live independently of people, in natural conditions:",
+        "ipa": null,
+        "examples": [
+          "Wildlife in the area includes deer, bears, and raccoons."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-willing",
+    "lemma": "willing",
+    "cefr": "B2",
+    "pos": "adjective",
+    "ipa": {
+      "uk": "/ˈwɪl.ɪŋ/",
+      "us": "/ˈwɪl.ɪŋ/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B1",
+        "pos": "adjective",
+        "senseEn": "to be happy to do something if it is needed:",
+        "ipa": {
+          "uk": "ˈwɪl.ɪŋ",
+          "us": "ˈwɪl.ɪŋ"
+        },
+        "examples": [
+          "If you're willing to fly at night, you can get a much cheaper ticket."
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "idiom",
+        "senseEn": "A willing person does their work energetically and enthusiastically:",
+        "ipa": {
+          "uk": "ˈwɪl.ɪŋ",
+          "us": "ˈwɪl.ɪŋ"
+        },
+        "examples": [
+          "a willing helper"
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "adjective",
+        "senseEn": "not opposed to doing something; ready or eager to do something:",
+        "ipa": null,
+        "examples": [
+          "If you’re willing to fly on Thursday you can get a cheaper ticket."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wind-2948",
+    "lemma": "wind",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/wɪnd/",
+      "us": "/wɪnd/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "A1",
+        "pos": "noun",
+        "senseEn": "a current of air moving approximately horizontally, especially one strong enough to be felt:",
+        "ipa": {
+          "uk": "wɪnd",
+          "us": "wɪnd"
+        },
+        "examples": [
+          "There isn't enough wind to fly a kite.",
+          "The forecast warned of winds of up to 60 miles an hour today.",
+          "There was a light wind blowing."
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "breath or the ability to breathe:",
+        "ipa": {
+          "uk": "wɪnd",
+          "us": "wɪnd"
+        },
+        "examples": [
+          "knock the wind out of The blow to my stomach knocked the wind out of me."
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "words that do not mean anything and false statements:",
+        "ipa": {
+          "uk": "wɪnd",
+          "us": "wɪnd"
+        },
+        "examples": [
+          "I rarely bother to listen to politicians' speeches - it's all just wind."
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "gas in the bowels or in a baby's stomach, especially when this makes you feel uncomfortable or makes noises:",
+        "ipa": {
+          "uk": "wɪnd",
+          "us": "wɪnd"
+        },
+        "examples": [
+          "I like garlic but it gives me terrible wind."
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "the group of woodwind instruments (= ones played by blowing into a hole near one end)and their players in an orchestra:",
+        "ipa": {
+          "uk": "wɪnd",
+          "us": "wɪnd"
+        },
+        "examples": [
+          "I thought the wind section was especially impressive."
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to make it difficult or temporarily impossible for someone to breathe, usually by hitting them in the stomach",
+        "ipa": {
+          "uk": "wɪnd",
+          "us": "wɪnd"
+        },
+        "examples": []
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to rub or very gently hit a baby on the back to allow air to come up from the stomach",
+        "ipa": {
+          "uk": "wɪnd",
+          "us": "wɪnd"
+        },
+        "examples": []
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to turn or cause something to turn:",
+        "ipa": {
+          "uk": "waɪnd",
+          "us": "waɪnd"
+        },
+        "examples": [
+          "She wound the handle but nothing happened.",
+          "wind something down/up Once she was in the car, she wound the window down/up (= caused it to open/close by turning a handle).",
+          "wind back That noise you can hear is the tape winding back."
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "If you wind (up) a clock or watch, you cause it to work by turning a key, handle, or other device.",
+        "ipa": {
+          "uk": "waɪnd",
+          "us": "waɪnd"
+        },
+        "examples": []
+      },
+      {
+        "id": 10,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "If a road, path, or river winds, it follows a route that turns repeatedly in different directions:",
+        "ipa": {
+          "uk": "waɪnd",
+          "us": "waɪnd"
+        },
+        "examples": [
+          "The river winds through the valley."
+        ]
+      },
+      {
+        "id": 11,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to wrap something around an object several times or twist it repeatedly around itself:",
+        "ipa": {
+          "uk": "waɪnd",
+          "us": "waɪnd"
+        },
+        "examples": [
+          "wind something around something She wound a scarf around her neck.",
+          "wind something into something He wound the string into a ball.",
+          "wind something round something UK He wound a small bandage round her finger."
+        ]
+      },
+      {
+        "id": 12,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "the movement of air outside, esp. when strong enough to be felt:",
+        "ipa": null,
+        "examples": [
+          "[ U ] The wind is so strong that it’s hard to keep an umbrella up.",
+          "[ C ] We expect light winds from the west today."
+        ]
+      },
+      {
+        "id": 13,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to twist something around something else or turn something in a circle:",
+        "ipa": null,
+        "examples": [
+          "[ T ] She wound the string around the spool."
+        ]
+      },
+      {
+        "id": 14,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "To wind a mechanical device is to cause it to work by turning a key or handle.",
+        "ipa": null,
+        "examples": []
+      },
+      {
+        "id": 15,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "(of a road, path, or river) to follow a route that turns repeatedly in different directions:",
+        "ipa": null,
+        "examples": [
+          "The river winds through the valley."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wire",
+    "lemma": "wire",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/waɪər/",
+      "us": "/waɪr/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a piece of thin metal thread that can be bent, used for fastening things and for making particular types of objects that are strong but can bend:",
+        "ipa": {
+          "uk": "waɪər",
+          "us": "waɪr"
+        },
+        "examples": [
+          "a wire fence"
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "(a piece of) thin metal thread with a layer of plastic around it, used for carrying electric current:",
+        "ipa": {
+          "uk": "waɪər",
+          "us": "waɪr"
+        },
+        "examples": [
+          "Someone had cut the phone wires.",
+          "Don't touch those wires whatever you do."
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a secret recording device hidden worn by a person, especially one that is hidden in their clothes:",
+        "ipa": {
+          "uk": "waɪər",
+          "us": "waɪr"
+        },
+        "examples": [
+          "The undercover police officer was wearing a wire during the meeting."
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "the wire fence around a prison or prison camp:",
+        "ipa": {
+          "uk": "waɪər",
+          "us": "waɪr"
+        },
+        "examples": [
+          "behind the wire During the war he spent three years behind the wire (= in prison)."
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a thin piece of string that the winner runs through and breaks at the end of a race:",
+        "ipa": {
+          "uk": "waɪər",
+          "us": "waɪr"
+        },
+        "examples": [
+          "The horses raced around the track in a frenzy to reach the wire first.",
+          "He lost at the wire to Lloyd."
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a telegram",
+        "ipa": {
+          "uk": "waɪər",
+          "us": "waɪr"
+        },
+        "examples": []
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to fasten two things together using wire:",
+        "ipa": {
+          "uk": "waɪər",
+          "us": "waɪr"
+        },
+        "examples": [
+          "wire something together She had her jaws wired together so that she wouldn't be able to eat."
+        ]
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to connect a piece of electrical equipment with wires so that it will work:",
+        "ipa": {
+          "uk": "waɪər",
+          "us": "waɪr"
+        },
+        "examples": [
+          "The stereo wasn't working because it hadn't been wired up correctly.",
+          "Nearly one home in ten across the country is wired up to receive TV via cable."
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to send money using an electrical communication system:",
+        "ipa": {
+          "uk": "waɪər",
+          "us": "waɪr"
+        },
+        "examples": [
+          "wire something to something The insurance company wired millions of dollars to its accounts to cover the payments.",
+          "[ + two objects ] Luckily my father wired me two hundred bucks."
+        ]
+      },
+      {
+        "id": 10,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "in the past, to send someone a telegram:",
+        "ipa": {
+          "uk": "waɪər",
+          "us": "waɪr"
+        },
+        "examples": [
+          "Janet wired me to say she'd be here a day later than planned."
+        ]
+      },
+      {
+        "id": 11,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "thin metal that can be bent, used in a stiff form in fences and in a form more easily shaped for fastening things or for carrying electric currents:",
+        "ipa": null,
+        "examples": [
+          "[ C ] telephone wires",
+          "[ U ] There was a six-foot high wire fence around the playground."
+        ]
+      },
+      {
+        "id": 12,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to send a message or money by telegraph:",
+        "ipa": null,
+        "examples": [
+          "My father wired me $300."
+        ]
+      },
+      {
+        "id": 13,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to connect or fasten by wire:",
+        "ipa": null,
+        "examples": [
+          "Our building is wired for cable TV."
+        ]
+      },
+      {
+        "id": 14,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "A person or place that is wired is secretly equipped with an electric device that records sounds such as conversations:",
+        "ipa": null,
+        "examples": [
+          "Wired by the FBI, he began recording meetings with Chicago officials."
+        ]
+      },
+      {
+        "id": 15,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a piece of long thin metal that can be bent or used to hold things together:",
+        "ipa": null,
+        "examples": [
+          "Thin strands of copper wire are wrapped around the connection and soldered."
+        ]
+      },
+      {
+        "id": 16,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a piece of long thin metal that can carry signals or electricity:",
+        "ipa": null,
+        "examples": [
+          "electrical/telephone wire",
+          "The wires had been cut, leaving the building in darkness."
+        ]
+      },
+      {
+        "id": 17,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "an electronic system for sending money from one bank account to another:",
+        "ipa": null,
+        "examples": [
+          "by wire Amounts over $1,000 can be transferred to your bank account by wire or by check."
+        ]
+      },
+      {
+        "id": 18,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a piece of electronic equipment that someone wears so that other people can secretly listen to their conversation, especially when trying to trick someone:",
+        "ipa": null,
+        "examples": [
+          "He agreed to wear a wire to the meeting as part of the FBI investigation."
+        ]
+      },
+      {
+        "id": 19,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "if something is down to the wire, it is not clear or decided until the last possible moment:",
+        "ipa": null,
+        "examples": [
+          "go/come down to the wire It was likely the leadership contest would go down to the wire.",
+          "Contract negotiations with two unions that represent more than 100,000 employees are expected to go right down to the wire."
+        ]
+      },
+      {
+        "id": 20,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "if people get their wires crossed, they have a different understanding of the same situation:",
+        "ipa": null,
+        "examples": [
+          "We must have got our wires crossed, because I thought the meeting was next week."
+        ]
+      },
+      {
+        "id": 21,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "to send money from one bank account to another using an electronic system:",
+        "ipa": null,
+        "examples": [
+          "The insurance company wired the payment directly to our account."
+        ]
+      },
+      {
+        "id": 22,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "in the past, to send someone a telegram (= message sent over electrical wires and printed out)",
+        "ipa": null,
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-wise",
+    "lemma": "wise",
+    "cefr": "B2",
+    "pos": "idiom",
+    "ipa": {
+      "uk": "/waɪz/",
+      "us": "/waɪz/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "pos": "idiom",
+        "senseEn": "having or showing the ability to make good judgments, based on a deep understanding and experience of life:",
+        "ipa": {
+          "uk": "waɪz",
+          "us": "waɪz"
+        },
+        "examples": [
+          "I think you made a wise choice.",
+          "\"I never drink more than three glasses of wine.\" \"How wise.\"",
+          "Looking at the weather, I think we made a wise decision not to go to the coast this weekend."
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "adjective",
+        "senseEn": "understanding a dishonest situation or way of doing something:",
+        "ipa": {
+          "uk": "waɪz",
+          "us": "waɪz"
+        },
+        "examples": [
+          "get wise to something People are getting wise to the tricks politicians use in campaign advertisements."
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "suffix",
+        "senseEn": "in this way or in this direction:",
+        "ipa": {
+          "uk": "-waɪz",
+          "us": "-waɪz"
+        },
+        "examples": [
+          "clockwise",
+          "lengthwise"
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "pos": "suffix",
+        "senseEn": "relating to a particular thing:",
+        "ipa": {
+          "uk": "-waɪz",
+          "us": "-waɪz"
+        },
+        "examples": [
+          "What shall we do food-wise - do you fancy going out to eat?",
+          "Money-wise, of course, I'm much better off than I used to be.",
+          "What do we need to take with us clothes-wise?"
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "pos": "adjective",
+        "senseEn": "having or showing good judgment, or the ability to make good judgments, based on what you have learned from your experience:",
+        "ipa": null,
+        "examples": [
+          "a wise man/woman",
+          "[ + to infinitive ] They decided that it was wiser to wait until they were making a little more money before buying a house."
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "pos": "suffix",
+        "senseEn": "relating to:",
+        "ipa": null,
+        "examples": [
+          "Moneywise, of course, I’m much better off than I used to be."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-witness",
+    "lemma": "witness",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈwɪt.nəs/",
+      "us": "/ˈwɪt.nəs/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a person who sees an event happening, especially a crime or an accident:",
+        "ipa": {
+          "uk": "ˈwɪt.nəs",
+          "us": "ˈwɪt.nəs"
+        },
+        "examples": [
+          "according to a witness According to witnesses, the robbery was carried out by two teenage boys.",
+          "witness to Police are appealing for witnesses to the accident to come forward."
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "to see something happen:",
+        "ipa": {
+          "uk": "ˈwɪt.nəs",
+          "us": "ˈwɪt.nəs"
+        },
+        "examples": [
+          "She was witness to the tragic event."
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "someone who is asked to be present at a particular event and sign their name in order to prove that things have been done correctly:",
+        "ipa": {
+          "uk": "ˈwɪt.nəs",
+          "us": "ˈwɪt.nəs"
+        },
+        "examples": [
+          "He signed the treaty in the presence of two witnesses.",
+          "They were married a year after they first met, with two friends acting as witnesses."
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a person in a law court who says what they know about a legal case or a particular person:",
+        "ipa": {
+          "uk": "ˈwɪt.nəs",
+          "us": "ˈwɪt.nəs"
+        },
+        "examples": [
+          "Ten witnesses are expected to testify at the trial today.",
+          "key witness for The key witness for the prosecution was offered police protection after she received death threats."
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to see something happen, especially an accident or crime:",
+        "ipa": {
+          "uk": "ˈwɪt.nəs",
+          "us": "ˈwɪt.nəs"
+        },
+        "examples": [
+          "Did anyone witness the attack?",
+          "They were staying in the capital at the time of the riots and witnessed several street battles.",
+          "[ + -ing verb ] He arrived home just in time to witness his brother being taken away by the police."
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to be present at an event and to sign your name as proof that it happened or that it was done correctly:",
+        "ipa": {
+          "uk": "ˈwɪt.nəs",
+          "us": "ˈwɪt.nəs"
+        },
+        "examples": [
+          "Her will was witnessed by two colleagues."
+        ]
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "When a place or period witnesses a particular event, the event happens in that place or during that period:",
+        "ipa": {
+          "uk": "ˈwɪt.nəs",
+          "us": "ˈwɪt.nəs"
+        },
+        "examples": [
+          "This university has witnessed quite a few changes over the years.",
+          "Those years witnessed momentous changes throughout Europe."
+        ]
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to show or give proof of something:",
+        "ipa": {
+          "uk": "ˈwɪt.nəs",
+          "us": "ˈwɪt.nəs"
+        },
+        "examples": [
+          "as witnessed by This year's charity ball was the most successful one ever, as witnessed by the number of tickets sold.",
+          "The programme aroused strong feelings - witness the number of letters received."
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a person who sees an event happening, esp. a crime or an accident:",
+        "ipa": null,
+        "examples": [
+          "[ C ] According to witnesses, the car used in the robbery was a green van with Pennsylvania license plates."
+        ]
+      },
+      {
+        "id": 10,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "Someone who is witness to something sees it:",
+        "ipa": null,
+        "examples": [
+          "[ U ] She was witness to the tragic event."
+        ]
+      },
+      {
+        "id": 11,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "If you are a witness, you are asked to be present at a particular event and to sign (= write your name on) a document in order to prove that things have been done correctly:",
+        "ipa": null,
+        "examples": [
+          "[ C ] The will has to be signed by two witnesses."
+        ]
+      },
+      {
+        "id": 12,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a person in a law court who promises to tell the truth and answers questions about something that was seen or is known:",
+        "ipa": null,
+        "examples": [
+          "defense/prosecution witnesses",
+          "Five witnesses are expected to testify at the trial today."
+        ]
+      },
+      {
+        "id": 13,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to see something happen:",
+        "ipa": null,
+        "examples": [
+          "We were there at the time and witnessed the accident.",
+          "The university has witnessed (= experienced) quite a few changes over the years."
+        ]
+      },
+      {
+        "id": 14,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "Witness also means to show or give proof of something:",
+        "ipa": null,
+        "examples": [
+          "The program aroused strong feelings, as witnessed by the number of letters the station received.",
+          "Rock music is becoming a health problem – witness the loss of hearing (= for proof, look at the loss of hearing) in some of our youth."
+        ]
+      },
+      {
+        "id": 15,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "If you are asked to witness an event, you are asked to be present at it and sign your name to prove that things have been done correctly.",
+        "ipa": null,
+        "examples": []
+      },
+      {
+        "id": 16,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "someone who gives information in a court of law about a particular person or event, usually when there has been a crime or an accident:",
+        "ipa": null,
+        "examples": [
+          "witness for the defence/prosecution The key witness for the prosecution was given police protection.",
+          "act as/appear as/be called as a witness Doctors confirmed that he was not fit to be called as a witness in the trial.",
+          "The police are appealing for witnesses."
+        ]
+      },
+      {
+        "id": 17,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "someone who signs an official document to prove that an event has happened or that someone is who they say they are:",
+        "ipa": null,
+        "examples": [
+          "He signed the treaty in the presence of six witnesses."
+        ]
+      },
+      {
+        "id": 18,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "to see something happen, especially an accident or a crime:",
+        "ipa": null,
+        "examples": [
+          "The police want to hear from anyone who witnessed the incident.",
+          "witness an attack/crime"
+        ]
+      },
+      {
+        "id": 19,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "to sign your name on an official document to prove that an event has happened or that someone is who they say they are:",
+        "ipa": null,
+        "examples": [
+          "witness an agreement/contract/signature She asked a colleague to witness the contract."
+        ]
+      },
+      {
+        "id": 20,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "to experience something happening:",
+        "ipa": null,
+        "examples": [
+          "India witnessed significant jumps in its growth rates as it opened up its economy to international trade."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wound",
+    "lemma": "wound",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/wuːnd/",
+      "us": "/wuːnd/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a damaged area of the body, such as a cut or hole in the skin or flesh made by a weapon:",
+        "ipa": {
+          "uk": "wuːnd",
+          "us": "wuːnd"
+        },
+        "examples": [
+          "a gunshot wound",
+          "a chest/leg wound",
+          "a flesh wound (= one that is not deep)"
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a problem or great unhappiness:",
+        "ipa": {
+          "uk": "wuːnd",
+          "us": "wuːnd"
+        },
+        "examples": [
+          "She refuses to talk about the incident, saying it would only reopen old wounds (= make her remember unhappy past experiences)."
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to damage an area of the body, especially by making a cut or hole in the skin:",
+        "ipa": {
+          "uk": "wuːnd",
+          "us": "wuːnd"
+        },
+        "examples": [
+          "Flying glass wounded her in the face and neck.",
+          "The police chief was badly wounded in the explosion."
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to make someone feel upset:",
+        "ipa": {
+          "uk": "wuːnd",
+          "us": "wuːnd"
+        },
+        "examples": [
+          "He was deeply wounded by her fierce criticism."
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "past simple and past participle of wind",
+        "ipa": {
+          "uk": "waʊnd",
+          "us": "waʊnd"
+        },
+        "examples": []
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "pos": "",
+        "senseEn": "past simple and past participle of wind",
+        "ipa": null,
+        "examples": []
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a hurt or injury to the body, such as a cut or tear in the skin or flesh:",
+        "ipa": null,
+        "examples": [
+          "a puncture wound",
+          "He had a deep wound in his arm and had lost a lot of blood."
+        ]
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to hurt the feelings of someone; upset:",
+        "ipa": null,
+        "examples": [
+          "He totally ignored her, and she was deeply wounded."
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to hurt or injure the body, as with a cut or tear in the skin or flesh:",
+        "ipa": null,
+        "examples": [
+          "Several people were wounded by falling rocks."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wrap",
+    "lemma": "wrap",
+    "cefr": "B2",
+    "pos": "phrasal verb",
+    "ipa": {
+      "uk": "/ræp/",
+      "us": "/ræp/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B1",
+        "pos": "phrasal verb",
+        "senseEn": "to cover or surround something with paper, cloth, or other material:",
+        "ipa": {
+          "uk": "ræp",
+          "us": "ræp"
+        },
+        "examples": [
+          "She wrapped the present and tied it with ribbon.",
+          "wrap something in something Wrap the chicken in foil and cook it for two hours."
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "phrasal verb",
+        "senseEn": "to cover someone with a piece of material in order to protect them:",
+        "ipa": {
+          "uk": "ræp",
+          "us": "ræp"
+        },
+        "examples": [
+          "wrap something in something She wrapped the baby in a blanket.",
+          "wrap something around something He wrapped a towel around his shoulders."
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a sandwich made with one piece of very thin bread that is folded around a filling",
+        "ipa": {
+          "uk": "ræp",
+          "us": "ræp"
+        },
+        "examples": []
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "material that is used to cover or protect objects:",
+        "ipa": {
+          "uk": "ræp",
+          "us": "ræp"
+        },
+        "examples": [
+          "plastic wrap",
+          "gift wrap"
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a piece of paper folded to make a small envelope, used for carrying something such as a drug in the form of a powder:",
+        "ipa": {
+          "uk": "ræp",
+          "us": "ræp"
+        },
+        "examples": [
+          "wrap of People were selling wraps of cocaine and marijuana on the street.",
+          "They found 13 heroin wraps in his pocket."
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a loose piece of clothing that is worn tied around the body:",
+        "ipa": {
+          "uk": "ræp",
+          "us": "ræp"
+        },
+        "examples": [
+          "a beach wrap"
+        ]
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a long piece of cloth worn around the shoulders for warmth or decoration, usually by women:",
+        "ipa": {
+          "uk": "ræp",
+          "us": "ræp"
+        },
+        "examples": [
+          "a chiffon/silk wrap"
+        ]
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "used to describe a piece of clothing in which one part is pulled over so that it partly covers another part when the clothing is fastened around the body :",
+        "ipa": {
+          "uk": "ræp",
+          "us": "ræp"
+        },
+        "examples": [
+          "wrap dress She showed off her baby bump for the first time in a sleek grey wrap dress.",
+          "wrap top She wore a white, knee-length skirt and matching wrap top, teamed with high- heeled cowboy boots.",
+          "wrap skirt She's wearing a black scoop-necked T-shirt and a simple, black ankle-length wrap skirt."
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to cover something or someone with paper, cloth, or other material:",
+        "ipa": null,
+        "examples": [
+          "She wrapped the present and tied it with a ribbon.",
+          "Wrap the chicken in foil and cook it for two hours.",
+          "If you wrap yourself in this blanket, you will stay warm."
+        ]
+      },
+      {
+        "id": 10,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "If you wrap your fingers or arms around something, you hold it tightly:",
+        "ipa": null,
+        "examples": [
+          "She sat back in her chair and wrapped her arms around her knees."
+        ]
+      },
+      {
+        "id": 11,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "a piece of clothing that a person, esp. a woman, wears around the shoulders to keep warm or as a stylish addition to a suit, coat, etc.:",
+        "ipa": null,
+        "examples": [
+          "[ C ] a silk/woolen wrap"
+        ]
+      },
+      {
+        "id": 12,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "Wrap is material that is used to cover or protect something, such as food:",
+        "ipa": null,
+        "examples": [
+          "[ U ] Put some plastic wrap around the leftover meat."
+        ]
+      },
+      {
+        "id": 13,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to put paper, cloth, or other material around something:",
+        "ipa": null,
+        "examples": [
+          "She wrapped the gift in tissue paper and a red bow.",
+          "wrap sth in sth I got the dealer to deliver the car wrapped in a ribbon."
+        ]
+      },
+      {
+        "id": 14,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "paper, cloth, or other material that is used to cover something:",
+        "ipa": null,
+        "examples": [
+          "The company decided to serve hamburgers in wraps made mainly of paper.",
+          "foil/plastic wrap"
+        ]
+      },
+      {
+        "id": 15,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to keep something secret or to be secret:",
+        "ipa": null,
+        "examples": [
+          "The firm kept its troubles under wraps."
+        ]
+      },
+      {
+        "id": 16,
+        "cefr": "B2",
+        "pos": "verb",
+        "senseEn": "to make something that was secret known to other people or the public:",
+        "ipa": null,
+        "examples": [
+          "Apple took the wraps off the new model of the iMac yesterday."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-zone",
+    "lemma": "zone",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/zəʊn/",
+      "us": "/zoʊn/"
+    },
+    "entries": [
+      {
+        "id": 1,
+        "cefr": "B1",
+        "pos": "noun",
+        "senseEn": "an area, especially one that is different from the areas around it because it has different characteristics or is used for different purposes:",
+        "ipa": {
+          "uk": "zəʊn",
+          "us": "zoʊn"
+        },
+        "examples": [
+          "He was charged with driving at 75 mph in a 55 mph zone.",
+          "danger zone This stretch of coast has been designated a danger zone.",
+          "no-fly zone The UN Security Council has established a no-fly zone (= one where aircraft are not permitted to fly)."
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "one of the five parts the earth is divided into according to temperature, marked by imaginary lines going around it from east to west:",
+        "ipa": {
+          "uk": "zəʊn",
+          "us": "zoʊn"
+        },
+        "examples": [
+          "temperate zone"
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "in basketball, American football, and some other sports, a system of defending in which each player is responsible for defending an area rather than an opposing player:",
+        "ipa": {
+          "uk": "zəʊn",
+          "us": "zoʊn"
+        },
+        "examples": [
+          "They have been working on playing zone when it is too difficult to cover a fast opponent one one one.",
+          "Their opponents are almost guaranteed to play a lot of zone."
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "to give a special purpose to a particular area, such as an area in a town:",
+        "ipa": {
+          "uk": "zəʊn",
+          "us": "zoʊn"
+        },
+        "examples": [
+          "be zoned for The former dockyard has been zoned for industrial use."
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "an area, esp. one that has different characteristics from the ones around it or is used for different purposes:",
+        "ipa": null,
+        "examples": [
+          "a construction/work/flood/combat/war zone",
+          "He was charged with driving 75 mph in a 55 mph zone."
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "to set rules for the use of land or for the types of structures that can be built on it:",
+        "ipa": null,
+        "examples": [
+          "The land is now zoned for single-family homes on two-acre plots.",
+          "This area was originally zoned commercial."
+        ]
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "an area, especially one that is different from the areas around it, because it has different characteristics or is used for different purposes:",
+        "ipa": null,
+        "examples": [
+          "a danger/safety zone",
+          "a construction/no-parking/nuclear-free zone"
+        ]
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "one of the areas into which a larger area is divided for a particular purpose:",
+        "ipa": null,
+        "examples": [
+          "Most bus fares in the borough are to rise by 43%, while tube users in zone 1 will see an increase of 25%.",
+          "The car was going faster than 60 mph in a 40-mph zone.",
+          "a charging/fare zone New technology makes it much cheaper to determine whether a vehicle is in a charging zone."
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "an area of a city that is used for a particular purpose or activity:",
+        "ipa": null,
+        "examples": [
+          "a commercial/industrial/residential zone Trucks are permitted within a 20-25 mile commercial zone where they drop off their trailers."
+        ]
+      },
+      {
+        "id": 10,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "a geographical region or group of countries that share a particular system, law, etc.:",
+        "ipa": null,
+        "examples": [
+          "customs-free/passport-free zones",
+          "Next to the airport is a special economic zone, an enclave of relative economic freedom designed to attract investors.",
+          "External exchange rates matter less in a single currency zone of such size."
+        ]
+      },
+      {
+        "id": 11,
+        "cefr": "B2",
+        "pos": "noun",
+        "senseEn": "to divide an area of land into different smaller areas:",
+        "ipa": null,
+        "examples": [
+          "They will have to zone a sufficient amount of land to meet housing needs."
+        ]
+      }
+    ]
+  }
+]

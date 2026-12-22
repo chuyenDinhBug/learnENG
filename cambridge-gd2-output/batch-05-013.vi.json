@@ -1,0 +1,843 @@
+[
+  {
+    "id": "oxford-wherever",
+    "senses": [
+      {
+        "vi": "đến hoặc ở bất kỳ nơi nào, mọi nơi",
+        "examples": [
+          "Chúng ta có thể đi bất cứ đâu bạn thích.",
+          "Dù tôi đi đâu, tôi dường như cũng luôn tình cờ gặp anh ấy.",
+          "Trên khắp châu Âu, nhìn đi đâu cũng thấy hôn nhân đang suy giảm và tỷ lệ ly hôn tăng vọt."
+        ]
+      },
+      {
+        "vi": "trong mọi trường hợp",
+        "examples": [
+          "Bất cứ khi nào có thể, tôi dùng mật ong thay vì đường."
+        ]
+      },
+      {
+        "vi": "được dùng thay cho \"where\" để nhấn mạnh một cụm từ, thường biểu lộ sự ngạc nhiên",
+        "examples": [
+          "Bạn tìm thấy cái mũ đó ở đâu vậy!",
+          "Bạn lấy ý tưởng đó từ đâu ra vậy!",
+          "Anh ta lấy tiền ở đâu ra để thực hiện tất cả những chuyến đi kỳ lạ như vậy nhỉ?"
+        ]
+      },
+      {
+        "vi": "tới hoặc ở bất kỳ nơi đâu",
+        "examples": [
+          "Chúng ta có thể đến bất cứ nơi nào bạn muốn."
+        ]
+      },
+      {
+        "vi": "\"wherever\" cũng có thể mang nghĩa là trong mọi loại tình huống",
+        "examples": [
+          "Chúng tôi cố gắng tiết kiệm tiền bất cứ khi nào có thể, chẳng hạn như dùng phiếu giảm giá khi mua hàng tạp hóa."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-whisper",
+    "senses": [
+      {
+        "vi": "nói rất khẽ, chỉ bằng hơi thở chứ không dùng giọng, để chỉ người bên cạnh nghe được",
+        "examples": [
+          "Cô nghiêng người và thì thầm điều gì đó vào tai anh ta.",
+          "Hai cô gái các người đang thì thầm điều gì vậy?",
+          "\"Nhà vệ sinh ở đâu?\" cô thì thầm."
+        ]
+      },
+      {
+        "vi": "ngầm nói với nhau rằng điều gì đó có thể là sự thật",
+        "examples": [
+          "Mọi người đang rỉ tai nhau rằng bà ấy sẽ nghỉ hưu vào năm sau."
+        ]
+      },
+      {
+        "vi": "cách nói rất khẽ, chỉ bằng hơi thở chứ không dùng giọng, để chỉ người bên cạnh nghe được",
+        "examples": [
+          "Tôi nghe tiếng thì thầm bên ngoài phòng mình.",
+          "Cô ấy nói điều đó thì thầm nên tôi đoán đó không phải điều mọi người đều biết. \"Anh thấy đấy,\" cô nói, hạ giọng xuống mức thì thầm, \"gần đây ông ấy không được khỏe.\""
+        ]
+      },
+      {
+        "vi": "một tiếng động nhẹ nhàng, khe khẽ",
+        "examples": [
+          "Sự im lặng chỉ bị phá vỡ bởi tiếng xào xạc của lá cây trong làn gió nhẹ."
+        ]
+      },
+      {
+        "vi": "lời đồn hoặc thông tin bạn nghe được một cách kín đáo từ ai đó",
+        "examples": [
+          "Tôi nghe phong thanh rằng họ sắp ly hôn."
+        ]
+      },
+      {
+        "vi": "nói điều gì đó rất khẽ, chỉ bằng hơi thở chứ không dùng giọng",
+        "examples": [
+          "Các cô gái đang thì thầm điều gì vậy?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-whom",
+    "senses": [
+      {
+        "vi": "được dùng thay cho \"who\" khi làm tân ngữ của động từ hoặc giới từ",
+        "examples": [
+          "Tôi gặp một người đàn ông mà tôi từng cùng làm việc.",
+          "Anh ấy lấy ra một bức ảnh của con trai mình, người mà anh vô cùng yêu quý.",
+          "Có 500 hành khách, trong số đó 121 người đã chết đuối."
+        ]
+      },
+      {
+        "vi": "được dùng làm tân ngữ của động từ hoặc sau giới từ khi nói về một người cụ thể hoặc khi bổ sung thông tin về một người vừa được nhắc đến",
+        "examples": [
+          "Đội Kenya có ba vận động viên trong cuộc đua, bất kỳ ai trong số họ cũng có thể thắng.",
+          "Anh ấy lấy ra một bức ảnh của cậu con trai mà anh rất mực yêu quý."
+        ]
+      },
+      {
+        "vi": "được dùng đặc biệt trong câu hỏi, làm tân ngữ của động từ hoặc sau giới từ, khi hỏi người nào hoặc những người nào, hoặc khi hỏi tên của ai đó",
+        "examples": [
+          "Có thể thật sự nói về ai rằng họ chưa từng thiếu trung thực?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-widely",
+    "senses": [
+      {
+        "vi": "bao gồm nhiều nơi, nhiều người, nhiều chủ đề khác nhau",
+        "examples": [
+          "Cả hai người đều đã đi du lịch nhiều nơi.",
+          "Các vở kịch của ông vẫn được trình diễn rộng rãi ở Mỹ.",
+          "Tiếng Pháp từng được sử dụng rộng rãi ở Campuchia."
+        ]
+      },
+      {
+        "vi": "rất khác nhau, chênh lệch lớn",
+        "examples": [
+          "Giá cả chênh lệch rất lớn giữa các cửa hàng."
+        ]
+      },
+      {
+        "vi": "bởi nhiều người",
+        "examples": [
+          "Tiếng Pháp được nhiều người nói ở đó."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wildlife",
+    "senses": [
+      {
+        "vi": "động vật và thực vật sống độc lập với con người, thường trong điều kiện tự nhiên",
+        "examples": [
+          "một bộ phim tài liệu về hệ động thực vật hoang dã ở Peru",
+          "các nhóm hoạt động/công tác bảo tồn động thực vật hoang dã"
+        ]
+      },
+      {
+        "vi": "những loài động vật sống độc lập với con người, trong điều kiện tự nhiên",
+        "examples": [
+          "Động vật hoang dã trong khu vực bao gồm hươu, gấu và gấu mèo Bắc Mỹ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-willing",
+    "senses": [
+      {
+        "vi": "sẵn lòng, vui lòng làm điều gì đó nếu cần",
+        "examples": [
+          "Nếu bạn sẵn lòng bay vào ban đêm, bạn có thể mua được vé rẻ hơn nhiều."
+        ]
+      },
+      {
+        "vi": "Một người nhiệt tình sẽ làm việc của mình một cách đầy năng lượng và hăng hái",
+        "examples": [
+          "một người phụ giúp nhiệt tình"
+        ]
+      },
+      {
+        "vi": "không phản đối việc làm điều gì đó; sẵn sàng hoặc hào hứng làm điều gì đó",
+        "examples": [
+          "Nếu bạn sẵn lòng bay vào thứ Năm, bạn có thể mua được vé rẻ hơn."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wind-2948",
+    "senses": [
+      {
+        "vi": "luồng không khí chuyển động gần như theo phương ngang, đặc biệt là luồng đủ mạnh để cảm nhận được",
+        "examples": [
+          "Không có đủ gió để thả diều.",
+          "Bản tin dự báo cảnh báo hôm nay có gió lên tới 60 dặm một giờ.",
+          "Có một làn gió nhẹ đang thổi."
+        ]
+      },
+      {
+        "vi": "hơi thở hoặc khả năng thở",
+        "examples": [
+          "làm ai tắt thở: Cú đánh vào bụng đã khiến tôi tắt thở."
+        ]
+      },
+      {
+        "vi": "những lời nói vô nghĩa và những phát ngôn không đúng sự thật",
+        "examples": [
+          "Tôi hiếm khi bận tâm nghe các bài phát biểu của chính trị gia — tất cả chỉ là lời nói suông."
+        ]
+      },
+      {
+        "vi": "hơi khí trong ruột hoặc trong bụng trẻ sơ sinh, đặc biệt khi gây khó chịu hoặc phát ra tiếng",
+        "examples": [
+          "Tôi thích tỏi nhưng nó làm tôi đầy hơi khó chịu."
+        ]
+      },
+      {
+        "vi": "nhóm nhạc cụ hơi gỗ (loại được thổi vào một lỗ ở gần một đầu) và những người chơi các nhạc cụ đó trong dàn nhạc",
+        "examples": [
+          "Tôi thấy bộ kèn trong dàn nhạc đặc biệt ấn tượng."
+        ]
+      },
+      {
+        "vi": "làm cho ai đó khó thở hoặc tạm thời không thở được, thường bằng cách đánh vào bụng họ",
+        "examples": []
+      },
+      {
+        "vi": "xoa hoặc vỗ rất nhẹ vào lưng trẻ sơ sinh để hơi trong bụng được đẩy lên",
+        "examples": []
+      },
+      {
+        "vi": "xoay hoặc làm cho vật gì đó xoay",
+        "examples": [
+          "Cô ấy xoay tay cầm nhưng không có gì xảy ra.",
+          "wind something down/up: Khi đã ngồi trong xe, cô ấy kéo cửa kính xuống/lên (làm cho nó mở/đóng bằng cách xoay tay quay).",
+          "wind back: Âm thanh mà bạn nghe thấy là tiếng cuộn băng đang chạy ngược."
+        ]
+      },
+      {
+        "vi": "Nếu bạn lên dây (wind up) một chiếc đồng hồ, bạn làm cho nó hoạt động bằng cách xoay một chiếc chìa khóa, tay quay hoặc thiết bị khác",
+        "examples": []
+      },
+      {
+        "vi": "Nếu một con đường, lối đi hoặc dòng sông uốn khúc (wind), nó đi theo một hành trình ngoằn ngoèo đổi hướng liên tục",
+        "examples": [
+          "Dòng sông uốn khúc chảy qua thung lũng."
+        ]
+      },
+      {
+        "vi": "quấn một vật quanh một vật khác nhiều vòng hoặc xoắn nó nhiều lần quanh chính nó",
+        "examples": [
+          "wind something around something: Cô ấy quấn một chiếc khăn quanh cổ.",
+          "wind something into something: Anh ấy cuộn sợi dây thành một cuộn tròn.",
+          "wind something round something: Anh ấy quấn một miếng băng nhỏ quanh ngón tay cô."
+        ]
+      },
+      {
+        "vi": "sự chuyển động của không khí bên ngoài, đặc biệt khi đủ mạnh để cảm nhận được",
+        "examples": [
+          "Gió mạnh đến mức khó mà giữ được chiếc ô mở.",
+          "Hôm nay chúng tôi dự báo có gió nhẹ từ phía tây."
+        ]
+      },
+      {
+        "vi": "quấn vật gì quanh vật khác hoặc xoay vật gì đó theo vòng tròn",
+        "examples": [
+          "Cô ấy quấn sợi dây quanh ống chỉ."
+        ]
+      },
+      {
+        "vi": "Làm quay một thiết bị cơ khí là làm cho nó hoạt động bằng cách xoay một chiếc chìa khóa hoặc tay quay",
+        "examples": []
+      },
+      {
+        "vi": "(đối với đường, lối đi hoặc sông) đi theo một hành trình ngoằn ngoèo đổi hướng nhiều lần theo các hướng khác nhau",
+        "examples": [
+          "Dòng sông uốn lượn chảy qua thung lũng."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wire",
+    "senses": [
+      {
+        "vi": "một đoạn dây kim loại mảnh có thể uốn cong, dùng để buộc chặt đồ vật và chế tạo một số loại vật thể chắc chắn nhưng có thể uốn",
+        "examples": [
+          "một hàng rào lưới thép"
+        ]
+      },
+      {
+        "vi": "(một đoạn) dây kim loại mảnh bọc một lớp nhựa, dùng để dẫn dòng điện",
+        "examples": [
+          "Ai đó đã cắt dây điện thoại.",
+          "Dù làm gì đi nữa cũng đừng chạm vào những sợi dây đó."
+        ]
+      },
+      {
+        "vi": "một thiết bị ghi âm bí mật được một người giấu trên người, đặc biệt là giấu trong quần áo",
+        "examples": [
+          "Viên cảnh sát ngầm đã mang theo thiết bị nghe lén trong buổi họp."
+        ]
+      },
+      {
+        "vi": "hàng rào dây thép gai bao quanh nhà tù hoặc trại giam",
+        "examples": [
+          "behind the wire: Trong chiến tranh, ông đã trải qua ba năm sau song sắt (= trong tù)."
+        ]
+      },
+      {
+        "vi": "một sợi dây mảnh mà người thắng cuộc chạy xuyên qua và làm đứt ở cuối đường đua",
+        "examples": [
+          "Những con ngựa đua điên cuồng quanh đường đua để về đích đầu tiên.",
+          "Anh ấy thua Lloyd ngay tại dây đích."
+        ]
+      },
+      {
+        "vi": "một bức điện tín",
+        "examples": []
+      },
+      {
+        "vi": "buộc chặt hai vật với nhau bằng dây kim loại",
+        "examples": [
+          "wire something together: Hàm của cô ấy được cố định lại với nhau bằng dây kim loại để cô không thể ăn được."
+        ]
+      },
+      {
+        "vi": "đấu dây, nối dây cho một thiết bị điện để nó hoạt động",
+        "examples": [
+          "Dàn âm thanh không hoạt động vì chưa được đấu dây đúng cách.",
+          "Gần một trong mười ngôi nhà trên cả nước được lắp cáp để xem ti vi."
+        ]
+      },
+      {
+        "vi": "chuyển tiền bằng hệ thống truyền thông điện tử",
+        "examples": [
+          "wire something to something: Công ty bảo hiểm đã chuyển hàng triệu đô la vào tài khoản của mình để chi trả các khoản thanh toán.",
+          "May thay, bố tôi đã chuyển cho tôi hai trăm đô la."
+        ]
+      },
+      {
+        "vi": "ngày xưa, gửi điện tín cho ai đó",
+        "examples": [
+          "Janet đã gửi điện tín báo rằng cô ấy sẽ đến đây muộn hơn kế hoạch một ngày."
+        ]
+      },
+      {
+        "vi": "kim loại mảnh có thể uốn cong, ở dạng cứng dùng làm hàng rào và ở dạng dễ tạo hình hơn để buộc đồ vật hoặc dẫn dòng điện",
+        "examples": [
+          "dây điện thoại",
+          "Có một hàng rào lưới thép cao sáu foot bao quanh sân chơi."
+        ]
+      },
+      {
+        "vi": "gửi một tin nhắn hoặc khoản tiền qua đường điện tín",
+        "examples": [
+          "Bố tôi đã gửi cho tôi 300 đô la qua đường điện tín."
+        ]
+      },
+      {
+        "vi": "nối hoặc buộc chặt bằng dây",
+        "examples": [
+          "Tòa nhà của chúng tôi đã được lắp dây cáp truyền hình."
+        ]
+      },
+      {
+        "vi": "Một người hoặc nơi được gọi là có gắn thiết bị (wired) khi được bí mật trang bị một thiết bị điện tử ghi lại các âm thanh như cuộc trò chuyện",
+        "examples": [
+          "Được FBI gắn thiết bị nghe lén, anh ta bắt đầu ghi âm các cuộc họp với các quan chức Chicago."
+        ]
+      },
+      {
+        "vi": "một đoạn kim loại dài, mảnh có thể uốn cong hoặc dùng để giữ các vật lại với nhau",
+        "examples": [
+          "Những sợi dây đồng mảnh được quấn quanh mối nối và hàn lại."
+        ]
+      },
+      {
+        "vi": "một đoạn kim loại dài, mảnh có thể truyền tín hiệu hoặc điện",
+        "examples": [
+          "dây điện/dây điện thoại",
+          "Các sợi dây đã bị cắt, khiến tòa nhà chìm trong bóng tối."
+        ]
+      },
+      {
+        "vi": "một hệ thống điện tử để chuyển tiền từ tài khoản ngân hàng này sang tài khoản ngân hàng khác",
+        "examples": [
+          "by wire: Các khoản trên 1.000 đô la có thể được chuyển vào tài khoản ngân hàng của bạn bằng hình thức chuyển điện tử hoặc bằng séc."
+        ]
+      },
+      {
+        "vi": "một thiết bị điện tử mà ai đó mang trên người để người khác có thể bí mật nghe cuộc trò chuyện của họ, đặc biệt khi muốn gài bẫy ai đó",
+        "examples": [
+          "Anh ta đồng ý đeo thiết bị nghe lén đến buổi họp trong khuôn khổ cuộc điều tra của FBI."
+        ]
+      },
+      {
+        "vi": "nếu điều gì đó còn phân tranh đến phút chót (down to the wire), nghĩa là nó chưa rõ ràng hoặc chưa được quyết định cho đến khoảnh khắc cuối cùng có thể",
+        "examples": [
+          "go/come down to the wire: Cuộc tranh chức lãnh đạo có khả năng sẽ được phân định đến phút cuối cùng.",
+          "Các cuộc đàm phán hợp đồng với hai công đoàn đại diện cho hơn 100.000 nhân viên dự kiến sẽ kéo dài đến sát phút chót."
+        ]
+      },
+      {
+        "vi": "nếu mọi người hiểu lầm nhau (get their wires crossed), họ hiểu khác nhau về cùng một tình huống",
+        "examples": [
+          "Chắc hẳn chúng ta đã hiểu lầm nhau, vì tôi tưởng cuộc họp là vào tuần sau."
+        ]
+      },
+      {
+        "vi": "chuyển tiền từ tài khoản ngân hàng này sang tài khoản khác bằng một hệ thống điện tử",
+        "examples": [
+          "Công ty bảo hiểm đã chuyển khoản thanh toán trực tiếp vào tài khoản của chúng tôi."
+        ]
+      },
+      {
+        "vi": "ngày xưa, gửi cho ai đó một bức điện tín (thông điệp truyền qua dây điện và được in ra)",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-wise",
+    "senses": [
+      {
+        "vi": "có hoặc thể hiện khả năng phán đoán đúng đắn, dựa trên sự hiểu biết sâu sắc và kinh nghiệm sống",
+        "examples": [
+          "Tôi nghĩ bạn đã đưa ra một lựa chọn sáng suốt.",
+          "\"Tôi không bao giờ uống quá ba ly rượu vang.\" \"Thật khôn ngoan.\"",
+          "Nhìn thời tiết, tôi nghĩ chúng ta đã có một quyết định khôn ngoan khi không đi biển vào cuối tuần này."
+        ]
+      },
+      {
+        "vi": "hiểu rõ một tình huống hoặc cách làm thiếu trung thực",
+        "examples": [
+          "get wise to something: Mọi người đang dần nhận ra những thủ đoạn mà các chính trị gia dùng trong quảng cáo vận động tranh cử."
+        ]
+      },
+      {
+        "vi": "theo cách này hoặc theo hướng này",
+        "examples": [
+          "theo chiều kim đồng hồ",
+          "theo chiều dọc"
+        ]
+      },
+      {
+        "vi": "liên quan đến một điều cụ thể",
+        "examples": [
+          "Về chuyện ăn uống thì chúng ta sẽ làm gì đây — bạn có hứng ra ngoài ăn không?",
+          "Về mặt tiền bạc, tất nhiên, tôi khá giả hơn nhiều so với trước đây.",
+          "Về quần áo, chúng ta cần mang theo những gì?"
+        ]
+      },
+      {
+        "vi": "có hoặc thể hiện sự phán đoán đúng đắn dựa trên những gì đã học được từ kinh nghiệm của mình",
+        "examples": [
+          "một người đàn ông/phụ nữ khôn ngoan",
+          "Họ quyết định rằng khôn ngoan hơn là chờ đợi đến khi kiếm được nhiều tiền hơn một chút rồi mới mua nhà."
+        ]
+      },
+      {
+        "vi": "liên quan đến",
+        "examples": [
+          "Về mặt tiền bạc, tất nhiên, tôi khá giả hơn nhiều so với trước đây."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-witness",
+    "senses": [
+      {
+        "vi": "một người chứng kiến một sự việc xảy ra, đặc biệt là một vụ tội phạm hoặc tai nạn",
+        "examples": [
+          "according to a witness: Theo các nhân chứng, vụ cướp do hai cậu thiếu niên thực hiện.",
+          "witness to: Cảnh sát đang kêu gọi những người chứng kiến vụ tai nạn hãy đứng ra làm chứng."
+        ]
+      },
+      {
+        "vi": "chứng kiến điều gì đó xảy ra",
+        "examples": [
+          "Cô ấy đã là người chứng kiến sự việc bi thảm đó."
+        ]
+      },
+      {
+        "vi": "người được yêu cầu có mặt tại một sự kiện cụ thể và ký tên để chứng minh mọi việc đã được thực hiện đúng",
+        "examples": [
+          "Ông ấy đã ký hiệp ước trước sự chứng kiến của hai nhân chứng.",
+          "Họ kết hôn một năm sau lần đầu gặp nhau, với hai người bạn làm nhân chứng."
+        ]
+      },
+      {
+        "vi": "người trong phòng xử án nói ra những gì họ biết về một vụ án pháp lý hoặc về một người cụ thể",
+        "examples": [
+          "Dự kiến mười nhân chứng sẽ ra làm chứng tại phiên tòa hôm nay.",
+          "key witness for: Nhân chứng chủ chốt của bên công tố đã được đề nghị cảnh sát bảo vệ sau khi cô nhận được những lời đe dọa giết."
+        ]
+      },
+      {
+        "vi": "chứng kiến điều gì đó xảy ra, đặc biệt là một tai nạn hoặc tội phạm",
+        "examples": [
+          "Có ai chứng kiến vụ tấn công không?",
+          "Họ đang ở thủ đô vào thời điểm xảy ra bạo loạn và đã chứng kiến nhiều cuộc ẩu đả trên đường phố.",
+          "Anh về đến nhà vừa kịp chứng kiến cảnh em trai mình bị cảnh sát dẫn đi."
+        ]
+      },
+      {
+        "vi": "có mặt tại một sự kiện và ký tên làm bằng chứng rằng sự việc đã xảy ra hoặc đã được thực hiện đúng",
+        "examples": [
+          "Di chúc của bà đã được hai đồng nghiệp ký làm chứng."
+        ]
+      },
+      {
+        "vi": "Khi một nơi hoặc một giai đoạn chứng kiến (witness) một sự kiện cụ thể, nghĩa là sự kiện đó xảy ra ở nơi đó hoặc trong giai đoạn đó",
+        "examples": [
+          "Trường đại học này đã chứng kiến khá nhiều thay đổi qua nhiều năm.",
+          "Những năm đó đã chứng kiến những thay đổi trọng đại trên khắp châu Âu."
+        ]
+      },
+      {
+        "vi": "thể hiện hoặc đưa ra bằng chứng về điều gì đó",
+        "examples": [
+          "as witnessed by: Buổi dạ tiệc từ thiện năm nay là lần thành công nhất từ trước đến nay, như được chứng minh bởi số vé đã bán.",
+          "Chương trình đã khơi dậy những cảm xúc mạnh mẽ — bằng chứng là số lượng thư nhận được."
+        ]
+      },
+      {
+        "vi": "một người chứng kiến một sự việc xảy ra, đặc biệt là một vụ tội phạm hoặc tai nạn",
+        "examples": [
+          "Theo các nhân chứng, chiếc xe dùng trong vụ cướp là một chiếc xe tải nhỏ màu xanh lá cây có biển số bang Pennsylvania."
+        ]
+      },
+      {
+        "vi": "Người làm chứng (witness to) cho điều gì đó là người đã tận mắt nhìn thấy nó",
+        "examples": [
+          "Cô ấy là người chứng kiến sự kiện bi thảm đó."
+        ]
+      },
+      {
+        "vi": "Nếu bạn là người làm chứng (witness), bạn được yêu cầu có mặt tại một sự kiện cụ thể và ký vào một văn bản để chứng minh mọi việc được thực hiện đúng",
+        "examples": [
+          "Di chúc phải được hai nhân chứng ký."
+        ]
+      },
+      {
+        "vi": "một người trong phòng xử án cam kết nói thật và trả lời các câu hỏi về điều đã được chứng kiến hoặc được biết",
+        "examples": [
+          "các nhân chứng của bên bào chữa/bên công tố",
+          "Dự kiến năm nhân chứng sẽ ra làm chứng tại phiên tòa hôm nay."
+        ]
+      },
+      {
+        "vi": "chứng kiến điều gì đó xảy ra",
+        "examples": [
+          "Chúng tôi có mặt ở đó vào lúc đó và đã chứng kiến vụ tai nạn.",
+          "Trường đại học đã chứng kiến (= trải qua) khá nhiều thay đổi qua nhiều năm."
+        ]
+      },
+      {
+        "vi": "Witness cũng có nghĩa là thể hiện hoặc đưa ra bằng chứng về điều gì đó",
+        "examples": [
+          "Chương trình đã khơi dậy những cảm xúc mạnh mẽ, như được chứng minh bởi số lượng thư mà đài nhận được.",
+          "Nhạc rock đang trở thành một vấn đề sức khỏe — bằng chứng là tình trạng mất thính lực (= để làm chứng, hãy nhìn vào tình trạng mất thính lực) ở một số bạn trẻ."
+        ]
+      },
+      {
+        "vi": "Nếu bạn được yêu cầu làm chứng (witness) cho một sự kiện, bạn được yêu cầu có mặt tại đó và ký tên để chứng minh mọi việc được thực hiện đúng",
+        "examples": []
+      },
+      {
+        "vi": "người cung cấp thông tin tại tòa án về một người hoặc sự việc cụ thể, thường khi có một vụ tội phạm hoặc tai nạn",
+        "examples": [
+          "witness for the defence/prosecution: Nhân chứng chủ chốt của bên công tố đã được cảnh sát bảo vệ.",
+          "act as/appear as/be called as a witness: Các bác sĩ xác nhận rằng ông không đủ điều kiện sức khỏe để được triệu tập làm nhân chứng trong phiên tòa.",
+          "Cảnh sát đang kêu gọi các nhân chứng."
+        ]
+      },
+      {
+        "vi": "người ký vào một văn bản chính thức để chứng minh một sự kiện đã xảy ra hoặc một người đúng như danh tính họ nói",
+        "examples": [
+          "Ông ấy đã ký hiệp ước trước sự chứng kiến của sáu nhân chứng."
+        ]
+      },
+      {
+        "vi": "chứng kiến điều gì đó xảy ra, đặc biệt là một tai nạn hoặc một vụ tội phạm",
+        "examples": [
+          "Cảnh sát muốn nghe thông tin từ bất kỳ ai đã chứng kiến sự việc.",
+          "chứng kiến một vụ tấn công/vụ tội phạm"
+        ]
+      },
+      {
+        "vi": "ký tên vào một văn bản chính thức để chứng minh một sự kiện đã xảy ra hoặc một người đúng như danh tính họ nói",
+        "examples": [
+          "witness an agreement/contract/signature: Cô ấy nhờ một đồng nghiệp ký làm chứng hợp đồng."
+        ]
+      },
+      {
+        "vi": "trải qua việc điều gì đó xảy ra",
+        "examples": [
+          "Ấn Độ đã chứng kiến mức tăng trưởng vượt bậc khi mở cửa nền kinh tế cho thương mại quốc tế."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wound",
+    "senses": [
+      {
+        "vi": "một vùng bị tổn thương trên cơ thể, chẳng hạn như vết cắt hoặc lỗ thủng trên da hoặc thịt do vũ khí gây ra",
+        "examples": [
+          "một vết thương do đạn bắn",
+          "một vết thương ở ngực/chân",
+          "một vết thương ngoài da (vết thương không sâu)"
+        ]
+      },
+      {
+        "vi": "một vấn đề hoặc nỗi buồn lớn",
+        "examples": [
+          "Cô ấy từ chối nói về sự việc, cho rằng điều đó chỉ khơi lại những vết thương cũ (= khiến cô nhớ lại những trải nghiệm buồn trong quá khứ)."
+        ]
+      },
+      {
+        "vi": "gây tổn thương một vùng trên cơ thể, đặc biệt bằng cách tạo ra một vết cắt hoặc lỗ thủng trên da",
+        "examples": [
+          "Mảnh kính văng ra đã làm cô bị thương ở mặt và cổ.",
+          "Cảnh sát trưởng đã bị thương nặng trong vụ nổ."
+        ]
+      },
+      {
+        "vi": "làm cho ai đó cảm thấy buồn bã, tổn thương",
+        "examples": [
+          "Anh ấy bị tổn thương sâu sắc bởi lời chỉ trích gay gắt của cô."
+        ]
+      },
+      {
+        "vi": "thì quá khứ đơn và quá khứ phân từ của wind",
+        "examples": []
+      },
+      {
+        "vi": "thì quá khứ đơn và quá khứ phân từ của wind",
+        "examples": []
+      },
+      {
+        "vi": "sự tổn thương hoặc chấn thương trên cơ thể, chẳng hạn như vết cắt hoặc vết rách trên da hoặc thịt",
+        "examples": [
+          "một vết thương thủng",
+          "Anh ấy có một vết thương sâu ở cánh tay và đã mất rất nhiều máu."
+        ]
+      },
+      {
+        "vi": "làm tổn thương cảm xúc của ai đó; làm buồn lòng",
+        "examples": [
+          "Anh hoàn toàn phớt lờ cô, và cô bị tổn thương sâu sắc."
+        ]
+      },
+      {
+        "vi": "làm đau hoặc gây thương tích cho cơ thể, chẳng hạn như với một vết cắt hoặc vết rách trên da hoặc thịt",
+        "examples": [
+          "Nhiều người đã bị thương do đá rơi."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wrap",
+    "senses": [
+      {
+        "vi": "bao phủ hoặc bọc quanh vật gì bằng giấy, vải hoặc vật liệu khác",
+        "examples": [
+          "Cô ấy gói món quà và thắt nơ bằng ruy băng.",
+          "wrap something in something: Bọc con gà trong giấy bạc và nấu trong hai giờ."
+        ]
+      },
+      {
+        "vi": "quấn ai đó bằng một mảnh vải để bảo vệ họ",
+        "examples": [
+          "wrap something in something: Cô quấn em bé trong một chiếc chăn.",
+          "wrap something around something: Anh ấy quấn một chiếc khăn quanh vai."
+        ]
+      },
+      {
+        "vi": "một loại bánh sandwich làm từ một miếng bánh mì rất mỏng cuốn quanh phần nhân",
+        "examples": []
+      },
+      {
+        "vi": "vật liệu dùng để bọc hoặc bảo vệ đồ vật",
+        "examples": [
+          "màng bọc nhựa",
+          "giấy gói quà"
+        ]
+      },
+      {
+        "vi": "một mảnh giấy gấp lại thành một phong bì nhỏ, dùng để đựng thứ gì đó như ma túy dạng bột",
+        "examples": [
+          "wrap of: Mọi người đang rao bán những gói nhỏ cần sa và cocaine trên đường phố.",
+          "Họ tìm thấy 13 gói nhỏ hêrôin trong túi anh ta."
+        ]
+      },
+      {
+        "vi": "một mảnh quần áo rộng được mặc quấn quanh cơ thể",
+        "examples": [
+          "một chiếc khăn quấn đi biển"
+        ]
+      },
+      {
+        "vi": "một mảnh vải dài đeo quanh vai để giữ ấm hoặc trang trí, thường dành cho phụ nữ",
+        "examples": [
+          "một chiếc khăn choàng voan/lụa"
+        ]
+      },
+      {
+        "vi": "dùng để mô tả một loại quần áo có một phần được vắt chéo qua để che một phần phía kia khi mặc cố định quanh cơ thể",
+        "examples": [
+          "wrap dress: Cô khoe vòng hai của mình lần đầu tiên trong một chiếc đầm quấn màu xám thanh lịch.",
+          "wrap top: Cô mặc một chiếc chân váy trắng dài đến đầu gối và chiếc áo quấn cùng màu, kết hợp với đôi bốt cao bồi gót cao.",
+          "wrap skirt: Cô đang mặc một chiếc áo thun cổ tròn màu đen và một chiếc chân váy quấn màu đen đơn giản dài đến mắt cá chân."
+        ]
+      },
+      {
+        "vi": "bọc vật gì hoặc ai đó bằng giấy, vải hoặc vật liệu khác",
+        "examples": [
+          "Cô ấy gói món quà và thắt nơ bằng một dải ruy băng.",
+          "Bọc gà trong giấy bạc rồi nấu trong hai giờ.",
+          "Nếu bạn quấn mình trong chiếc chăn này, bạn sẽ giữ được hơi ấm."
+        ]
+      },
+      {
+        "vi": "Nếu bạn quấn các ngón tay hoặc cánh tay quanh vật gì đó, nghĩa là bạn giữ nó thật chặt",
+        "examples": [
+          "Cô ngả người ra ghế và vòng tay ôm lấy đầu gối."
+        ]
+      },
+      {
+        "vi": "một món trang phục mà một người, đặc biệt là phụ nữ, đeo quanh vai để giữ ấm hoặc như một phụ kiện tôn thêm vẻ sang trọng cho bộ vest, áo khoác, v.v.",
+        "examples": [
+          "một chiếc khăn choàng lụa/len"
+        ]
+      },
+      {
+        "vi": "Wrap là vật liệu dùng để bọc hoặc bảo vệ thứ gì đó, chẳng hạn như thực phẩm",
+        "examples": [
+          "Bọc một lớp màng nhựa quanh phần thịt thừa."
+        ]
+      },
+      {
+        "vi": "đặt giấy, vải hoặc vật liệu khác quanh vật gì đó",
+        "examples": [
+          "Cô gói món quà trong giấy mỏng và một chiếc nơ đỏ.",
+          "wrap sth in sth: Tôi nhờ người bán giao chiếc xe được quấn một dải ruy băng."
+        ]
+      },
+      {
+        "vi": "giấy, vải hoặc vật liệu khác dùng để bọc vật gì đó",
+        "examples": [
+          "Công ty quyết định bán hamburger trong loại giấy gói chủ yếu làm từ giấy.",
+          "giấy bạc/màng bọc nhựa"
+        ]
+      },
+      {
+        "vi": "giữ điều gì đó bí mật hoặc được giữ kín",
+        "examples": [
+          "Công ty đã giấu kín những rắc rối của mình."
+        ]
+      },
+      {
+        "vi": "tiết lộ điều từng được giữ bí mật cho người khác hoặc công chúng biết",
+        "examples": [
+          "Apple đã vén màn ra mắt phiên bản mới của iMac vào ngày hôm qua."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-zone",
+    "senses": [
+      {
+        "vi": "một khu vực, đặc biệt là khu vực khác với các khu vực xung quanh bởi có đặc điểm khác hoặc được sử dụng cho các mục đích khác nhau",
+        "examples": [
+          "Anh ta bị buộc tội lái xe với tốc độ 75 dặm/giờ trong khu vực giới hạn 55 dặm/giờ.",
+          "danger zone: Đoạn bờ biển này đã được chỉ định là khu vực nguy hiểm.",
+          "no-fly zone: Hội đồng Bảo an Liên Hợp Quốc đã thiết lập một vùng cấm bay (= nơi máy bay không được phép bay)."
+        ]
+      },
+      {
+        "vi": "một trong năm phần mà trái đất được chia theo nhiệt độ, được đánh dấu bởi những đường tưởng tượng chạy vòng quanh nó từ đông sang tây",
+        "examples": [
+          "vùng ôn đới"
+        ]
+      },
+      {
+        "vi": "trong bóng rổ, bóng bầu dục Mỹ và một số môn thể thao khác, một hệ thống phòng thủ trong đó mỗi cầu thủ chịu trách nhiệm bảo vệ một khu vực thay vì kèm một cầu thủ đối phương",
+        "examples": [
+          "Họ đã tập luyện cách chơi phòng thủ khu vực khi quá khó để kèm một đối thủ nhanh theo kiểu một đấu một.",
+          "Đối thủ của họ gần như chắc chắn sẽ chơi phòng thủ khu vực rất nhiều."
+        ]
+      },
+      {
+        "vi": "quy hoạch một mục đích sử dụng đặc biệt cho một khu vực cụ thể, chẳng hạn như một khu vực trong thị trấn",
+        "examples": [
+          "be zoned for: Khu xưởng đóng tàu cũ đã được quy hoạch cho mục đích công nghiệp."
+        ]
+      },
+      {
+        "vi": "một khu vực, đặc biệt là khu vực có đặc điểm khác so với các khu vực xung quanh hoặc được sử dụng cho các mục đích khác nhau",
+        "examples": [
+          "một khu vực xây dựng/nơi làm việc/vùng ngập lụt/vùng giao tranh/vùng chiến tranh",
+          "Anh ta bị buộc tội lái xe với tốc độ 75 dặm/giờ trong khu vực giới hạn 55 dặm/giờ."
+        ]
+      },
+      {
+        "vi": "đặt ra các quy định cho việc sử dụng đất hoặc cho các loại công trình có thể xây dựng trên khu đất đó",
+        "examples": [
+          "Khu đất hiện được quy hoạch cho nhà ở của một gia đình trên các lô đất hai mẫu.",
+          "Khu vực này ban đầu được quy hoạch cho mục đích thương mại."
+        ]
+      },
+      {
+        "vi": "một khu vực, đặc biệt là khu vực khác với các khu vực xung quanh vì có đặc điểm khác hoặc được sử dụng cho các mục đích khác nhau",
+        "examples": [
+          "một khu vực nguy hiểm/an toàn",
+          "một khu vực xây dựng/khu vực cấm đỗ xe/khu vực phi hạt nhân"
+        ]
+      },
+      {
+        "vi": "một trong những khu vực mà một khu vực lớn hơn được chia ra cho một mục đích cụ thể",
+        "examples": [
+          "Hầu hết giá vé xe buýt trong quận dự kiến tăng 43%, trong khi hành khách tàu điện ngầm ở khu vực 1 sẽ thấy mức tăng 25%.",
+          "Chiếc xe đang chạy nhanh hơn 60 dặm/giờ trong khu vực giới hạn 40 dặm/giờ.",
+          "a charging/fare zone: Công nghệ mới giúp việc xác định một phương tiện có nằm trong vùng thu phí hay không trở nên rẻ hơn nhiều."
+        ]
+      },
+      {
+        "vi": "một khu vực trong thành phố được sử dụng cho một mục đích hoặc hoạt động cụ thể",
+        "examples": [
+          "a commercial/industrial/residential zone: Xe tải được phép hoạt động trong phạm vi khu thương mại rộng 20-25 dặm, nơi chúng trả rơ moóc của mình."
+        ]
+      },
+      {
+        "vi": "một vùng địa lý hoặc nhóm các quốc gia chia sẻ một hệ thống, luật lệ cụ thể, v.v.",
+        "examples": [
+          "các khu vực miễn thuế hải quan/khu vực miễn hộ chiếu",
+          "Bên cạnh sân bay là một khu kinh tế đặc biệt, một vùng đất có nền kinh tế tương đối tự do được thiết kế để thu hút các nhà đầu tư.",
+          "Tỷ giá hối đoái bên ngoài ít quan trọng hơn trong một khu vực dùng chung một đồng tiền có quy mô như vậy."
+        ]
+      },
+      {
+        "vi": "chia một khu vực đất đai thành các khu vực nhỏ hơn khác nhau",
+        "examples": [
+          "Họ sẽ phải phân vùng một lượng đất đủ để đáp ứng nhu cầu nhà ở."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+ "id": "oxford-rapidly",
+ "lemma": "rapidly",
+ "cefr": "B2",
+ "pos": "adverb",
+ "ipa": {
+  "uk": "/ˈræp.ɪd.li/",
+  "us": "/ˈræp.ɪd.li/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "adverb",
+   "senseEn": "in a fast or sudden way:",
+   "ipa": {
+    "uk": "ˈræp.ɪd.li",
+    "us": "ˈræp.ɪd.li"
+   },
+   "examples": [
+    "Things are changing very rapidly.",
+    "The country's oil reserves are rapidly declining."
+   ]
+  }
+ ]
+}

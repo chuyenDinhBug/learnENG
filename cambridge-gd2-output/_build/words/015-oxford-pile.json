@@ -1,0 +1,219 @@
+{
+ "id": "oxford-pile",
+ "lemma": "pile",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/paɪl/",
+  "us": "/paɪl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "noun",
+   "senseEn": "objects positioned one on top of another:",
+   "ipa": {
+    "uk": "paɪl",
+    "us": "paɪl"
+   },
+   "examples": [
+    "pile of A pile of books was stacked on the library counter.",
+    "a pile of dirty clothes"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B1",
+   "pos": "noun",
+   "senseEn": "a mass of something that has been placed somewhere:",
+   "ipa": {
+    "uk": "paɪl",
+    "us": "paɪl"
+   },
+   "examples": [
+    "pile of Workers began to move the large pile of sand from the pavement to the median."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a lot of something:",
+   "ipa": {
+    "uk": "paɪl",
+    "us": "paɪl"
+   },
+   "examples": [
+    "I've got a pile of things to do today."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a strong column or post of wood, metal, or concrete that is pushed into the ground to help support a building",
+   "ipa": {
+    "uk": "paɪl",
+    "us": "paɪl"
+   },
+   "examples": []
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the soft surface made by the ends of many short threads on a carpet or on cloth such as velvet:",
+   "ipa": {
+    "uk": "paɪl",
+    "us": "paɪl"
+   },
+   "examples": [
+    "deep-pile They put a luxurious deep-pile carpet in their living room."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a large building:",
+   "ipa": {
+    "uk": "paɪl",
+    "us": "paɪl"
+   },
+   "examples": [
+    "They've got a great big Victorian pile somewhere out in the country."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "→  haemorrhoids UK specialized :",
+   "ipa": {
+    "uk": "paɪl",
+    "us": "paɪl"
+   },
+   "examples": [
+    "Ask your pharmacist about the best treatment for piles.",
+    "They told us we'd get piles if we sat on the cold wall.",
+    "What's the best way to stop piles from itching?"
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to arrange objects into a pile:",
+   "ipa": {
+    "uk": "paɪl",
+    "us": "paɪl"
+   },
+   "examples": [
+    "pile something up We piled plenty of logs up next to the fire.",
+    "pile something on something Please pile your homework books neatly on the table as you leave.",
+    "be piled with The back seat of the car was piled with junk."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "(of a group of people) to move together, especially in an uncontrolled way:",
+   "ipa": {
+    "uk": "paɪl",
+    "us": "paɪl"
+   },
+   "examples": [
+    "pile in As soon as the train stopped, they all piled in.",
+    "pile out Four burly workmen piled out of the van.",
+    "A group of them had piled onto a truck, crowding on in such numbers that some were forced to sit on the roof."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a number of things lying on top of each other:",
+   "ipa": null,
+   "examples": [
+    "a pile of newspapers",
+    "After dinner there is always a pile of dishes to be washed."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "infml A pile or piles can also be a lot of something:",
+   "ipa": null,
+   "examples": [
+    "I’ve got piles of homework."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the soft surface of short threads on a carpet (= material for covering a floor) or on some types of cloth:",
+   "ipa": null,
+   "examples": [
+    "carpets with a deep pile"
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "(of a group of people) to move together, esp. in a way that is not organized:",
+   "ipa": null,
+   "examples": [
+    "About ten kids piled into the room, all talking at once.",
+    "Someone yelled \"Fire!\" and we all piled out into the street."
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to put (things) near or on top of each other, or to collect in this way:",
+   "ipa": null,
+   "examples": [
+    "[ I ] Magazines just pile up on my desk at work.",
+    "[ M ] I asked her to pile on extra potatoes."
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a large amount of something:",
+   "ipa": null,
+   "examples": [
+    "a pile of cash/money",
+    "consumers with piles of credit card debt",
+    "I have piles of paperwork to finish."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "at the bottom or top of a group of competing things:",
+   "ipa": null,
+   "examples": [
+    "Despite a shaky first quarter, the athletic shoe producer has once again emerged at the top of the pile."
+   ]
+  },
+  {
+   "id": 17,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "said when a store sells large amounts of a product at cheap prices, without spending effort or money on displays, advertising, etc.:",
+   "ipa": null,
+   "examples": [
+    "The discount grocer is once again thriving at the pile-it-high, sell-it-cheap end of the market."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "oxford-reward",
+ "lemma": "reward",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/rɪˈwɔːd/",
+  "us": "/rɪˈwɔːrd/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "idiom",
+   "senseEn": "something given in exchange for good behaviour or good work, etc.:",
+   "ipa": {
+    "uk": "rɪˈwɔːd",
+    "us": "rɪˈwɔːrd"
+   },
+   "examples": [
+    "reward for There's a reward for whoever finishes first.",
+    "reward of The rewards of motherhood outweigh the anguish.",
+    "reward system A satisfactory reward system enables management to get the desired outcomes from their employees."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B1",
+   "pos": "idiom",
+   "senseEn": "an amount of money given to someone who helps the police or who helps to return stolen property to its owner:",
+   "ipa": {
+    "uk": "rɪˈwɔːd",
+    "us": "rɪˈwɔːrd"
+   },
+   "examples": [
+    "reward for The police offered a reward for any information about the robbery."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "a feeling of pleasure in the body caused by an area of the brain being stimulated (= made to operate):",
+   "ipa": {
+    "uk": "rɪˈwɔːd",
+    "us": "rɪˈwɔːrd"
+   },
+   "examples": [
+    "Researchers once thought that dopamine was a simple pleasure switch, the body's own reward button.",
+    "reward system Endorphins play a role in the reward system which may explain why some people become addicted to consistent exercise."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to give someone a reward:",
+   "ipa": {
+    "uk": "rɪˈwɔːd",
+    "us": "rɪˈwɔːrd"
+   },
+   "examples": [
+    "reward someone for something The company rewarded him for his years of service with a grand farewell party and several presents.",
+    "All his hard work was rewarded (= was made worth it) when he saw his book in print.",
+    "reward something with something formal He rewarded their kindness with hostility and contempt."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "something given in exchange for a useful idea, good behavior, excellent work, etc.:",
+   "ipa": null,
+   "examples": [
+    "[ U ] Students hoped for more reward than an announcement in the school paper of their achievement.",
+    "[ C ] The rewards (= benefits) of motherhood outweigh the difficulties."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "A reward is also an amount of money given to someone who gives information about a crime to the police or who helps to return lost or stolen property to its owner.",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an advantage, for example more money or a better job, that someone receives if they are successful, work hard, etc.:",
+   "ipa": null,
+   "examples": [
+    "To compete with bigger players, small firms will need to share more of the risk and reward of the new market with partners.",
+    "Two firms each received £20,000 as a reward for their continued participation in the car-sharing scheme.",
+    "Achieving targets has become an increasingly significant component of management incentives and rewards."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "money that someone earns for doing a job, especially when this is a very large amount:",
+   "ipa": null,
+   "examples": [
+    "financial/economic/monetary rewards",
+    "big/huge/generous rewards",
+    "reap/receive/earn rewards The link between corporate performance and the big rewards reaped by directors should be more transparent."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "money that is earned from successful investments:",
+   "ipa": null,
+   "examples": [
+    "Some of these funds are high risk, but the potential rewards are enormous.",
+    "Another area which has reaped rewards for investors is the bond fund arena, which tends to be less volatile and lower risk than equity funds."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an amount of money that is given to someone who provides important information about something:",
+   "ipa": null,
+   "examples": [
+    "A four-figure reward for information was offered by a local businessman.",
+    "a $10,000/£50,000/€100,000, etc. reward",
+    "offer/put up a reward A series of high-profile ads in the newspapers offered a substantial reward to anyone who could help with the investigation."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to give a person, company, or organization money or other advantages because they have been successful:",
+   "ipa": null,
+   "examples": [
+    "The Industrial Exporter of the Year award will reward a company that has expanded outside the domestic market.",
+    "be rewarded (for sth) Managers who innovate and focus on economic profit will be rewarded.",
+    "reward sb for sth Bonuses are a management tool that reward employees for hard work."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "if investors are rewarded, they make a profit from their investments:",
+   "ipa": null,
+   "examples": [
+    "be rewarded with sth Anyone who bought the shares at 425.5p in November will have been rewarded with a 12% return."
+   ]
+  }
+ ]
+}

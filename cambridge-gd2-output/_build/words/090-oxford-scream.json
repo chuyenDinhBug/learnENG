@@ -1,0 +1,125 @@
+{
+ "id": "oxford-scream",
+ "lemma": "scream",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/skriːm/",
+  "us": "/skriːm/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "verb",
+   "senseEn": "to cry or say something loudly and usually on a high note, especially because of strong emotions such as fear, excitement, or anger:",
+   "ipa": {
+    "uk": "skriːm",
+    "us": "skriːm"
+   },
+   "examples": [
+    "A spider landed on her pillow and she screamed.",
+    "Through the smoke, the rescuers could hear people screaming for help.",
+    "He was screaming in/with pain and begging for anaesthetic."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "If a vehicle screams, it moves very quickly making a loud high sound:",
+   "ipa": {
+    "uk": "skriːm",
+    "us": "skriːm"
+   },
+   "examples": [
+    "The cars screamed round the bend/past the spectators."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to make a loud, high sound:",
+   "ipa": {
+    "uk": "skriːm",
+    "us": "skriːm"
+   },
+   "examples": [
+    "The ambulance raced round the corner with its tyres screaming."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "If a word or image screams (out), it gets attention because it is very big or easy to notice:",
+   "ipa": {
+    "uk": "skriːm",
+    "us": "skriːm"
+   },
+   "examples": [
+    "\"Latest Plane Disaster!\" screamed the newspaper headlines the next day."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B1",
+   "pos": "noun",
+   "senseEn": "a loud, high sound you make when very frightened, excited, or angry:",
+   "ipa": {
+    "uk": "skriːm",
+    "us": "skriːm"
+   },
+   "examples": [
+    "a scream of pain/rage/joy/laughter",
+    "No one heard their screams.",
+    "She let out a piercing/shrill scream."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person, thing, or situation that is very funny:",
+   "ipa": {
+    "uk": "skriːm",
+    "us": "skriːm"
+   },
+   "examples": [
+    "Jane's such a scream - her jokes have me in stitches."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to cry or say something loudly and usually on a high note, esp. because of strong emotions such as fear, excitement, or anger:",
+   "ipa": null,
+   "examples": [
+    "[ I ] The children screamed in delight as they sledded down the hill.",
+    "[ I ] Some people still trapped in the wreckage screamed for help."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "a loud high sound you make when you are frightened, excited, or angry:",
+   "ipa": null,
+   "examples": [
+    "screams of joy/laughter/pain"
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "slang A scream is someone or something that is very entertaining:",
+   "ipa": null,
+   "examples": [
+    "Josie’s a real scream – she’s never serious."
+   ]
+  }
+ ]
+}

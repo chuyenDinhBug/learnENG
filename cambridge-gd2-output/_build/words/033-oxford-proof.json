@@ -1,0 +1,144 @@
+{
+ "id": "oxford-proof",
+ "lemma": "proof",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/pruːf/",
+  "us": "/pruːf/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a fact or piece of information that shows that something exists or is true:",
+   "ipa": {
+    "uk": "pruːf",
+    "us": "pruːf"
+   },
+   "examples": [
+    "\"How old are you?\" \"21.\" \"Do you have any proof on you?\"",
+    "[ + that ] Do they have any proof that it was Hampson who stole the goods?",
+    "concrete proof I have a suspicion that he's having an affair, though I don't have any concrete (= definite) proof."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a logical argument that shows that a mathematical or scientific statement is correct:",
+   "ipa": {
+    "uk": "pruːf",
+    "us": "pruːf"
+   },
+   "examples": [
+    "mathematical proof Might a machine come up with mathematical proofs so far beyond our understanding that we simply have to defer to its genius?"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a printed copy of something that is examined and corrected before the final copies are printed:",
+   "ipa": {
+    "uk": "pruːf",
+    "us": "pruːf"
+   },
+   "examples": [
+    "I was busy correcting proofs."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "of the stated alcoholic strength, a higher number meaning a greater amount of alcohol:",
+   "ipa": {
+    "uk": "pruːf",
+    "us": "pruːf"
+   },
+   "examples": [
+    "It says on the bottle that it's 60 percent proof."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "providing protection against something:",
+   "ipa": {
+    "uk": "pruːf",
+    "us": "pruːf"
+   },
+   "examples": [
+    "proof against No household security devices are proof against (= protect completely against) the determined burglar.",
+    "Her virtue would be proof against his charms."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to treat a surface with a substance that will protect it against something, especially water",
+   "ipa": {
+    "uk": "pruːf",
+    "us": "pruːf"
+   },
+   "examples": []
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "protecting against, or not damaged by, a particular thing:",
+   "ipa": {
+    "uk": "-pruːf",
+    "us": "-pruːf"
+   },
+   "examples": [
+    "a bullet-proof vest",
+    "a waterproof/wind-proof jacket",
+    "frost-proof pots for the garden"
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "facts or documents that can be used to show that something is true:",
+   "ipa": null,
+   "examples": [
+    "You will need to have proof of citizenship in order to get a passport."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a printed copy of written material that is examined and corrected before final copies are printed:",
+   "ipa": null,
+   "examples": [
+    "Page proofs went out yesterday to all the contributors to the book."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the calculations that show how the solution to a mathematical problem or equation was reached",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a measure of the percentage of alcohol in an alcoholic drink, equal to twice the actual percentage of alcohol:",
+   "ipa": null,
+   "examples": [
+    "Liquor that is 50 proof is 25% alcohol."
+   ]
+  }
+ ]
+}

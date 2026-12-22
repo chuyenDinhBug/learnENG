@@ -1,0 +1,125 @@
+{
+ "id": "oxford-regard",
+ "lemma": "regard",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/rɪˈɡɑːd/",
+  "us": "/rɪˈɡɑːrd/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to consider or have an opinion about something or someone:",
+   "ipa": {
+    "uk": "rɪˈɡɑːd",
+    "us": "rɪˈɡɑːrd"
+   },
+   "examples": [
+    "regard something with something Environmentalists regard GM technology with suspicion.",
+    "regard someone as something Her parents always regarded her as the smartest of their children.",
+    "generally regarded He is generally regarded as the father of international law."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to look carefully at something or someone:",
+   "ipa": {
+    "uk": "rɪˈɡɑːd",
+    "us": "rɪˈɡɑːrd"
+   },
+   "examples": [
+    "regard someone with something The bird regarded me with suspicion as I walked up to its nest."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "in connection with:",
+   "ipa": {
+    "uk": "rɪˈɡɑːd",
+    "us": "rɪˈɡɑːrd"
+   },
+   "examples": [
+    "There is no problem as regards the financial arrangements."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "C1",
+   "pos": "idiom",
+   "senseEn": "respect or admiration for someone or something:",
+   "ipa": {
+    "uk": "rɪˈɡɑːd",
+    "us": "rɪˈɡɑːrd"
+   },
+   "examples": [
+    "hold someone in high regard The company holds her in high regard.",
+    "have regard for He has no regard for other people's feelings."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "in this particular way:",
+   "ipa": {
+    "uk": "rɪˈɡɑːd",
+    "us": "rɪˈɡɑːrd"
+   },
+   "examples": [
+    "The union is the largest in the country and in that regard is best placed to serve its members."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "greetings:",
+   "ipa": {
+    "uk": "rɪˈɡɑːd",
+    "us": "rɪˈɡɑːrd"
+   },
+   "examples": [
+    "give your regards Please give my regards to your mother if you see her."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to consider or think about something in a particular way, or to look carefully at someone or something:",
+   "ipa": null,
+   "examples": [
+    "Laura is highly regarded by her colleagues.",
+    "The dog regarded me with suspicion as I approached the door."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "used to send good wishes to someone at the end of a letter or an email, or to ask someone to give greetings to another person who is not present:",
+   "ipa": null,
+   "examples": [
+    "I look forward to hearing from you. With kind regards, David Price.",
+    "Please convey my regards to your boss."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "in connection with someone or something:",
+   "ipa": null,
+   "examples": [
+    "I am writing to you with regard to your letter of 15 March."
+   ]
+  }
+ ]
+}

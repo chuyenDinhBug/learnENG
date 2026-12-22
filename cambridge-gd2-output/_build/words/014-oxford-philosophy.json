@@ -1,0 +1,95 @@
+{
+ "id": "oxford-philosophy",
+ "lemma": "philosophy",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/fɪˈlɒs.ə.fi/",
+  "us": "/fɪˈlɑː.sə.fi/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the use of reason in understanding such things as the nature of the real world and existence, the use and limits of knowledge, and the principles of moral judgment:",
+   "ipa": {
+    "uk": "fɪˈlɒs.ə.fi",
+    "us": "fɪˈlɑː.sə.fi"
+   },
+   "examples": [
+    "René Descartes is regarded as the founder of modern philosophy."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a group of theories and ideas related to the understanding of a particular subject:",
+   "ipa": {
+    "uk": "fɪˈlɒs.ə.fi",
+    "us": "fɪˈlɑː.sə.fi"
+   },
+   "examples": [
+    "the philosophy of education/religion/science"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a particular system of beliefs, values, and principles:",
+   "ipa": {
+    "uk": "fɪˈlɒs.ə.fi",
+    "us": "fɪˈlɑː.sə.fi"
+   },
+   "examples": [
+    "the Ancient Greek philosophy of Stoicism"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "C1",
+   "pos": "noun",
+   "senseEn": "the way that someone thinks about life and deals with it:",
+   "ipa": {
+    "uk": "fɪˈlɒs.ə.fi",
+    "us": "fɪˈlɑː.sə.fi"
+   },
+   "examples": [
+    "philosophy of life Live now, pay later - that's my philosophy of life!"
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the study of the nature of reality and existence, of what it is possible to know, and of right and wrong behavior, or a particular set of beliefs of this type:",
+   "ipa": null,
+   "examples": [
+    "[ C ] the philosophy of Kant",
+    "[ U ] I’d like to take a course in philosophy next semester."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "The philosophy of a subject is a group of theories and ideas related to the understanding of that subject:",
+   "ipa": null,
+   "examples": [
+    "[ U ] the philosophy of language/science"
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "A philosophy is also the beliefs you have about how you should behave in particular situations in life:",
+   "ipa": null,
+   "examples": [
+    "[ C ] It was always my philosophy to pay my debts promptly."
+   ]
+  }
+ ]
+}

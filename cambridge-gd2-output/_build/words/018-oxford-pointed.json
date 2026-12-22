@@ -1,0 +1,48 @@
+{
+ "id": "oxford-pointed",
+ "lemma": "pointed",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/ˈpɔɪn.tɪd/",
+  "us": "/ˈpɔɪn.t̬ɪd/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "A pointed object has a thin, sharp end or becomes much narrower at one end:",
+   "ipa": {
+    "uk": "ˈpɔɪn.tɪd",
+    "us": "ˈpɔɪn.t̬ɪd"
+   },
+   "examples": [
+    "He's got funny little pointed ears."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "A pointed remark, question, or manner is intended as a criticism of the person it is directed to:",
+   "ipa": {
+    "uk": "ˈpɔɪn.tɪd",
+    "us": "ˈpɔɪn.t̬ɪd"
+   },
+   "examples": [
+    "My aunt made a few pointed remarks about my taste in clothes."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "intending criticism:",
+   "ipa": null,
+   "examples": [
+    "He made a pointed remark about her unwillingness to volunteer."
+   ]
+  }
+ ]
+}

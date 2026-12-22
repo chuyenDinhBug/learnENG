@@ -1,0 +1,117 @@
+{
+ "id": "oxford-principle",
+ "lemma": "principle",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈprɪn.sə.pəl/",
+  "us": "/ˈprɪn.sə.pəl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "noun",
+   "senseEn": "a basic idea or rule that explains or controls how something happens or works:",
+   "ipa": {
+    "uk": "ˈprɪn.sə.pəl",
+    "us": "ˈprɪn.sə.pəl"
+   },
+   "examples": [
+    "the principles of the criminal justice system",
+    "The country is run on socialist principles.",
+    "The machine works according to the principle of electromagnetic conduction."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "If you agree with or believe something in principle, you agree with the idea in general, although you might not support it in reality or in every situation:",
+   "ipa": {
+    "uk": "ˈprɪn.sə.pəl",
+    "us": "ˈprɪn.sə.pəl"
+   },
+   "examples": [
+    "In principle I agree with the idea, but in practice it's not always possible."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "a moral rule or standard of good behaviour:",
+   "ipa": {
+    "uk": "ˈprɪn.sə.pəl",
+    "us": "ˈprɪn.sə.pəl"
+   },
+   "examples": [
+    "She doesn't have any principles.",
+    "He was a man of principle.",
+    "Anyway, I can't deceive him - it's against all my principles."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a moral rule or standard of good behavior or fair dealing:",
+   "ipa": null,
+   "examples": [
+    "[ C ] His guiding principle is that everyone should have equal access to high-quality health care.",
+    "[ C ] He refused to compromise his principles."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "If you believe or act on principle, you are following a personal standard of behavior:",
+   "ipa": null,
+   "examples": [
+    "On principle, I never eat meat."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a basic truth that explains or controls how something happens or works:",
+   "ipa": null,
+   "examples": [
+    "the principles of Newtonian physics"
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "Someone who agrees to something in principle agrees with the idea, but may not agree with using the idea to bring about practical changes:",
+   "ipa": null,
+   "examples": [
+    "In principle I agree that mothers should spend as much time as possible with their young children, but it isn’t easy."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "if you agree with or believe something in principle, you agree with the idea in general, although you might not agree with all the details or support it in every situation:",
+   "ipa": null,
+   "examples": [
+    "In principle, we support the merger, but we think the value is insufficient.",
+    "The EU may also move to implement a ban on new investment, previously agreed in principle."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "if something should happen in principle, it should happen in theory although it does not in fact always happen or has not yet happened:",
+   "ipa": null,
+   "examples": [
+    "In principle, bonuses ought to fall when conditions get tough. In practice, they don't."
+   ]
+  }
+ ]
+}

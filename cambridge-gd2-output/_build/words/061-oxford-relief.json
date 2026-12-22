@@ -1,0 +1,146 @@
+{
+ "id": "oxford-relief",
+ "lemma": "relief",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/rɪˈliːf/",
+  "us": "/rɪˈliːf/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a feeling of happiness that something unpleasant has not happened or has ended:",
+   "ipa": {
+    "uk": "rɪˈliːf",
+    "us": "rɪˈliːf"
+   },
+   "examples": [
+    "[ + to infinitive ] It was such a relief to hear that Marta was found safe and well.",
+    "sense of relief After the exam, I felt an incredible sense of relief.",
+    "that is a relief \"James can't come tonight.\" \"Well, that's a relief!\""
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "food, money, or services that provide help for people in need:",
+   "ipa": {
+    "uk": "rɪˈliːf",
+    "us": "rɪˈliːf"
+   },
+   "examples": [
+    "relief operation The international relief operation is racing to improve shelter for hundreds of thousands of earthquake victims.",
+    "relief agency We work directly with relief agencies to help those in need.",
+    "relief supplies Relief supplies have been airlifted to the earthquake-stricken region."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "In baseball, if a pitcher (= a player who throws the ball) pitches in relief or pitches a number of innings of relief, they join the game and throw the ball after another pitcher has left the game:",
+   "ipa": {
+    "uk": "rɪˈliːf",
+    "us": "rɪˈliːf"
+   },
+   "examples": [
+    "pitch in relief He has never pitched in relief in his entire career.",
+    "inning of relief Lowe pitched three innings of relief."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a method of raising shapes above a flat surface so that they appear to stand out slightly from it:",
+   "ipa": {
+    "uk": "rɪˈliːf",
+    "us": "rɪˈliːf"
+   },
+   "examples": [
+    "in relief Coins have pictures on them in relief."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a sculpture made from a flat surface in which the forms are raised above the surface:",
+   "ipa": {
+    "uk": "rɪˈliːf",
+    "us": "rɪˈliːf"
+   },
+   "examples": [
+    "stone reliefs"
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "Relief also means the reduction or end of pain:",
+   "ipa": null,
+   "examples": [
+    "Aspirin may give you some relief."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "food, money, or services for people in need:",
+   "ipa": null,
+   "examples": [
+    "disaster relief"
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the building up of parts of a surface to form a picture or design that can be seen above the background, or a work of art made by this method:",
+   "ipa": null,
+   "examples": [
+    "[ C ] the reliefs of the Parthenon"
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "financial help that is given to people, companies, or countries that cannot pay their taxes or debts:",
+   "ipa": null,
+   "examples": [
+    "All of the more than 3 million people who file income taxes in Virginia will be eligible for the $100 relief when they file their returns for the last fiscal year.",
+    "Congress must reach consensus quickly on the issue of economic relief for the airline industry.",
+    "Satellite-television subscribers should get relief from some of the taxes on their monthly bills under new legislation."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "financial help that the government gives to people who are poor, unemployed, etc.:",
+   "ipa": null,
+   "examples": [
+    "grant/give/provide relief (to sb) Lawmakers are being lobbied by pressure groups, urging them to grant additional relief to seniors."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "money, food, and clothing that is sent to people who are in a difficult situation because of a war, flood, very bad storm, etc.:",
+   "ipa": null,
+   "examples": [
+    "How can we be sure that relief will help those who are most in need?",
+    "In the last five days we have undertaken a massive relief effort to bring water, medicine, and food to the refugees.",
+    "disaster/emergency/flood relief"
+   ]
+  }
+ ]
+}

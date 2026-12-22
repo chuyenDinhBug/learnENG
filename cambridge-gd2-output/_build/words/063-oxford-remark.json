@@ -1,0 +1,60 @@
+{
+ "id": "oxford-remark",
+ "lemma": "remark",
+ "cefr": "B2",
+ "pos": "phrasal verb",
+ "ipa": {
+  "uk": "/rɪˈmɑːk/",
+  "us": "/rɪˈmɑːrk/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "to give a spoken statement of an opinion or thought:",
+   "ipa": {
+    "uk": "rɪˈmɑːk",
+    "us": "rɪˈmɑːrk"
+   },
+   "examples": [
+    "[ + (that) ] Dr Johnson once remarked (that) \"When a man is tired of London, he is tired of life.\"",
+    "[ + that ] He remarked that she was looking thin."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "something that you say, giving your opinion about something or stating a fact:",
+   "ipa": {
+    "uk": "rɪˈmɑːk",
+    "us": "rɪˈmɑːrk"
+   },
+   "examples": [
+    "Her remarks on the employment question led to a heated discussion.",
+    "The children made rude remarks about the old man."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to give a spoken statement of an opinion or thought:",
+   "ipa": null,
+   "examples": [
+    "[ + (that) clause ] She remarked (that) she’d be home late."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "If you remark on something, you notice it and say something about it:",
+   "ipa": null,
+   "examples": [
+    "[ I ] All his friends remarked on the change in him."
+   ]
+  }
+ ]
+}

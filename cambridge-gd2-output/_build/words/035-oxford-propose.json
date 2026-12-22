@@ -1,0 +1,134 @@
+{
+ "id": "oxford-propose",
+ "lemma": "propose",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/prəˈpəʊz/",
+  "us": "/prəˈpoʊz/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to offer or suggest a possible plan or action for other people to consider:",
+   "ipa": {
+    "uk": "prəˈpəʊz",
+    "us": "prəˈpoʊz"
+   },
+   "examples": [
+    "[ + that ] I propose that we wait until the budget has been announced before committing ourselves to any expenditure.",
+    "[ + -ing verb ] He proposed dealing directly with the suppliers.",
+    "She proposed a boycott of the meeting."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to suggest someone for a position in, or as a member of, an organization:",
+   "ipa": {
+    "uk": "prəˈpəʊz",
+    "us": "prəˈpoʊz"
+   },
+   "examples": [
+    "To be nominated for union president you need one person to propose you and another to second you."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to ask someone to marry you:",
+   "ipa": {
+    "uk": "prəˈpəʊz",
+    "us": "prəˈpoʊz"
+   },
+   "examples": [
+    "propose to I remember the night your father proposed to me."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to ask people at a formal social occasion to express their good wishes or respect for someone by holding up their glasses, usually of alcohol, at the same time and then drinking from them:",
+   "ipa": {
+    "uk": "prəˈpəʊz",
+    "us": "prəˈpoʊz"
+   },
+   "examples": [
+    "propose a toast to Now, if you'd all please raise your glasses, I'd like to propose a toast to the bride and groom."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to intend to do something:",
+   "ipa": {
+    "uk": "prəˈpəʊz",
+    "us": "prəˈpoʊz"
+   },
+   "examples": [
+    "[ + to infinitive ] How do you propose to complete the project in such a short time?",
+    "[ + -ing verb ] How do you propose tackling this problem?",
+    "propose to I do not propose to reveal details at this stage."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to suggest or state (a possible plan or action) for consideration:",
+   "ipa": null,
+   "examples": [
+    "[ + to infinitive ] She proposed to keep the schools open all summer.",
+    "[ + that clause ] It has often been proposed that the president be elected by direct popular vote."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "If you propose to someone, you ask that person to marry you:",
+   "ipa": null,
+   "examples": [
+    "[ I ] She felt sure he was going to propose."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to give someone a plan or idea to consider:",
+   "ipa": null,
+   "examples": [
+    "She proposed a tax reform designed to make basic insurance more affordable.",
+    "propose to do sth He is proposing to reduce the government's inflation target from 2.5% to 2%.",
+    "propose doing sth They have proposed building a development of small, eco-friendly houses."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to suggest someone for a position or as a member of an organization:",
+   "ipa": null,
+   "examples": [
+    "To be nominated as chairman, you need one person to propose you and another to second you."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to formally suggest an idea at a meeting, and ask people to vote on it:",
+   "ipa": null,
+   "examples": [
+    "He proposed a motion that the chairman resign."
+   ]
+  }
+ ]
+}

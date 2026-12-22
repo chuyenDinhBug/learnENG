@@ -1,0 +1,238 @@
+{
+ "id": "oxford-rank",
+ "lemma": "rank",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ræŋk/",
+  "us": "/ræŋk/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "noun",
+   "senseEn": "a position in an organization, such as the army, showing the importance of the person having it:",
+   "ipa": {
+    "uk": "ræŋk",
+    "us": "ræŋk"
+   },
+   "examples": [
+    "senior/high/junior/low rank",
+    "He has just been promoted to the rank of captain.",
+    "Ministers of cabinet rank receive a higher salary than other ministers."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a particular position, higher or lower than others:",
+   "ipa": {
+    "uk": "ræŋk",
+    "us": "ræŋk"
+   },
+   "examples": [
+    "He's in the front/first rank of (= one of the best) international tennis players.",
+    "Consumer preferences were placed in rank order from 1 to 5."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the members of a group or organization:",
+   "ipa": {
+    "uk": "ræŋk",
+    "us": "ræŋk"
+   },
+   "examples": [
+    "party ranks Party ranks have swelled by nearly 300,000."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to be moved up from a low level position in an organization to a higher one:",
+   "ipa": {
+    "uk": "ræŋk",
+    "us": "ræŋk"
+   },
+   "examples": [
+    "He rose through the ranks to become a general."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a row, especially of people or things standing side by side:",
+   "ipa": {
+    "uk": "ræŋk",
+    "us": "ræŋk"
+   },
+   "examples": [
+    "The front rank of the riot squad raised their shields.",
+    "literary We could see nothing for miles but serried ranks (= many close rows) of fir trees."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a place where taxis wait for passengers:",
+   "ipa": {
+    "uk": "ræŋk",
+    "us": "ræŋk"
+   },
+   "examples": [
+    "There were no taxis at the taxi/cab rank."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "(especially of something bad) complete or extreme:",
+   "ipa": {
+    "uk": "ræŋk",
+    "us": "ræŋk"
+   },
+   "examples": [
+    "It was rank stupidity to drive so fast on an icy road.",
+    "The horse that won the race was a rank outsider."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "used to describe plants that grow too fast or too thickly, or an area covered by these:",
+   "ipa": {
+    "uk": "ræŋk",
+    "us": "ræŋk"
+   },
+   "examples": [
+    "The abandoned garden was rank with weeds."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "smelling strong and unpleasant:",
+   "ipa": {
+    "uk": "ræŋk",
+    "us": "ræŋk"
+   },
+   "examples": [
+    "His clothes were rank with sweat."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "C1",
+   "pos": "phrasal verb",
+   "senseEn": "to have a position higher or lower than others, or to be considered to have such a position:",
+   "ipa": {
+    "uk": "ræŋk",
+    "us": "ræŋk"
+   },
+   "examples": [
+    "A captain ranks (= has a position) above a lieutenant.",
+    "My entry was ranked third in the flower show.",
+    "She ranked the bottles in order of size along the shelf."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a position in relation to others higher or lower, showing the importance or authority of the person having it:",
+   "ipa": null,
+   "examples": [
+    "[ C ] You get more privileges if you have a higher rank.",
+    "[ U ] He rose quickly in rank."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "smelling very unpleasant:",
+   "ipa": null,
+   "examples": [
+    "a rank odor"
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a position in an organization such as the government, army, etc. that shows the importance of someone's job compared to other positions:",
+   "ipa": null,
+   "examples": [
+    "high/low/middle rank The committee usually consists of people of a higher rank than the person being interviewed.",
+    "a management/executive rank",
+    "the top/highest rank"
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a particular position in a list that shows how important, good, profitable, etc. something is compared to other things of the same type:",
+   "ipa": null,
+   "examples": [
+    "the first/top/highest rank of sth A big merger would put the firm into the first rank of global companies.",
+    "fall/slip in rank The fund has slipped in rank to eighth position in the Nasdaq.",
+    "the bottom/lowest rank"
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the ordinary employees in a company, rather than the managers:",
+   "ipa": null,
+   "examples": [
+    "Solidarity in the ranks has produced an agreement that protects jobs for our communities."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to keep moving up from a low position in an organization to higher ones:",
+   "ipa": null,
+   "examples": [
+    "He joined the company in 2000 and has been rising through the ranks ever since."
+   ]
+  },
+  {
+   "id": 17,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to have or be put into a position on a list of other similar things or people, that compares their importance, level of success, etc.:",
+   "ipa": null,
+   "examples": [
+    "rank third/thirtieth, etc. The chemical company will rank 17th among U.S. chemical companies based on sales.",
+    "be ranked third/thirtieth, etc. The Japan fund has gone from strength to strength and is ranked fourth in its sector.",
+    "rank (sth) among sth The district ranks among the bottom ten in the state for residents' income."
+   ]
+  },
+  {
+   "id": 18,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to make a list of things in order, comparing their importance, level of success, quality, etc.:",
+   "ipa": null,
+   "examples": [
+    "We rank a broad range of stocks using both value characteristics and growth characteristics.",
+    "When facing a number of challenges, it is often useful to rank their importance so appropriate attention can be provided.",
+    "rank sth according to/by sth Cities were ranked according to how many international conferences they hosted."
+   ]
+  }
+ ]
+}

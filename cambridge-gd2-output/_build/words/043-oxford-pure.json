@@ -1,0 +1,154 @@
+{
+ "id": "oxford-pure",
+ "lemma": "pure",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/pjʊər/",
+  "us": "/pjʊr/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "adjective",
+   "senseEn": "not mixed with anything else:",
+   "ipa": {
+    "uk": "pjʊər",
+    "us": "pjʊr"
+   },
+   "examples": [
+    "a pure cotton shirt",
+    "pure orange juice",
+    "pure English honey"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "A pure colour is not mixed with any other colour:",
+   "ipa": {
+    "uk": "pjʊər",
+    "us": "pjʊr"
+   },
+   "examples": [
+    "a swan's pure white plumage"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "A pure sound is clear and perfect:",
+   "ipa": {
+    "uk": "pjʊər",
+    "us": "pjʊr"
+   },
+   "examples": [
+    "the pure vocal tones of the choirboy"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B1",
+   "pos": "adjective",
+   "senseEn": "clean and free from harmful substances:",
+   "ipa": {
+    "uk": "pjʊər",
+    "us": "pjʊr"
+   },
+   "examples": [
+    "The mountain air was wonderfully pure.",
+    "Tap water is never chemically pure."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "complete; only:",
+   "ipa": {
+    "uk": "pjʊər",
+    "us": "pjʊr"
+   },
+   "examples": [
+    "It was pure coincidence/chance that we met.",
+    "This last month has been pure hell.",
+    "Her face had a look of pure delight."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "used to refer to an area of study that is studied only for the purpose of developing theories about it, not for the purpose of using those theories in a practical way:",
+   "ipa": {
+    "uk": "pjʊər",
+    "us": "pjʊr"
+   },
+   "examples": [
+    "pure mathematics",
+    "pure economics"
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "used after a noun to mean \"and nothing else\":",
+   "ipa": {
+    "uk": "pjʊər",
+    "us": "pjʊr"
+   },
+   "examples": [
+    "He is motivated by greed, pure and simple."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "behaving in a way that is morally good, especially in things related to sex:",
+   "ipa": {
+    "uk": "pjʊər",
+    "us": "pjʊr"
+   },
+   "examples": [
+    "I'm trying to think only pure thoughts.",
+    "He invited me up to his flat for coffee, but I didn't think that his motives were entirely pure.",
+    "In many cultures, it is considered important for a woman to keep herself pure (= not to have sex) until she marries."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "morally good, or relating to someone’s inner character:",
+   "ipa": null,
+   "examples": [
+    "His motives were pure, but his approach was tactless."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the quality or state of not being mixed with anything else:",
+   "ipa": null,
+   "examples": [
+    "The purity of the city’s water is checked regularly at its reservoirs."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the quality of having good morals and a good character:",
+   "ipa": null,
+   "examples": [
+    "purity of heart"
+   ]
+  }
+ ]
+}

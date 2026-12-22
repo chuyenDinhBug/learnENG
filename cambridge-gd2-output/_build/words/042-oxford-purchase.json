@@ -1,0 +1,101 @@
+{
+ "id": "oxford-purchase",
+ "lemma": "purchase",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˈpɜː.tʃəs/",
+  "us": "/ˈpɝː.tʃəs/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to buy something:",
+   "ipa": {
+    "uk": "ˈpɜː.tʃəs",
+    "us": "ˈpɝː.tʃəs"
+   },
+   "examples": [
+    "Tickets must be purchased two weeks in advance.",
+    "Except under clearly defined circumstances, it is illegal in Britain for a company to purchase its own shares.",
+    "She purchased her first house with the money."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "something that you buy:",
+   "ipa": {
+    "uk": "ˈpɜː.tʃəs",
+    "us": "ˈpɝː.tʃəs"
+   },
+   "examples": [
+    "How do you wish to pay for your purchases?",
+    "a major purchase"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the act of buying something:",
+   "ipa": {
+    "uk": "ˈpɜː.tʃəs",
+    "us": "ˈpɝː.tʃəs"
+   },
+   "examples": [
+    "New restrictions have been placed on the purchase of guns.",
+    "A house is the most expensive purchase that most people ever make.",
+    "No purchase is necessary for you to enter this competition."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a firm hold that allows someone or something to be pulled or lifted without sliding or falling:",
+   "ipa": {
+    "uk": "ˈpɜː.tʃəs",
+    "us": "ˈpɝː.tʃəs"
+   },
+   "examples": [
+    "Dancers use a special powder on their shoes to help them get a better purchase on the floor."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to buy something:",
+   "ipa": null,
+   "examples": [
+    "To qualify for this fare, you must purchase your ticket 21 days in advance."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "Purchase can also mean the act of buying:",
+   "ipa": null,
+   "examples": [
+    "[ U ] You can apply the value of your old car to the purchase of a new one."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to buy something:",
+   "ipa": null,
+   "examples": [
+    "Tickets must be purchased two weeks in advance.",
+    "purchase sth for $100/£2000, etc. The company was purchased for £3.5 billion.",
+    "purchase sth at sth Class A shares may be purchased at the offering price."
+   ]
+  }
+ ]
+}

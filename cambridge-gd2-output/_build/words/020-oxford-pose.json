@@ -1,0 +1,143 @@
+{
+ "id": "oxford-pose",
+ "lemma": "pose",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/pəʊz/",
+  "us": "/poʊz/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "verb",
+   "senseEn": "to cause something, especially a problem or difficulty:",
+   "ipa": {
+    "uk": "pəʊz",
+    "us": "poʊz"
+   },
+   "examples": [
+    "pose a threat Nuclear weapons pose a threat to everyone.",
+    "pose a risk The pollution levels can pose long-term risks to health.",
+    "pose a problem The mountain terrain poses particular problems for civil engineers."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C2",
+   "pos": "verb",
+   "senseEn": "to ask a question, especially in a formal situation such as a meeting:",
+   "ipa": {
+    "uk": "pəʊz",
+    "us": "poʊz"
+   },
+   "examples": [
+    "pose a question Can we go back to the question that Helena posed earlier?"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C1",
+   "pos": "verb",
+   "senseEn": "to move into and stay in a particular position, in order to be photographed, painted, etc.:",
+   "ipa": {
+    "uk": "pəʊz",
+    "us": "poʊz"
+   },
+   "examples": [
+    "pose for We all posed for our photographs next to the Statue of Liberty."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to pretend to be something that you are not or to have qualities that you do not have, in order to be admired or attract interest:",
+   "ipa": {
+    "uk": "pəʊz",
+    "us": "poʊz"
+   },
+   "examples": [
+    "He doesn't really know a thing about the theatre - he's just posing!"
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a particular position in which a person stands, sits, etc. in order to be photographed, painted, etc.:",
+   "ipa": {
+    "uk": "pəʊz",
+    "us": "poʊz"
+   },
+   "examples": [
+    "strike a pose He struck (= moved into) an elegant pose.",
+    "As an artist's model you have to hold a pose for hours at a time."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an occasion when someone pretends to have qualities that they do not have:",
+   "ipa": {
+    "uk": "pəʊz",
+    "us": "poʊz"
+   },
+   "examples": [
+    "She likes to appear as if she knows all about the latest films and art exhibitions, but it's all a pose (= she's pretending and it's not true)."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to cause something, esp. a problem or difficulty:",
+   "ipa": null,
+   "examples": [
+    "Does this defendant really pose a threat to the community?"
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "To pose a question is to bring attention to a problem, often in the form of a question:",
+   "ipa": null,
+   "examples": [
+    "Joanna poses the question, \"How do we accomplish these goals?\""
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to move into and stay in a particular position, usually so that you can be photographed or have your picture drawn or painted:",
+   "ipa": null,
+   "examples": [
+    "We all posed for our photographs in front of the Lincoln Memorial."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to pretend to be someone else in order to deceive others:",
+   "ipa": null,
+   "examples": [
+    "The detective posed as a sailor to try to catch the smugglers."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the position in which someone stands or sits when posing:",
+   "ipa": null,
+   "examples": [
+    "Can you hold that pose?"
+   ]
+  }
+ ]
+}

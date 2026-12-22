@@ -1,0 +1,5654 @@
+[
+  {
+    "id": "oxford-emergency",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-emotion",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-employment",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-encourage",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-enemy",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-engaged",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-engineering",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-entertain",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-entertainment",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-entrance",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-entry",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-environmental",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-episode",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-equal",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-equally",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-escape",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-essential",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-eventually",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-examine",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-exchange",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-excitement",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-exhibition",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-expand",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-expected",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-expedition",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-experienced",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-explode",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-explore",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-explosion",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-export",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fairly",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-familiar",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fancy",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fascinating",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fashionable",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fasten",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-favour",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fence",
+    "senses": [
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fighting",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-file",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-financial",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fitness",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fixed",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-flag",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-flood",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-flour",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-flow",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fold",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-folk",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-force",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-forever",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-frame",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-freeze",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-frequently",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-friendship",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-frighten",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-frightened",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-frightening",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-frozen",
+    "senses": [
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fry",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fuel",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-function",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-fur",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-garage",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-gather",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-generally",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-generation",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-generous",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-gentle",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-gentleman",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-ghost",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-giant",
+    "senses": [
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-glad",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-global",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-glove",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-goods",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-grade",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-graduate",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-grain",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-grateful",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-growth",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-guard",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-guilty",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-hang",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-happiness",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-hardly",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-headline",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-heating",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-heavily",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-helicopter",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-highlight",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-highly",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-hire",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-historic",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-historical",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-honest",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-horrible",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-horror",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-host",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-hunt",
+    "senses": [
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": []
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          "",
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      },
+      {
+        "vi": "",
+        "examples": [
+          ""
+        ]
+      }
+    ]
+  }
+]

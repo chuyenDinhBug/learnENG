@@ -1,0 +1,98 @@
+{
+ "id": "oxford-select",
+ "lemma": "select",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/sɪˈlekt/",
+  "us": "/səˈlekt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "idiom",
+   "senseEn": "to choose a small number of things, or to choose by making careful decisions:",
+   "ipa": {
+    "uk": "sɪˈlekt",
+    "us": "səˈlekt"
+   },
+   "examples": [
+    "There was a choice of four prizes, and the winner could select one of them.",
+    "A mouse is a device which makes it easier to select different options from computer menus.",
+    "How do you select people for promotion?"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "of only the best type or highest quality, and usually small in size or amount:",
+   "ipa": {
+    "uk": "sɪˈlekt",
+    "us": "səˈlekt"
+   },
+   "examples": [
+    "It's a very select club - I've been trying unsuccessfully to join it for years.",
+    "These activities should be available to all students, not just a select few.",
+    "Hamilton lives in a very select part of Boston."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to choose something, or to make a choice:",
+   "ipa": null,
+   "examples": [
+    "[ T ] They have the option of selecting the school that they want their kids to go to.",
+    "[ I ] You can select from among the offerings shown on this screen."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "the best of its type or highest in quality:",
+   "ipa": null,
+   "examples": [
+    "select fruit/school",
+    "a select group of people"
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to choose someone or something from a group of people or things after careful thought:",
+   "ipa": null,
+   "examples": [
+    "The role of marketing is to select the target markets.",
+    "select sth/sb as sth The bank has just been selected as the preferred bidder for Brussels International Airport.",
+    "select sth/sb for sth The application form will be used to select candidates for interview."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to choose something from a computer menu (= list), or to mark something that you have chosen on a computer screen:",
+   "ipa": null,
+   "examples": [
+    "Open Outlook on the first machine and select File Import and Export to launch the program.",
+    "Select the text you want to copy and press Control-C."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "of only the best type or highest quality, and usually small in amount:",
+   "ipa": null,
+   "examples": [
+    "Historically, stamp duty has been paid by fund managers and a select few private investors.",
+    "The products will be sold at a select group of specialist stores."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "oxford-relatively",
+ "lemma": "relatively",
+ "cefr": "B2",
+ "pos": "adverb",
+ "ipa": {
+  "uk": "/ˈrel.ə.tɪv.li/",
+  "us": "/ˈrel.ə.t̬ɪv.li/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "adverb",
+   "senseEn": "quite good, bad, etc. in comparison with other similar things or with what you expect:",
+   "ipa": {
+    "uk": "ˈrel.ə.tɪv.li",
+    "us": "ˈrel.ə.t̬ɪv.li"
+   },
+   "examples": [
+    "He's a relatively good squash player.",
+    "There was relatively little violence."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adverb",
+   "senseEn": "said when you are judging one thing in comparison with other things:",
+   "ipa": {
+    "uk": "ˈrel.ə.tɪv.li",
+    "us": "ˈrel.ə.t̬ɪv.li"
+   },
+   "examples": [
+    "Relatively speaking, it's a fairly poor country."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adverb",
+   "senseEn": "in comparison with other similar things or with what you expect:",
+   "ipa": null,
+   "examples": [
+    "A few states across the country have remained in relatively good shape.",
+    "relatively few/little Scottish businesses have relatively few problems with skill levels in the workforce compared to the rest of Britain.",
+    "relatively low/high/weak Interest rate levels are expected to remain relatively low."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adverb",
+   "senseEn": "used to say that your opinion or description of something is true when it is compared to other things of a similar type:",
+   "ipa": null,
+   "examples": [
+    "The payout was, relatively speaking, a cheap solution."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "oxford-sequence",
+ "lemma": "sequence",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈsiː.kwəns/",
+  "us": "/ˈsiː.kwəns/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "a series of related things or events, or the order in which they follow each other:",
+   "ipa": {
+    "uk": "ˈsiː.kwəns",
+    "us": "ˈsiː.kwəns"
+   },
+   "examples": [
+    "sequence of events The first chapter describes the strange sequence of events that led to his death.",
+    "Is there a particular sequence in which you have to perform these tasks?",
+    "in sequence For the sake of convenience the photographs are shown in chronological sequence (= in the order in which they were taken)."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a series of notes that is performed more than once at a higher or lower pitch (= level):",
+   "ipa": {
+    "uk": "ˈsiː.kwəns",
+    "us": "ˈsiː.kwəns"
+   },
+   "examples": [
+    "The repeating sequences of music never came out the same way twice.",
+    "His compositions employ numerous harmonic, melodic, and chordal sequences."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a part of a film that shows a particular event or a related series of events:",
+   "ipa": {
+    "uk": "ˈsiː.kwəns",
+    "us": "ˈsiː.kwəns"
+   },
+   "examples": [
+    "opening sequence The movie's opening sequence is of a very unpleasant murder."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the arrangement of nucleotide bases (= types of chemicals that combine to form DNA) that is different in every living thing and gives it its own characteristics:",
+   "ipa": {
+    "uk": "ˈsiː.kwəns",
+    "us": "ˈsiː.kwəns"
+   },
+   "examples": [
+    "Genes are precise sequences of the four component chemicals arrayed along chromosomes.",
+    "gene sequence Generally speaking, the more closely related the species, the more similar their gene sequences.",
+    "genetic sequence The company deciphered the genetic sequence of the HIV virus."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to combine things in a particular order, or discover the order in which they are combined:",
+   "ipa": {
+    "uk": "ˈsiː.kwəns",
+    "us": "ˈsiː.kwəns"
+   },
+   "examples": [
+    "They discussed how to sequence the steps in the plan.",
+    "The reading books have been sequenced in order of difficulty."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to discover the order in which nucleotides (= chemical substances) are combined within DNA:",
+   "ipa": {
+    "uk": "ˈsiː.kwəns",
+    "us": "ˈsiː.kwəns"
+   },
+   "examples": [
+    "Researchers sequenced the full genome of a rat."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a series of related things or events, or the order in which things or events follow each other:",
+   "ipa": null,
+   "examples": [
+    "[ C ] The first chapter describes the strange sequence of events that led to his death.",
+    "[ C ] The test papers were not in the correct alphabetical sequence."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "A gene sequence is the order in which the bases (= chemical substances) in DNA are arranged in a particular gene (= chemical pattern the controls the characteristics of living things).",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a series of related things or events, or the order in which they happen:",
+   "ipa": null,
+   "examples": [
+    "In a strange sequence of events, the chairman sued the union and the shareholder.",
+    "in sequence The program goes through the data in sequence."
+   ]
+  }
+ ]
+}

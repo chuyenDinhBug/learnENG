@@ -1,0 +1,65 @@
+{
+ "id": "oxford-preparation",
+ "lemma": "preparation",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˌprep.ərˈeɪ.ʃən/",
+  "us": "/ˌprep.əˈreɪ.ʃən/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "noun",
+   "senseEn": "the things that you do or the time that you spend preparing for something:",
+   "ipa": {
+    "uk": "ˌprep.ərˈeɪ.ʃən",
+    "us": "ˌprep.əˈreɪ.ʃən"
+   },
+   "examples": [
+    "do preparation for The teacher didn't seem to have done much preparation for the class.",
+    "The team blamed injuries and lack of preparation for their loss.",
+    "in the preparation of Yasmin assisted in the preparation of this article."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "plans or arrangements that you make to prepare for something:",
+   "ipa": {
+    "uk": "ˌprep.ərˈeɪ.ʃən",
+    "us": "ˌprep.əˈreɪ.ʃən"
+   },
+   "examples": [
+    "[ + to infinitive ] We are making preparations to fly Mr Goodall to the nearest hospital."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a mixture of substances, often for use as a medicine:",
+   "ipa": {
+    "uk": "ˌprep.ərˈeɪ.ʃən",
+    "us": "ˌprep.əˈreɪ.ʃən"
+   },
+   "examples": [
+    "a preparation for nappy rash"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the state of being ready for something that will happen, or an action taken to become ready:",
+   "ipa": null,
+   "examples": [
+    "[ U ] The teacher said my preparation for the exam was inadequate.",
+    "[ C ] By the next morning our preparations for the storm were complete.",
+    "[ U ] A platform had been set up in preparation for the ceremony."
+   ]
+  }
+ ]
+}

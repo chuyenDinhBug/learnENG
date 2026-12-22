@@ -1,0 +1,37 @@
+{
+ "id": "oxford-psychology",
+ "lemma": "psychology",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/saɪˈkɒl.ə.dʒi/",
+  "us": "/saɪˈkɑː.lə.dʒi/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the scientific study of the way the human mind works and how it influences behaviour, or the influence of a particular person's character on their behaviour:",
+   "ipa": {
+    "uk": "saɪˈkɒl.ə.dʒi",
+    "us": "saɪˈkɑː.lə.dʒi"
+   },
+   "examples": [
+    "She studied psychology at Harvard.",
+    "I'm a lecturer in psychology at Aberdeen University.",
+    "child psychology"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the scientific study of how the mind works and how it influences behavior, or the influence of character on a particular person’s behavior:",
+   "ipa": null,
+   "examples": [
+    "She took a course in abnormal psychology."
+   ]
+  }
+ ]
+}

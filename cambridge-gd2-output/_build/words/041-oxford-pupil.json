@@ -1,0 +1,69 @@
+{
+ "id": "oxford-pupil",
+ "lemma": "pupil",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈpjuː.pəl/",
+  "us": "/ˈpjuː.pəl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "A2",
+   "pos": "noun",
+   "senseEn": "a person, especially a child at school, who is being taught:",
+   "ipa": {
+    "uk": "ˈpjuː.pəl",
+    "us": "ˈpjuː.pəl"
+   },
+   "examples": [
+    "a second-year pupil",
+    "a primary-school pupil",
+    "The school has over 400 pupils."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone who is being taught a skill, especially painting or music, by an expert:",
+   "ipa": {
+    "uk": "ˈpjuː.pəl",
+    "us": "ˈpjuː.pəl"
+   },
+   "examples": [
+    "The painting is believed to be by a pupil of Titian."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the circular black area in the centre of an eye, through which light enters:",
+   "ipa": {
+    "uk": "ˈpjuː.pəl",
+    "us": "ˈpjuː.pəl"
+   },
+   "examples": [
+    "Pupils contract in bright light, and dilate in darkness."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person who is being taught, esp. a child at school",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the circular, black area in the center of the eye that gets larger and smaller and lets in light",
+   "ipa": null,
+   "examples": []
+  }
+ ]
+}

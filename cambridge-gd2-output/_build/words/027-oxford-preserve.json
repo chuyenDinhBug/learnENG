@@ -1,0 +1,120 @@
+{
+ "id": "oxford-preserve",
+ "lemma": "preserve",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/prɪˈzɜːv/",
+  "us": "/prɪˈzɝːv/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to keep something as it is, especially in order to prevent it from decaying or being damaged or destroyed:",
+   "ipa": {
+    "uk": "prɪˈzɜːv",
+    "us": "prɪˈzɝːv"
+   },
+   "examples": [
+    "to preserve the environment",
+    "We want to preserve the character of the town while improving the facilities.",
+    "The agreement preserved our right to limit trade in endangered species."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to treat food in a particular way so that it can be kept for a long time without going bad:",
+   "ipa": {
+    "uk": "prɪˈzɜːv",
+    "us": "prɪˈzɝːv"
+   },
+   "examples": [
+    "preserved fruit",
+    "be preserved in The olives are usually preserved in wine, vinegar, or olive oil."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a food made from fruit or vegetables boiled with sugar and water until it becomes a firm sauce:",
+   "ipa": {
+    "uk": "prɪˈzɜːv",
+    "us": "prɪˈzɝːv"
+   },
+   "examples": [
+    "apricot preserve",
+    "jars of preserves"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an activity that only one person or a particular type of person does or is responsible for:",
+   "ipa": {
+    "uk": "prɪˈzɜːv",
+    "us": "prɪˈzɝːv"
+   },
+   "examples": [
+    "preserve of Owning racehorses is the preserve of the rich.",
+    "Sport used to be a male preserve."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a reserve",
+   "ipa": {
+    "uk": "prɪˈzɜːv",
+    "us": "prɪˈzɝːv"
+   },
+   "examples": []
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to keep something as it is, esp. in order to prevent it from decaying or to protect it from being damaged or destroyed:",
+   "ipa": null,
+   "examples": [
+    "The committee will suggest ways to preserve historically important buildings in the downtown area."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "To preserve food is to treat it in a particular way so it can be kept for a long time without going bad:",
+   "ipa": null,
+   "examples": [
+    "My grandmother preserved cherries in syrup."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an area of land kept in its natural state, esp. for hunting and fishing or for raising animals and fish:",
+   "ipa": null,
+   "examples": [
+    "a wildlife preserve"
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "fruit cooked with sugar:",
+   "ipa": null,
+   "examples": [
+    "apricot preserves"
+   ]
+  }
+ ]
+}

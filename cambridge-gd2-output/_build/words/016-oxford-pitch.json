@@ -1,0 +1,362 @@
+{
+ "id": "oxford-pitch",
+ "lemma": "pitch",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/pɪtʃ/",
+  "us": "/pɪtʃ/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an area painted with lines for playing particular sports, especially football:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "football pitch",
+    "hockey pitch The sports club has four squash courts, eight tennis courts, and two hockey pitches.",
+    "cricket pitch The groundsman was cutting the grass on the cricket pitch."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the level or degree of something:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "If you teach children and adults in the same class, it's difficult to get the pitch (= level of difficulty or interest) right.",
+    "That June, the pitch of the local anti-pipeline campaign was turned up."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the level of a feeling:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "such a pitch By this time their disagreement had reached such a pitch that there was no hope of an amicable conclusion.",
+    "at fever pitch The children were at fever pitch (= very excited) the day before the party."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the degree to which a sound or a musical note is high or low:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "The piano and organ were tuned to the same pitch.",
+    "Parts of the right brain that are sensitive to pitch in music play the same role in speech."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a speech or act that attempts to persuade someone to buy or do something:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "The man in the shop gave me his pitch about quality and reliability.",
+    "sales pitch I try to adapt my sales pitch for different markets.",
+    "make a pitch for She made a pitch for the job but she didn't get it."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a place in a public area where a person regularly sells goods or performs:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "The flower seller was at his usual pitch outside the station."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the amount of slope, especially of a roof:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "steep/high/gentle/low pitch This roof has a very steep/high/gentle/low pitch."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a thick, black substance that was used in the past to make wooden ships and buildings waterproof",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": []
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a throw in a baseball game:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "a good/bad pitch"
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the piece of ground on which you can put up a tent, park a caravan, etc.:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "We chose a large level grassy pitch for our caravan."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to move or be moved suddenly, especially by throwing or being thrown:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "pitch something into something She pitched the stone into the river.",
+    "The ball pitched (= landed) short.",
+    "be pitched (forward) onto The bike hit a rut and I was pitched (forward) onto the road."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "in baseball, to throw a ball towards the player with the bat in order for them to try to hit it:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "Who will be pitching first for the White Sox this evening?"
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to put up a tent and make it ready to use:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "We pitched camp/our tent in the shade."
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to express or set something at a particular level:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "pitch something at something A teacher's got to pitch a lesson at the right level for the students."
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to set the degree to which a sound or musical note is high or low:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "The tune was pitched (= the notes in it were) too high for me to reach the top notes."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to try to persuade someone to do something:",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": [
+    "pitch something to someone She pitched her idea to me over a business lunch.",
+    "pitch for They are pitching for business at the moment."
+   ]
+  },
+  {
+   "id": 17,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to slope",
+   "ipa": {
+    "uk": "pɪtʃ",
+    "us": "pɪtʃ"
+   },
+   "examples": []
+  },
+  {
+   "id": 18,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to throw something, esp. forcefully:",
+   "ipa": null,
+   "examples": [
+    "She pitched a stone into the river."
+   ]
+  },
+  {
+   "id": 19,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "(in baseball) to throw a baseball toward a player from the opposing team who tries to hit it with a baseball bat",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 20,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to fall suddenly:",
+   "ipa": null,
+   "examples": [
+    "[ T ] The bus stopped suddenly, pitching everyone forward."
+   ]
+  },
+  {
+   "id": 21,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to raise a tent and fix it in place:",
+   "ipa": null,
+   "examples": [
+    "We pitched our tent in a sheltered area."
+   ]
+  },
+  {
+   "id": 22,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the degree to which a sound or a musical note has a high or low quality",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 23,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a speech that attempts to persuade someone to buy or do something:",
+   "ipa": null,
+   "examples": [
+    "a sales pitch"
+   ]
+  },
+  {
+   "id": 24,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the degree of slope, esp. of a roof",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 25,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a thick, black, sticky substance used to make ships and roofs waterproof, and to cover cracks in roads",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 26,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "field",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 27,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the words or speech someone, especially a salesperson, uses to persuade someone to buy, do, or use something:",
+   "ipa": null,
+   "examples": [
+    "Investors liked the pitch and agreed to back the start-up company.",
+    "make a pitch for sth A special team was sent to make a pitch for the new car plant to be built in Germany."
+   ]
+  },
+  {
+   "id": 28,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to set a price at a particular level:",
+   "ipa": null,
+   "examples": [
+    "Shares were eventually pitched at 100p when they began trading at the beginning of June.",
+    "The video game didn't succeed because prices were pitched too high."
+   ]
+  },
+  {
+   "id": 29,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to plan or design something in a way that will attract a particular group of people:",
+   "ipa": null,
+   "examples": [
+    "pitch sth at sb The issue was pitched at investors hoping to gain exposure to smaller companies in the US."
+   ]
+  },
+  {
+   "id": 30,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to try to persuade someone to buy your products or services or choose you to do some work for them:",
+   "ipa": null,
+   "examples": [
+    "pitch for sth The agency had already pitched for the bank's $5 million advertising account on two previous occasions.",
+    "She was given 15 minutes to pitch her idea for a new project."
+   ]
+  }
+ ]
+}

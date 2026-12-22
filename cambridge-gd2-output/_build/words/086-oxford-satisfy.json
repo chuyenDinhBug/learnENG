@@ -1,0 +1,85 @@
+{
+ "id": "oxford-satisfy",
+ "lemma": "satisfy",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/ˈsæt.ɪs.faɪ/",
+  "us": "/ˈsæt̬.ɪs.faɪ/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to please someone by giving them what they want or need:",
+   "ipa": {
+    "uk": "ˈsæt.ɪs.faɪ",
+    "us": "ˈsæt̬.ɪs.faɪ"
+   },
+   "examples": [
+    "They have 31 flavours of ice cream - enough to satisfy everyone!",
+    "Come on, satisfy my curiosity (= tell me what I want to know) - what happened last night?"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C1",
+   "pos": "verb",
+   "senseEn": "to have or provide something that is needed or wanted:",
+   "ipa": {
+    "uk": "ˈsæt.ɪs.faɪ",
+    "us": "ˈsæt̬.ɪs.faɪ"
+   },
+   "examples": [
+    "She satisfies all the requirements for the job."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to make someone believe that something is true:",
+   "ipa": {
+    "uk": "ˈsæt.ɪs.faɪ",
+    "us": "ˈsæt̬.ɪs.faɪ"
+   },
+   "examples": [
+    "His explanation satisfied the court.",
+    "[ + (that) ] I satisfied myself (that) I had locked the door.",
+    "formal The authorities were satisfied of (= they accepted) the seriousness of his situation."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to please someone by giving the person something that is wanted or needed, or to make someone feel pleased because a particular desired result has happened:",
+   "ipa": null,
+   "examples": [
+    "Giving the baby her bottle seemed to satisfy her, and she stopped crying.",
+    "I am not really satisfied with the job you did."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "To satisfy a standard is to show that you are qualified for it:",
+   "ipa": null,
+   "examples": [
+    "I’d like to go to that college if I can satisfy the entrance requirements."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "To be satisfied is also to be sure, with all your doubts removed:",
+   "ipa": null,
+   "examples": [
+    "[ + that clause ] I’m satisfied that the doctors did all they could to save her."
+   ]
+  }
+ ]
+}

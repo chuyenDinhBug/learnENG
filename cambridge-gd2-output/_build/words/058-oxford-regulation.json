@@ -1,0 +1,109 @@
+{
+ "id": "oxford-regulation",
+ "lemma": "regulation",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˌreɡ.jəˈleɪ.ʃən/",
+  "us": "/ˌreɡ.jəˈleɪ.ʃən/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an official rule:",
+   "ipa": {
+    "uk": "ˌreɡ.jəˈleɪ.ʃən",
+    "us": "ˌreɡ.jəˈleɪ.ʃən"
+   },
+   "examples": [
+    "safety/health/traffic/fire/security regulations",
+    "rules and regulations The correct procedure is laid down in the rules and regulations."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the act of controlling something:",
+   "ipa": {
+    "uk": "ˌreɡ.jəˈleɪ.ʃən",
+    "us": "ˌreɡ.jəˈleɪ.ʃən"
+   },
+   "examples": [
+    "regulation of They are demanding tighter regulation of the marketing of alcohol to teenagers.",
+    "The thermostat allows regulation of the temperature to a fine degree.",
+    "Regulation of your emotions is important in a business context."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "according to the rules or the usual way of doing things:",
+   "ipa": {
+    "uk": "ˌreɡ.jəˈleɪ.ʃən",
+    "us": "ˌreɡ.jəˈleɪ.ʃən"
+   },
+   "examples": [
+    "businessmen in their regulation pinstripe suits",
+    "It's regulation to wear suits at the office.",
+    "a regulation football pitch"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the chemical and nerve processes that allow people to adjust to changes in themselves and their environment so that they can continue to live",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the rules or systems that are used by a person or organization to control an activity or process, or the action of controlling the activity or process:",
+   "ipa": null,
+   "examples": [
+    "[ C ] federal safety regulations",
+    "[ U ] She favors government regulation of health-care systems."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an official rule or law:",
+   "ipa": null,
+   "examples": [
+    "They are introducing new policies and regulations for e-commerce.",
+    "environmental/safety/ import regulations",
+    "There are far too many rules and regulations."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the activity of checking that a business is following official rules or laws:",
+   "ipa": null,
+   "examples": [
+    "This affects the operation and regulation of the accounting profession.",
+    "They are looking at the replacement of government regulation by self-regulation and market mechanisms."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "used to describe official clothes or equipment used by people in a particular type of work:",
+   "ipa": null,
+   "examples": [
+    "All flight attendants are required to wear regulation uniform.",
+    "Security staff are issued with regulation kit."
+   ]
+  }
+ ]
+}

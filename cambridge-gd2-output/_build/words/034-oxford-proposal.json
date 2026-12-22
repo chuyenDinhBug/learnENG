@@ -1,0 +1,70 @@
+{
+ "id": "oxford-proposal",
+ "lemma": "proposal",
+ "cefr": "B2",
+ "pos": "phrasal verb",
+ "ipa": {
+  "uk": "/prəˈpəʊ.zəl/",
+  "us": "/prəˈpoʊ.zəl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "a suggestion, sometimes a written one:",
+   "ipa": {
+    "uk": "prəˈpəʊ.zəl",
+    "us": "prəˈpoʊ.zəl"
+   },
+   "examples": [
+    "Congress has rejected the latest economic proposal put forward by the President.",
+    "[ + to infinitive ] There has been an angry reaction to the government's proposal to reduce unemployment benefit.",
+    "Have you read Steve's proposals for the new project?"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "an offer of marriage",
+   "ipa": {
+    "uk": "prəˈpəʊ.zəl",
+    "us": "prəˈpoʊ.zəl"
+   },
+   "examples": []
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a suggestion for a possible plan or action:",
+   "ipa": null,
+   "examples": [
+    "The president’s proposal was to tax a percentage of Social Security benefits for high-income people."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a formal suggestion, plan, or idea, often a written one:",
+   "ipa": null,
+   "examples": [
+    "a proposal for sth The Senate rejected the proposal for a rise in Brazil's minimum wage.",
+    "a proposal to do sth Management has made proposals to cap overtime.",
+    "make/put forward/submit a proposal Nine other firms submitted proposals for the Navy complex."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an official document in which you give information about yourself and your property for an insurance agreement:",
+   "ipa": null,
+   "examples": [
+    "Once you have completed the on-screen proposal form, the premium and cover details are sent to you by e-mail."
+   ]
+  }
+ ]
+}

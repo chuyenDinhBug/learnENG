@@ -1,0 +1,285 @@
+{
+ "id": "oxford-secure",
+ "lemma": "secure",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/sɪˈkjʊər/",
+  "us": "/səˈkjʊr/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "positioned or fixed firmly and correctly and therefore not likely to move, fall, or break:",
+   "ipa": {
+    "uk": "sɪˈkjʊər",
+    "us": "səˈkjʊr"
+   },
+   "examples": [
+    "That ladder doesn't look very secure to me.",
+    "Check that all windows and doors are secure."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "likely to continue and not fail or be lost:",
+   "ipa": {
+    "uk": "sɪˈkjʊər",
+    "us": "səˈkjʊr"
+   },
+   "examples": [
+    "Her promotion has made her position in the company more secure.",
+    "The museum has been promised $22 million by the government, so its future is relatively secure.",
+    "She's just left a secure job to start her own company."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "(especially of objects, situations, etc.) able to avoid being harmed by any risk, danger, or threat:",
+   "ipa": {
+    "uk": "sɪˈkjʊər",
+    "us": "səˈkjʊr"
+   },
+   "examples": [
+    "Car manufacturers ought to produce vehicles that are more secure against theft.",
+    "Endangered species need to be kept secure from poachers.",
+    "We've done everything we can to make the house as secure as possible."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "(of a computer or phone connection, etc.) safe or protected, for example against someone stealing information:",
+   "ipa": {
+    "uk": "sɪˈkjʊər",
+    "us": "səˈkjʊr"
+   },
+   "examples": [
+    "He spoke to the president on a secure phone line.",
+    "The data sent and received is encrypted to ensure secure communications."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "A secure place is one that it is difficult to get out of or escape from:",
+   "ipa": {
+    "uk": "sɪˈkjʊər",
+    "us": "səˈkjʊr"
+   },
+   "examples": [
+    "He killed the man just a month after his release from a secure psychiatric hospital.",
+    "At the age of 14 he was placed in secure accommodation."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "not doubting or being worried about yourself and your personal relationships:",
+   "ipa": {
+    "uk": "sɪˈkjʊər",
+    "us": "səˈkjʊr"
+   },
+   "examples": [
+    "Children need to feel secure in order to do well at school."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to get something, sometimes with difficulty:",
+   "ipa": {
+    "uk": "sɪˈkjʊər",
+    "us": "səˈkjʊr"
+   },
+   "examples": [
+    "He was disappointed by his failure to secure the top job with the bank.",
+    "The change in the law will make it harder for the police to secure convictions."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to make certain something is protected from danger or risk:",
+   "ipa": {
+    "uk": "sɪˈkjʊər",
+    "us": "səˈkjʊr"
+   },
+   "examples": [
+    "The building has only one main entrance and would be easy to secure (against/from intruders).",
+    "This form of investment is an excellent way of securing your children's financial future."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to make certain that money that has been lent will be paid back, by giving the person who lends the money the right to own property belonging to the person who borrows it, if the money is not paid back:",
+   "ipa": {
+    "uk": "sɪˈkjʊər",
+    "us": "səˈkjʊr"
+   },
+   "examples": [
+    "a secured loan",
+    "Her bank loan is secured against/by/on her house."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to fasten one object firmly to another:",
+   "ipa": {
+    "uk": "sɪˈkjʊər",
+    "us": "səˈkjʊr"
+   },
+   "examples": [
+    "The gate won't stay open, so we'll have to secure it to that post."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "free from risk and the threat of change for the worse:",
+   "ipa": null,
+   "examples": [
+    "a secure job",
+    "People want to feel secure economically.",
+    "The museum has a large endowment, so its future is relatively secure."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "Secure can also mean confident and free from worry:",
+   "ipa": null,
+   "examples": [
+    "Children need to feel secure in order to do well at school."
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "free from danger or the threat of harm or unwanted access; safe:",
+   "ipa": null,
+   "examples": [
+    "Troops were sent to make the border secure.",
+    "He questioned whether the government’s computer database was secure from hackers.",
+    "For some time after the robbery we could not feel secure, even in our own home."
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "fixed, fastened, or locked into a position that prevents movement:",
+   "ipa": null,
+   "examples": [
+    "That ladder doesn’t look very secure to me.",
+    "Just check that the door is secure – the lock doesn’t always work."
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to obtain something, sometimes with difficulty:",
+   "ipa": null,
+   "examples": [
+    "She managed to secure a loan from the bank."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to fasten something firmly:",
+   "ipa": null,
+   "examples": [
+    "Secure the boat to the dock."
+   ]
+  },
+  {
+   "id": 17,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to make sure something is protected from danger or threat:",
+   "ipa": null,
+   "examples": [
+    "The wall was originally built to secure the town from attack."
+   ]
+  },
+  {
+   "id": 18,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to manage to get money or achieve something, often something difficult:",
+   "ipa": null,
+   "examples": [
+    "secure financing/a loan/a grant They hope to secure a $500,000 federal grant to cover some of the development costs.",
+    "secure a deal/contract/commitment",
+    "secure a win/victory"
+   ]
+  },
+  {
+   "id": 19,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to borrow money from a person or organization by agreeing that they can have your property or assets if you cannot pay it back:",
+   "ipa": null,
+   "examples": [
+    "secure sth against/on sth The extra debt will be raised by selling bonds secured on the hotel and restaurant assets.",
+    "He had used the boat as collateral to secure a $10,000 loan."
+   ]
+  },
+  {
+   "id": 20,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to protect something from risk or threat:",
+   "ipa": null,
+   "examples": [
+    "This investment is a good way of securing your family's financial future.",
+    "Cost savings will help secure jobs by improving competitiveness.",
+    "Police were quick to secure the area when they received the warning of a terrorist attack."
+   ]
+  },
+  {
+   "id": 21,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "if someone's future, investment, or job is secure, they feel confident that it will continue and not fail or be lost:",
+   "ipa": null,
+   "examples": [
+    "Although the high returns of recent years cannot continue indefinitely, many still see property as a secure investment.",
+    "Executives reassured existing employees that their jobs are secure."
+   ]
+  },
+  {
+   "id": 22,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "safe and protected from the risk of an attack or crime:",
+   "ipa": null,
+   "examples": [
+    "The latest technology allows customers to make secure online transactions.",
+    "a secure line/network/site",
+    "a secure area/building"
+   ]
+  }
+ ]
+}

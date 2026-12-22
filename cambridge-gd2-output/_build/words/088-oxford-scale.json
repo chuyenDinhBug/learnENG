@@ -1,0 +1,242 @@
+{
+ "id": "oxford-scale",
+ "lemma": "scale",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/skeɪl/",
+  "us": "/skeɪl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a set of numbers, amounts, etc., used to measure or compare the level of something:",
+   "ipa": {
+    "uk": "skeɪl",
+    "us": "skeɪl"
+   },
+   "examples": [
+    "the Centigrade/Fahrenheit scale",
+    "How would you rate his work on a scale of 1 to 5?"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the relation between the real size of something and its size on a map, model, or diagram:",
+   "ipa": {
+    "uk": "skeɪl",
+    "us": "skeɪl"
+   },
+   "examples": [
+    "a scale of 1:50,000",
+    "This map is large scale (= things are shown in detail).",
+    "Is the bridge drawn to scale (= so that it shows the exact shape of the bridge, but much smaller)?"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the size or level of something, especially when this is large:",
+   "ipa": {
+    "uk": "skeɪl",
+    "us": "skeɪl"
+   },
+   "examples": [
+    "We don't yet know the scale of the problem.",
+    "Nuclear weapons cause destruction on a massive scale (= cause a lot of destruction).",
+    "My parents used to entertain friends on a large/small scale (= they had large/small parties)."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a device for weighing things or people:",
+   "ipa": {
+    "uk": "skeɪl",
+    "us": "skeɪl"
+   },
+   "examples": [
+    "kitchen/bathroom scales"
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a weighing device with two containers connected to a metal bar that is free to move up and down about its fixed central point. An object of known weight is put in one container and the thing to be weighed is put in the other.",
+   "ipa": {
+    "uk": "skeɪl",
+    "us": "skeɪl"
+   },
+   "examples": []
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a set of notes played or sung in order, going up or down:",
+   "ipa": {
+    "uk": "skeɪl",
+    "us": "skeɪl"
+   },
+   "examples": [
+    "the scale of G major",
+    "You should practise your scales every day."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "one of the many very small, flat pieces that cover the skin of fish, snakes, etc.",
+   "ipa": {
+    "uk": "skeɪl",
+    "us": "skeɪl"
+   },
+   "examples": []
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a hard, white or grey layer of material that forms on the inside of pipes or containers that heat water",
+   "ipa": {
+    "uk": "skeɪl",
+    "us": "skeɪl"
+   },
+   "examples": []
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to climb up a steep surface, such as a wall or the side of a mountain, often using special equipment:",
+   "ipa": {
+    "uk": "skeɪl",
+    "us": "skeɪl"
+   },
+   "examples": [
+    "The prisoner scaled the high prison wall and ran off."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to remove tartar (= hard white substance) and plaque (= soft substance in which bacteria breed) from teeth:",
+   "ipa": {
+    "uk": "skeɪl",
+    "us": "skeɪl"
+   },
+   "examples": [
+    "The dentist scaled and polished my teeth last week."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a range of numbers used as a system to measure or compare things:",
+   "ipa": null,
+   "examples": [
+    "Restaurant ratings are on a scale of zero to five stars."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a series of marks in a line with regular spaces between them for measuring, or an object for measuring marked in this way:",
+   "ipa": null,
+   "examples": [
+    "The two scales show inches and centimeters."
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the size or level of something in comparison to what is average:",
+   "ipa": null,
+   "examples": [
+    "Our problems are like those in the city, just on a smaller scale."
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a device for weighing people or things:",
+   "ipa": null,
+   "examples": [
+    "a baby scale",
+    "a postal scale"
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the relationship of the size of a map, drawing, or model of something to the size of the actual thing:",
+   "ipa": null,
+   "examples": [
+    "[ C ] The model was built at a 1-inch-to-1-foot scale."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a set of musical notes in which each note is higher or lower than the previous one by a particular amount:",
+   "ipa": null,
+   "examples": [
+    "Tyler practices scales on the piano every day."
+   ]
+  },
+  {
+   "id": 17,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "any of the thin pieces of hard skin covering the bodies of fish, snakes, and lizards",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 18,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to climb up something steep, such as a cliff or wall:",
+   "ipa": null,
+   "examples": [
+    "He scaled a steep cliff beside the river."
+   ]
+  },
+  {
+   "id": 19,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a set of numbers, amounts, etc. used to measure or compare the level of something:",
+   "ipa": null,
+   "examples": [
+    "on a scale of 1 to 10/zero to 100, etc. How would you rate his work on a scale of 1 to 5?",
+    "at the top/bottom of the scale"
+   ]
+  },
+  {
+   "id": 20,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a piece of equipment for weighing things or people:",
+   "ipa": null,
+   "examples": [
+    "The mail is weighed on a scale."
+   ]
+  }
+ ]
+}

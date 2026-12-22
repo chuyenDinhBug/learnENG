@@ -1,0 +1,47 @@
+{
+ "id": "oxford-pension",
+ "lemma": "pension",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈpen.ʃən/",
+  "us": "/ˈpen.ʃən/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an amount of money paid regularly by the government or a private company to a person who does not work any more because they are too old or have become ill:",
+   "ipa": {
+    "uk": "ˈpen.ʃən",
+    "us": "ˈpen.ʃən"
+   },
+   "examples": [
+    "US a government pension",
+    "UK a state pension.",
+    "He won't be able to draw (= receive) his pension until he's 65."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a sum of money paid regularly to a person who has retired (= stopped working because of having reached a certain age)",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a regular income paid by a government or a financial organization to someone who no longer works, usually because of their age or health:",
+   "ipa": null,
+   "examples": [
+    "comfortable/decent/generous pension They receive a generous pension, typically 75% of last pay drawn.",
+    "pension plan/scheme Her new job offers a company pension scheme.",
+    "Any pension contributions you pay into your plan qualify for tax relief."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1840 @@
+[
+  {
+    "id": "oxford-wherever",
+    "lemma": "wherever",
+    "cefr": "B2",
+    "pos": "adverb",
+    "ipa": {
+      "uk": "/weəˈrev.ər/",
+      "us": "/werˈev.ɚ/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B1",
+        "senseEn": "to or in any or every place:",
+        "vi": "đến hoặc ở bất kỳ nơi nào, mọi nơi",
+        "examples": [
+          {
+            "en": "We can go wherever you like.",
+            "vi": "Chúng ta có thể đi bất cứ đâu bạn thích."
+          },
+          {
+            "en": "Wherever I go I always seem to bump into him.",
+            "vi": "Dù tôi đi đâu, tôi dường như cũng luôn tình cờ gặp anh ấy."
+          },
+          {
+            "en": "All across Europe, wherever you look, marriage is in decline and divorce rates are soaring.",
+            "vi": "Trên khắp châu Âu, nhìn đi đâu cũng thấy hôn nhân đang suy giảm và tỷ lệ ly hôn tăng vọt."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "in every case:",
+        "vi": "trong mọi trường hợp",
+        "examples": [
+          {
+            "en": "Wherever possible I use honey instead of sugar.",
+            "vi": "Bất cứ khi nào có thể, tôi dùng mật ong thay vì đường."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "used instead of \"where\" to add emphasis to a phrase, usually expressing surprise:",
+        "vi": "được dùng thay cho \"where\" để nhấn mạnh một cụm từ, thường biểu lộ sự ngạc nhiên",
+        "examples": [
+          {
+            "en": "Wherever did you find that hat!",
+            "vi": "Bạn tìm thấy cái mũ đó ở đâu vậy!"
+          },
+          {
+            "en": "Wherever did you get that idea!",
+            "vi": "Bạn lấy ý tưởng đó từ đâu ra vậy!"
+          },
+          {
+            "en": "Wherever does he get the money from to go on all these exotic journeys?",
+            "vi": "Anh ta lấy tiền ở đâu ra để thực hiện tất cả những chuyến đi kỳ lạ như vậy nhỉ?"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "senseEn": "to or in any or every place:",
+        "vi": "tới hoặc ở bất kỳ nơi đâu",
+        "examples": [
+          {
+            "en": "We can go wherever you like.",
+            "vi": "Chúng ta có thể đến bất cứ nơi nào bạn muốn."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "senseEn": "Wherever can also mean in all types of situations:",
+        "vi": "\"wherever\" cũng có thể mang nghĩa là trong mọi loại tình huống",
+        "examples": [
+          {
+            "en": "We try to save money wherever possible, for instance by using coupons when we buy groceries.",
+            "vi": "Chúng tôi cố gắng tiết kiệm tiền bất cứ khi nào có thể, chẳng hạn như dùng phiếu giảm giá khi mua hàng tạp hóa."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-whisper",
+    "lemma": "whisper",
+    "cefr": "B2",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈwɪs.pər/",
+      "us": "/ˈwɪs.pɚ/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "senseEn": "to speak very quietly, using the breath but not the voice, so that only the person close to you can hear you:",
+        "vi": "nói rất khẽ, chỉ bằng hơi thở chứ không dùng giọng, để chỉ người bên cạnh nghe được",
+        "examples": [
+          {
+            "en": "She leaned over and whispered something in his ear.",
+            "vi": "Cô nghiêng người và thì thầm điều gì đó vào tai anh ta."
+          },
+          {
+            "en": "What are you two girls whispering about?",
+            "vi": "Hai cô gái các người đang thì thầm điều gì vậy?"
+          },
+          {
+            "en": "[ + speech ] \"Where are the toilets?\" she whispered.",
+            "vi": "\"Nhà vệ sinh ở đâu?\" cô thì thầm."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "to suggest privately that something might be true:",
+        "vi": "ngầm nói với nhau rằng điều gì đó có thể là sự thật",
+        "examples": [
+          {
+            "en": "People are whispering that she's going to retire next year.",
+            "vi": "Mọi người đang rỉ tai nhau rằng bà ấy sẽ nghỉ hưu vào năm sau."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "a way of speaking very quietly, using the breath but not the voice, so that only the person close to you can hear you:",
+        "vi": "cách nói rất khẽ, chỉ bằng hơi thở chứ không dùng giọng, để chỉ người bên cạnh nghe được",
+        "examples": [
+          {
+            "en": "I heard whispers outside my room.",
+            "vi": "Tôi nghe tiếng thì thầm bên ngoài phòng mình."
+          },
+          {
+            "en": "She said it in a whisper so I presumed it wasn't common knowledge. \"You see,\" she said, lowering her voice to a whisper, \"he hasn't been well recently.\"",
+            "vi": "Cô ấy nói điều đó thì thầm nên tôi đoán đó không phải điều mọi người đều biết. \"Anh thấy đấy,\" cô nói, hạ giọng xuống mức thì thầm, \"gần đây ông ấy không được khỏe.\""
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "senseEn": "a soft, low noise:",
+        "vi": "một tiếng động nhẹ nhàng, khe khẽ",
+        "examples": [
+          {
+            "en": "The silence was broken only by the whisper of the leaves in the gentle breeze.",
+            "vi": "Sự im lặng chỉ bị phá vỡ bởi tiếng xào xạc của lá cây trong làn gió nhẹ."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "senseEn": "a suggestion or piece of information that you hear privately from someone:",
+        "vi": "lời đồn hoặc thông tin bạn nghe được một cách kín đáo từ ai đó",
+        "examples": [
+          {
+            "en": "I've heard a whisper that they're heading for divorce.",
+            "vi": "Tôi nghe phong thanh rằng họ sắp ly hôn."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "senseEn": "to say something very quietly, using the breath but not the voice:",
+        "vi": "nói điều gì đó rất khẽ, chỉ bằng hơi thở chứ không dùng giọng",
+        "examples": [
+          {
+            "en": "[ I ] What are you girls whispering about?",
+            "vi": "Các cô gái đang thì thầm điều gì vậy?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-whom",
+    "lemma": "whom",
+    "cefr": "B2",
+    "pos": "pronoun",
+    "ipa": {
+      "uk": "/huːm/",
+      "us": "/huːm/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "senseEn": "used instead of \"who\" as the object of a verb or preposition:",
+        "vi": "được dùng thay cho \"who\" khi làm tân ngữ của động từ hoặc giới từ",
+        "examples": [
+          {
+            "en": "I met a man with whom I used to work.",
+            "vi": "Tôi gặp một người đàn ông mà tôi từng cùng làm việc."
+          },
+          {
+            "en": "He took out a photo of his son, whom he adores.",
+            "vi": "Anh ấy lấy ra một bức ảnh của con trai mình, người mà anh vô cùng yêu quý."
+          },
+          {
+            "en": "There were 500 passengers, of whom 121 drowned.",
+            "vi": "Có 500 hành khách, trong số đó 121 người đã chết đuối."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "used as the object of a verb or after a preposition when referring to a particular person or when adding information about a person just mentioned:",
+        "vi": "được dùng làm tân ngữ của động từ hoặc sau giới từ khi nói về một người cụ thể hoặc khi bổ sung thông tin về một người vừa được nhắc đến",
+        "examples": [
+          {
+            "en": "The Kenyans have three runners in the race, any of whom could win.",
+            "vi": "Đội Kenya có ba vận động viên trong cuộc đua, bất kỳ ai trong số họ cũng có thể thắng."
+          },
+          {
+            "en": "He took out a photo of his son, whom he adores.",
+            "vi": "Anh ấy lấy ra một bức ảnh của cậu con trai mà anh rất mực yêu quý."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "used esp. in questions as the object of a verb or after a preposition, when asking which person or people, or when asking what someone’s name is:",
+        "vi": "được dùng đặc biệt trong câu hỏi, làm tân ngữ của động từ hoặc sau giới từ, khi hỏi người nào hoặc những người nào, hoặc khi hỏi tên của ai đó",
+        "examples": [
+          {
+            "en": "Of whom can it truly be said that they have never been dishonest?",
+            "vi": "Có thể thật sự nói về ai rằng họ chưa từng thiếu trung thực?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-widely",
+    "lemma": "widely",
+    "cefr": "B2",
+    "pos": "idiom",
+    "ipa": {
+      "uk": "/ˈwaɪd.li/",
+      "us": "/ˈwaɪd.li/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "senseEn": "including a lot of different places, people, subjects, etc.:",
+        "vi": "bao gồm nhiều nơi, nhiều người, nhiều chủ đề khác nhau",
+        "examples": [
+          {
+            "en": "They have both travelled widely.",
+            "vi": "Cả hai người đều đã đi du lịch nhiều nơi."
+          },
+          {
+            "en": "His plays are still widely performed in the USA.",
+            "vi": "Các vở kịch của ông vẫn được trình diễn rộng rãi ở Mỹ."
+          },
+          {
+            "en": "French used to be widely spoken in Cambodia.",
+            "vi": "Tiếng Pháp từng được sử dụng rộng rãi ở Campuchia."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "to be very different:",
+        "vi": "rất khác nhau, chênh lệch lớn",
+        "examples": [
+          {
+            "en": "Prices vary widely from shop to shop.",
+            "vi": "Giá cả chênh lệch rất lớn giữa các cửa hàng."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "by many:",
+        "vi": "bởi nhiều người",
+        "examples": [
+          {
+            "en": "French was widely spoken there.",
+            "vi": "Tiếng Pháp được nhiều người nói ở đó."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wildlife",
+    "lemma": "wildlife",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈwaɪld.laɪf/",
+      "us": "/ˈwaɪld.laɪf/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B1",
+        "senseEn": "animals and plants that grow independently of people, usually in natural conditions:",
+        "vi": "động vật và thực vật sống độc lập với con người, thường trong điều kiện tự nhiên",
+        "examples": [
+          {
+            "en": "a documentary on Peruvian wildlife",
+            "vi": "một bộ phim tài liệu về hệ động thực vật hoang dã ở Peru"
+          },
+          {
+            "en": "wildlife groups/conservation",
+            "vi": "các nhóm hoạt động/công tác bảo tồn động thực vật hoang dã"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "animals that live independently of people, in natural conditions:",
+        "vi": "những loài động vật sống độc lập với con người, trong điều kiện tự nhiên",
+        "examples": [
+          {
+            "en": "Wildlife in the area includes deer, bears, and raccoons.",
+            "vi": "Động vật hoang dã trong khu vực bao gồm hươu, gấu và gấu mèo Bắc Mỹ."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-willing",
+    "lemma": "willing",
+    "cefr": "B2",
+    "pos": "adjective",
+    "ipa": {
+      "uk": "/ˈwɪl.ɪŋ/",
+      "us": "/ˈwɪl.ɪŋ/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B1",
+        "senseEn": "to be happy to do something if it is needed:",
+        "vi": "sẵn lòng, vui lòng làm điều gì đó nếu cần",
+        "examples": [
+          {
+            "en": "If you're willing to fly at night, you can get a much cheaper ticket.",
+            "vi": "Nếu bạn sẵn lòng bay vào ban đêm, bạn có thể mua được vé rẻ hơn nhiều."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "A willing person does their work energetically and enthusiastically:",
+        "vi": "Một người nhiệt tình sẽ làm việc của mình một cách đầy năng lượng và hăng hái",
+        "examples": [
+          {
+            "en": "a willing helper",
+            "vi": "một người phụ giúp nhiệt tình"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "not opposed to doing something; ready or eager to do something:",
+        "vi": "không phản đối việc làm điều gì đó; sẵn sàng hoặc hào hứng làm điều gì đó",
+        "examples": [
+          {
+            "en": "If you’re willing to fly on Thursday you can get a cheaper ticket.",
+            "vi": "Nếu bạn sẵn lòng bay vào thứ Năm, bạn có thể mua được vé rẻ hơn."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wind-2948",
+    "lemma": "wind",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/wɪnd/",
+      "us": "/wɪnd/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "A1",
+        "senseEn": "a current of air moving approximately horizontally, especially one strong enough to be felt:",
+        "vi": "luồng không khí chuyển động gần như theo phương ngang, đặc biệt là luồng đủ mạnh để cảm nhận được",
+        "examples": [
+          {
+            "en": "There isn't enough wind to fly a kite.",
+            "vi": "Không có đủ gió để thả diều."
+          },
+          {
+            "en": "The forecast warned of winds of up to 60 miles an hour today.",
+            "vi": "Bản tin dự báo cảnh báo hôm nay có gió lên tới 60 dặm một giờ."
+          },
+          {
+            "en": "There was a light wind blowing.",
+            "vi": "Có một làn gió nhẹ đang thổi."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "breath or the ability to breathe:",
+        "vi": "hơi thở hoặc khả năng thở",
+        "examples": [
+          {
+            "en": "knock the wind out of The blow to my stomach knocked the wind out of me.",
+            "vi": "làm ai tắt thở: Cú đánh vào bụng đã khiến tôi tắt thở."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "words that do not mean anything and false statements:",
+        "vi": "những lời nói vô nghĩa và những phát ngôn không đúng sự thật",
+        "examples": [
+          {
+            "en": "I rarely bother to listen to politicians' speeches - it's all just wind.",
+            "vi": "Tôi hiếm khi bận tâm nghe các bài phát biểu của chính trị gia — tất cả chỉ là lời nói suông."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "senseEn": "gas in the bowels or in a baby's stomach, especially when this makes you feel uncomfortable or makes noises:",
+        "vi": "hơi khí trong ruột hoặc trong bụng trẻ sơ sinh, đặc biệt khi gây khó chịu hoặc phát ra tiếng",
+        "examples": [
+          {
+            "en": "I like garlic but it gives me terrible wind.",
+            "vi": "Tôi thích tỏi nhưng nó làm tôi đầy hơi khó chịu."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "senseEn": "the group of woodwind instruments (= ones played by blowing into a hole near one end)and their players in an orchestra:",
+        "vi": "nhóm nhạc cụ hơi gỗ (loại được thổi vào một lỗ ở gần một đầu) và những người chơi các nhạc cụ đó trong dàn nhạc",
+        "examples": [
+          {
+            "en": "I thought the wind section was especially impressive.",
+            "vi": "Tôi thấy bộ kèn trong dàn nhạc đặc biệt ấn tượng."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "senseEn": "to make it difficult or temporarily impossible for someone to breathe, usually by hitting them in the stomach",
+        "vi": "làm cho ai đó khó thở hoặc tạm thời không thở được, thường bằng cách đánh vào bụng họ",
+        "examples": []
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "senseEn": "to rub or very gently hit a baby on the back to allow air to come up from the stomach",
+        "vi": "xoa hoặc vỗ rất nhẹ vào lưng trẻ sơ sinh để hơi trong bụng được đẩy lên",
+        "examples": []
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "senseEn": "to turn or cause something to turn:",
+        "vi": "xoay hoặc làm cho vật gì đó xoay",
+        "examples": [
+          {
+            "en": "She wound the handle but nothing happened.",
+            "vi": "Cô ấy xoay tay cầm nhưng không có gì xảy ra."
+          },
+          {
+            "en": "wind something down/up Once she was in the car, she wound the window down/up (= caused it to open/close by turning a handle).",
+            "vi": "wind something down/up: Khi đã ngồi trong xe, cô ấy kéo cửa kính xuống/lên (làm cho nó mở/đóng bằng cách xoay tay quay)."
+          },
+          {
+            "en": "wind back That noise you can hear is the tape winding back.",
+            "vi": "wind back: Âm thanh mà bạn nghe thấy là tiếng cuộn băng đang chạy ngược."
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "senseEn": "If you wind (up) a clock or watch, you cause it to work by turning a key, handle, or other device.",
+        "vi": "Nếu bạn lên dây (wind up) một chiếc đồng hồ, bạn làm cho nó hoạt động bằng cách xoay một chiếc chìa khóa, tay quay hoặc thiết bị khác",
+        "examples": []
+      },
+      {
+        "id": 10,
+        "cefr": "B2",
+        "senseEn": "If a road, path, or river winds, it follows a route that turns repeatedly in different directions:",
+        "vi": "Nếu một con đường, lối đi hoặc dòng sông uốn khúc (wind), nó đi theo một hành trình ngoằn ngoèo đổi hướng liên tục",
+        "examples": [
+          {
+            "en": "The river winds through the valley.",
+            "vi": "Dòng sông uốn khúc chảy qua thung lũng."
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "cefr": "B2",
+        "senseEn": "to wrap something around an object several times or twist it repeatedly around itself:",
+        "vi": "quấn một vật quanh một vật khác nhiều vòng hoặc xoắn nó nhiều lần quanh chính nó",
+        "examples": [
+          {
+            "en": "wind something around something She wound a scarf around her neck.",
+            "vi": "wind something around something: Cô ấy quấn một chiếc khăn quanh cổ."
+          },
+          {
+            "en": "wind something into something He wound the string into a ball.",
+            "vi": "wind something into something: Anh ấy cuộn sợi dây thành một cuộn tròn."
+          },
+          {
+            "en": "wind something round something UK He wound a small bandage round her finger.",
+            "vi": "wind something round something: Anh ấy quấn một miếng băng nhỏ quanh ngón tay cô."
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "cefr": "B2",
+        "senseEn": "the movement of air outside, esp. when strong enough to be felt:",
+        "vi": "sự chuyển động của không khí bên ngoài, đặc biệt khi đủ mạnh để cảm nhận được",
+        "examples": [
+          {
+            "en": "[ U ] The wind is so strong that it’s hard to keep an umbrella up.",
+            "vi": "Gió mạnh đến mức khó mà giữ được chiếc ô mở."
+          },
+          {
+            "en": "[ C ] We expect light winds from the west today.",
+            "vi": "Hôm nay chúng tôi dự báo có gió nhẹ từ phía tây."
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "cefr": "B2",
+        "senseEn": "to twist something around something else or turn something in a circle:",
+        "vi": "quấn vật gì quanh vật khác hoặc xoay vật gì đó theo vòng tròn",
+        "examples": [
+          {
+            "en": "[ T ] She wound the string around the spool.",
+            "vi": "Cô ấy quấn sợi dây quanh ống chỉ."
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "cefr": "B2",
+        "senseEn": "To wind a mechanical device is to cause it to work by turning a key or handle.",
+        "vi": "Làm quay một thiết bị cơ khí là làm cho nó hoạt động bằng cách xoay một chiếc chìa khóa hoặc tay quay",
+        "examples": []
+      },
+      {
+        "id": 15,
+        "cefr": "B2",
+        "senseEn": "(of a road, path, or river) to follow a route that turns repeatedly in different directions:",
+        "vi": "(đối với đường, lối đi hoặc sông) đi theo một hành trình ngoằn ngoèo đổi hướng nhiều lần theo các hướng khác nhau",
+        "examples": [
+          {
+            "en": "The river winds through the valley.",
+            "vi": "Dòng sông uốn lượn chảy qua thung lũng."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wire",
+    "lemma": "wire",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/waɪər/",
+      "us": "/waɪr/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "senseEn": "a piece of thin metal thread that can be bent, used for fastening things and for making particular types of objects that are strong but can bend:",
+        "vi": "một đoạn dây kim loại mảnh có thể uốn cong, dùng để buộc chặt đồ vật và chế tạo một số loại vật thể chắc chắn nhưng có thể uốn",
+        "examples": [
+          {
+            "en": "a wire fence",
+            "vi": "một hàng rào lưới thép"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "(a piece of) thin metal thread with a layer of plastic around it, used for carrying electric current:",
+        "vi": "(một đoạn) dây kim loại mảnh bọc một lớp nhựa, dùng để dẫn dòng điện",
+        "examples": [
+          {
+            "en": "Someone had cut the phone wires.",
+            "vi": "Ai đó đã cắt dây điện thoại."
+          },
+          {
+            "en": "Don't touch those wires whatever you do.",
+            "vi": "Dù làm gì đi nữa cũng đừng chạm vào những sợi dây đó."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "a secret recording device hidden worn by a person, especially one that is hidden in their clothes:",
+        "vi": "một thiết bị ghi âm bí mật được một người giấu trên người, đặc biệt là giấu trong quần áo",
+        "examples": [
+          {
+            "en": "The undercover police officer was wearing a wire during the meeting.",
+            "vi": "Viên cảnh sát ngầm đã mang theo thiết bị nghe lén trong buổi họp."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "senseEn": "the wire fence around a prison or prison camp:",
+        "vi": "hàng rào dây thép gai bao quanh nhà tù hoặc trại giam",
+        "examples": [
+          {
+            "en": "behind the wire During the war he spent three years behind the wire (= in prison).",
+            "vi": "behind the wire: Trong chiến tranh, ông đã trải qua ba năm sau song sắt (= trong tù)."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "senseEn": "a thin piece of string that the winner runs through and breaks at the end of a race:",
+        "vi": "một sợi dây mảnh mà người thắng cuộc chạy xuyên qua và làm đứt ở cuối đường đua",
+        "examples": [
+          {
+            "en": "The horses raced around the track in a frenzy to reach the wire first.",
+            "vi": "Những con ngựa đua điên cuồng quanh đường đua để về đích đầu tiên."
+          },
+          {
+            "en": "He lost at the wire to Lloyd.",
+            "vi": "Anh ấy thua Lloyd ngay tại dây đích."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "senseEn": "a telegram",
+        "vi": "một bức điện tín",
+        "examples": []
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "senseEn": "to fasten two things together using wire:",
+        "vi": "buộc chặt hai vật với nhau bằng dây kim loại",
+        "examples": [
+          {
+            "en": "wire something together She had her jaws wired together so that she wouldn't be able to eat.",
+            "vi": "wire something together: Hàm của cô ấy được cố định lại với nhau bằng dây kim loại để cô không thể ăn được."
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "senseEn": "to connect a piece of electrical equipment with wires so that it will work:",
+        "vi": "đấu dây, nối dây cho một thiết bị điện để nó hoạt động",
+        "examples": [
+          {
+            "en": "The stereo wasn't working because it hadn't been wired up correctly.",
+            "vi": "Dàn âm thanh không hoạt động vì chưa được đấu dây đúng cách."
+          },
+          {
+            "en": "Nearly one home in ten across the country is wired up to receive TV via cable.",
+            "vi": "Gần một trong mười ngôi nhà trên cả nước được lắp cáp để xem ti vi."
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "senseEn": "to send money using an electrical communication system:",
+        "vi": "chuyển tiền bằng hệ thống truyền thông điện tử",
+        "examples": [
+          {
+            "en": "wire something to something The insurance company wired millions of dollars to its accounts to cover the payments.",
+            "vi": "wire something to something: Công ty bảo hiểm đã chuyển hàng triệu đô la vào tài khoản của mình để chi trả các khoản thanh toán."
+          },
+          {
+            "en": "[ + two objects ] Luckily my father wired me two hundred bucks.",
+            "vi": "May thay, bố tôi đã chuyển cho tôi hai trăm đô la."
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "cefr": "B2",
+        "senseEn": "in the past, to send someone a telegram:",
+        "vi": "ngày xưa, gửi điện tín cho ai đó",
+        "examples": [
+          {
+            "en": "Janet wired me to say she'd be here a day later than planned.",
+            "vi": "Janet đã gửi điện tín báo rằng cô ấy sẽ đến đây muộn hơn kế hoạch một ngày."
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "cefr": "B2",
+        "senseEn": "thin metal that can be bent, used in a stiff form in fences and in a form more easily shaped for fastening things or for carrying electric currents:",
+        "vi": "kim loại mảnh có thể uốn cong, ở dạng cứng dùng làm hàng rào và ở dạng dễ tạo hình hơn để buộc đồ vật hoặc dẫn dòng điện",
+        "examples": [
+          {
+            "en": "[ C ] telephone wires",
+            "vi": "dây điện thoại"
+          },
+          {
+            "en": "[ U ] There was a six-foot high wire fence around the playground.",
+            "vi": "Có một hàng rào lưới thép cao sáu foot bao quanh sân chơi."
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "cefr": "B2",
+        "senseEn": "to send a message or money by telegraph:",
+        "vi": "gửi một tin nhắn hoặc khoản tiền qua đường điện tín",
+        "examples": [
+          {
+            "en": "My father wired me $300.",
+            "vi": "Bố tôi đã gửi cho tôi 300 đô la qua đường điện tín."
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "cefr": "B2",
+        "senseEn": "to connect or fasten by wire:",
+        "vi": "nối hoặc buộc chặt bằng dây",
+        "examples": [
+          {
+            "en": "Our building is wired for cable TV.",
+            "vi": "Tòa nhà của chúng tôi đã được lắp dây cáp truyền hình."
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "cefr": "B2",
+        "senseEn": "A person or place that is wired is secretly equipped with an electric device that records sounds such as conversations:",
+        "vi": "Một người hoặc nơi được gọi là có gắn thiết bị (wired) khi được bí mật trang bị một thiết bị điện tử ghi lại các âm thanh như cuộc trò chuyện",
+        "examples": [
+          {
+            "en": "Wired by the FBI, he began recording meetings with Chicago officials.",
+            "vi": "Được FBI gắn thiết bị nghe lén, anh ta bắt đầu ghi âm các cuộc họp với các quan chức Chicago."
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "cefr": "B2",
+        "senseEn": "a piece of long thin metal that can be bent or used to hold things together:",
+        "vi": "một đoạn kim loại dài, mảnh có thể uốn cong hoặc dùng để giữ các vật lại với nhau",
+        "examples": [
+          {
+            "en": "Thin strands of copper wire are wrapped around the connection and soldered.",
+            "vi": "Những sợi dây đồng mảnh được quấn quanh mối nối và hàn lại."
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "cefr": "B2",
+        "senseEn": "a piece of long thin metal that can carry signals or electricity:",
+        "vi": "một đoạn kim loại dài, mảnh có thể truyền tín hiệu hoặc điện",
+        "examples": [
+          {
+            "en": "electrical/telephone wire",
+            "vi": "dây điện/dây điện thoại"
+          },
+          {
+            "en": "The wires had been cut, leaving the building in darkness.",
+            "vi": "Các sợi dây đã bị cắt, khiến tòa nhà chìm trong bóng tối."
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "cefr": "B2",
+        "senseEn": "an electronic system for sending money from one bank account to another:",
+        "vi": "một hệ thống điện tử để chuyển tiền từ tài khoản ngân hàng này sang tài khoản ngân hàng khác",
+        "examples": [
+          {
+            "en": "by wire Amounts over $1,000 can be transferred to your bank account by wire or by check.",
+            "vi": "by wire: Các khoản trên 1.000 đô la có thể được chuyển vào tài khoản ngân hàng của bạn bằng hình thức chuyển điện tử hoặc bằng séc."
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "cefr": "B2",
+        "senseEn": "a piece of electronic equipment that someone wears so that other people can secretly listen to their conversation, especially when trying to trick someone:",
+        "vi": "một thiết bị điện tử mà ai đó mang trên người để người khác có thể bí mật nghe cuộc trò chuyện của họ, đặc biệt khi muốn gài bẫy ai đó",
+        "examples": [
+          {
+            "en": "He agreed to wear a wire to the meeting as part of the FBI investigation.",
+            "vi": "Anh ta đồng ý đeo thiết bị nghe lén đến buổi họp trong khuôn khổ cuộc điều tra của FBI."
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "cefr": "B2",
+        "senseEn": "if something is down to the wire, it is not clear or decided until the last possible moment:",
+        "vi": "nếu điều gì đó còn phân tranh đến phút chót (down to the wire), nghĩa là nó chưa rõ ràng hoặc chưa được quyết định cho đến khoảnh khắc cuối cùng có thể",
+        "examples": [
+          {
+            "en": "go/come down to the wire It was likely the leadership contest would go down to the wire.",
+            "vi": "go/come down to the wire: Cuộc tranh chức lãnh đạo có khả năng sẽ được phân định đến phút cuối cùng."
+          },
+          {
+            "en": "Contract negotiations with two unions that represent more than 100,000 employees are expected to go right down to the wire.",
+            "vi": "Các cuộc đàm phán hợp đồng với hai công đoàn đại diện cho hơn 100.000 nhân viên dự kiến sẽ kéo dài đến sát phút chót."
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "cefr": "B2",
+        "senseEn": "if people get their wires crossed, they have a different understanding of the same situation:",
+        "vi": "nếu mọi người hiểu lầm nhau (get their wires crossed), họ hiểu khác nhau về cùng một tình huống",
+        "examples": [
+          {
+            "en": "We must have got our wires crossed, because I thought the meeting was next week.",
+            "vi": "Chắc hẳn chúng ta đã hiểu lầm nhau, vì tôi tưởng cuộc họp là vào tuần sau."
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "cefr": "B2",
+        "senseEn": "to send money from one bank account to another using an electronic system:",
+        "vi": "chuyển tiền từ tài khoản ngân hàng này sang tài khoản khác bằng một hệ thống điện tử",
+        "examples": [
+          {
+            "en": "The insurance company wired the payment directly to our account.",
+            "vi": "Công ty bảo hiểm đã chuyển khoản thanh toán trực tiếp vào tài khoản của chúng tôi."
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "cefr": "B2",
+        "senseEn": "in the past, to send someone a telegram (= message sent over electrical wires and printed out)",
+        "vi": "ngày xưa, gửi cho ai đó một bức điện tín (thông điệp truyền qua dây điện và được in ra)",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-wise",
+    "lemma": "wise",
+    "cefr": "B2",
+    "pos": "idiom",
+    "ipa": {
+      "uk": "/waɪz/",
+      "us": "/waɪz/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "senseEn": "having or showing the ability to make good judgments, based on a deep understanding and experience of life:",
+        "vi": "có hoặc thể hiện khả năng phán đoán đúng đắn, dựa trên sự hiểu biết sâu sắc và kinh nghiệm sống",
+        "examples": [
+          {
+            "en": "I think you made a wise choice.",
+            "vi": "Tôi nghĩ bạn đã đưa ra một lựa chọn sáng suốt."
+          },
+          {
+            "en": "\"I never drink more than three glasses of wine.\" \"How wise.\"",
+            "vi": "\"Tôi không bao giờ uống quá ba ly rượu vang.\" \"Thật khôn ngoan.\""
+          },
+          {
+            "en": "Looking at the weather, I think we made a wise decision not to go to the coast this weekend.",
+            "vi": "Nhìn thời tiết, tôi nghĩ chúng ta đã có một quyết định khôn ngoan khi không đi biển vào cuối tuần này."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "understanding a dishonest situation or way of doing something:",
+        "vi": "hiểu rõ một tình huống hoặc cách làm thiếu trung thực",
+        "examples": [
+          {
+            "en": "get wise to something People are getting wise to the tricks politicians use in campaign advertisements.",
+            "vi": "get wise to something: Mọi người đang dần nhận ra những thủ đoạn mà các chính trị gia dùng trong quảng cáo vận động tranh cử."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "in this way or in this direction:",
+        "vi": "theo cách này hoặc theo hướng này",
+        "examples": [
+          {
+            "en": "clockwise",
+            "vi": "theo chiều kim đồng hồ"
+          },
+          {
+            "en": "lengthwise",
+            "vi": "theo chiều dọc"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "senseEn": "relating to a particular thing:",
+        "vi": "liên quan đến một điều cụ thể",
+        "examples": [
+          {
+            "en": "What shall we do food-wise - do you fancy going out to eat?",
+            "vi": "Về chuyện ăn uống thì chúng ta sẽ làm gì đây — bạn có hứng ra ngoài ăn không?"
+          },
+          {
+            "en": "Money-wise, of course, I'm much better off than I used to be.",
+            "vi": "Về mặt tiền bạc, tất nhiên, tôi khá giả hơn nhiều so với trước đây."
+          },
+          {
+            "en": "What do we need to take with us clothes-wise?",
+            "vi": "Về quần áo, chúng ta cần mang theo những gì?"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "senseEn": "having or showing good judgment, or the ability to make good judgments, based on what you have learned from your experience:",
+        "vi": "có hoặc thể hiện sự phán đoán đúng đắn dựa trên những gì đã học được từ kinh nghiệm của mình",
+        "examples": [
+          {
+            "en": "a wise man/woman",
+            "vi": "một người đàn ông/phụ nữ khôn ngoan"
+          },
+          {
+            "en": "[ + to infinitive ] They decided that it was wiser to wait until they were making a little more money before buying a house.",
+            "vi": "Họ quyết định rằng khôn ngoan hơn là chờ đợi đến khi kiếm được nhiều tiền hơn một chút rồi mới mua nhà."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "senseEn": "relating to:",
+        "vi": "liên quan đến",
+        "examples": [
+          {
+            "en": "Moneywise, of course, I’m much better off than I used to be.",
+            "vi": "Về mặt tiền bạc, tất nhiên, tôi khá giả hơn nhiều so với trước đây."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-witness",
+    "lemma": "witness",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈwɪt.nəs/",
+      "us": "/ˈwɪt.nəs/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "senseEn": "a person who sees an event happening, especially a crime or an accident:",
+        "vi": "một người chứng kiến một sự việc xảy ra, đặc biệt là một vụ tội phạm hoặc tai nạn",
+        "examples": [
+          {
+            "en": "according to a witness According to witnesses, the robbery was carried out by two teenage boys.",
+            "vi": "according to a witness: Theo các nhân chứng, vụ cướp do hai cậu thiếu niên thực hiện."
+          },
+          {
+            "en": "witness to Police are appealing for witnesses to the accident to come forward.",
+            "vi": "witness to: Cảnh sát đang kêu gọi những người chứng kiến vụ tai nạn hãy đứng ra làm chứng."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "to see something happen:",
+        "vi": "chứng kiến điều gì đó xảy ra",
+        "examples": [
+          {
+            "en": "She was witness to the tragic event.",
+            "vi": "Cô ấy đã là người chứng kiến sự việc bi thảm đó."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "someone who is asked to be present at a particular event and sign their name in order to prove that things have been done correctly:",
+        "vi": "người được yêu cầu có mặt tại một sự kiện cụ thể và ký tên để chứng minh mọi việc đã được thực hiện đúng",
+        "examples": [
+          {
+            "en": "He signed the treaty in the presence of two witnesses.",
+            "vi": "Ông ấy đã ký hiệp ước trước sự chứng kiến của hai nhân chứng."
+          },
+          {
+            "en": "They were married a year after they first met, with two friends acting as witnesses.",
+            "vi": "Họ kết hôn một năm sau lần đầu gặp nhau, với hai người bạn làm nhân chứng."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "senseEn": "a person in a law court who says what they know about a legal case or a particular person:",
+        "vi": "người trong phòng xử án nói ra những gì họ biết về một vụ án pháp lý hoặc về một người cụ thể",
+        "examples": [
+          {
+            "en": "Ten witnesses are expected to testify at the trial today.",
+            "vi": "Dự kiến mười nhân chứng sẽ ra làm chứng tại phiên tòa hôm nay."
+          },
+          {
+            "en": "key witness for The key witness for the prosecution was offered police protection after she received death threats.",
+            "vi": "key witness for: Nhân chứng chủ chốt của bên công tố đã được đề nghị cảnh sát bảo vệ sau khi cô nhận được những lời đe dọa giết."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "senseEn": "to see something happen, especially an accident or crime:",
+        "vi": "chứng kiến điều gì đó xảy ra, đặc biệt là một tai nạn hoặc tội phạm",
+        "examples": [
+          {
+            "en": "Did anyone witness the attack?",
+            "vi": "Có ai chứng kiến vụ tấn công không?"
+          },
+          {
+            "en": "They were staying in the capital at the time of the riots and witnessed several street battles.",
+            "vi": "Họ đang ở thủ đô vào thời điểm xảy ra bạo loạn và đã chứng kiến nhiều cuộc ẩu đả trên đường phố."
+          },
+          {
+            "en": "[ + -ing verb ] He arrived home just in time to witness his brother being taken away by the police.",
+            "vi": "Anh về đến nhà vừa kịp chứng kiến cảnh em trai mình bị cảnh sát dẫn đi."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "senseEn": "to be present at an event and to sign your name as proof that it happened or that it was done correctly:",
+        "vi": "có mặt tại một sự kiện và ký tên làm bằng chứng rằng sự việc đã xảy ra hoặc đã được thực hiện đúng",
+        "examples": [
+          {
+            "en": "Her will was witnessed by two colleagues.",
+            "vi": "Di chúc của bà đã được hai đồng nghiệp ký làm chứng."
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "senseEn": "When a place or period witnesses a particular event, the event happens in that place or during that period:",
+        "vi": "Khi một nơi hoặc một giai đoạn chứng kiến (witness) một sự kiện cụ thể, nghĩa là sự kiện đó xảy ra ở nơi đó hoặc trong giai đoạn đó",
+        "examples": [
+          {
+            "en": "This university has witnessed quite a few changes over the years.",
+            "vi": "Trường đại học này đã chứng kiến khá nhiều thay đổi qua nhiều năm."
+          },
+          {
+            "en": "Those years witnessed momentous changes throughout Europe.",
+            "vi": "Những năm đó đã chứng kiến những thay đổi trọng đại trên khắp châu Âu."
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "senseEn": "to show or give proof of something:",
+        "vi": "thể hiện hoặc đưa ra bằng chứng về điều gì đó",
+        "examples": [
+          {
+            "en": "as witnessed by This year's charity ball was the most successful one ever, as witnessed by the number of tickets sold.",
+            "vi": "as witnessed by: Buổi dạ tiệc từ thiện năm nay là lần thành công nhất từ trước đến nay, như được chứng minh bởi số vé đã bán."
+          },
+          {
+            "en": "The programme aroused strong feelings - witness the number of letters received.",
+            "vi": "Chương trình đã khơi dậy những cảm xúc mạnh mẽ — bằng chứng là số lượng thư nhận được."
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "senseEn": "a person who sees an event happening, esp. a crime or an accident:",
+        "vi": "một người chứng kiến một sự việc xảy ra, đặc biệt là một vụ tội phạm hoặc tai nạn",
+        "examples": [
+          {
+            "en": "[ C ] According to witnesses, the car used in the robbery was a green van with Pennsylvania license plates.",
+            "vi": "Theo các nhân chứng, chiếc xe dùng trong vụ cướp là một chiếc xe tải nhỏ màu xanh lá cây có biển số bang Pennsylvania."
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "cefr": "B2",
+        "senseEn": "Someone who is witness to something sees it:",
+        "vi": "Người làm chứng (witness to) cho điều gì đó là người đã tận mắt nhìn thấy nó",
+        "examples": [
+          {
+            "en": "[ U ] She was witness to the tragic event.",
+            "vi": "Cô ấy là người chứng kiến sự kiện bi thảm đó."
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "cefr": "B2",
+        "senseEn": "If you are a witness, you are asked to be present at a particular event and to sign (= write your name on) a document in order to prove that things have been done correctly:",
+        "vi": "Nếu bạn là người làm chứng (witness), bạn được yêu cầu có mặt tại một sự kiện cụ thể và ký vào một văn bản để chứng minh mọi việc được thực hiện đúng",
+        "examples": [
+          {
+            "en": "[ C ] The will has to be signed by two witnesses.",
+            "vi": "Di chúc phải được hai nhân chứng ký."
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "cefr": "B2",
+        "senseEn": "a person in a law court who promises to tell the truth and answers questions about something that was seen or is known:",
+        "vi": "một người trong phòng xử án cam kết nói thật và trả lời các câu hỏi về điều đã được chứng kiến hoặc được biết",
+        "examples": [
+          {
+            "en": "defense/prosecution witnesses",
+            "vi": "các nhân chứng của bên bào chữa/bên công tố"
+          },
+          {
+            "en": "Five witnesses are expected to testify at the trial today.",
+            "vi": "Dự kiến năm nhân chứng sẽ ra làm chứng tại phiên tòa hôm nay."
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "cefr": "B2",
+        "senseEn": "to see something happen:",
+        "vi": "chứng kiến điều gì đó xảy ra",
+        "examples": [
+          {
+            "en": "We were there at the time and witnessed the accident.",
+            "vi": "Chúng tôi có mặt ở đó vào lúc đó và đã chứng kiến vụ tai nạn."
+          },
+          {
+            "en": "The university has witnessed (= experienced) quite a few changes over the years.",
+            "vi": "Trường đại học đã chứng kiến (= trải qua) khá nhiều thay đổi qua nhiều năm."
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "cefr": "B2",
+        "senseEn": "Witness also means to show or give proof of something:",
+        "vi": "Witness cũng có nghĩa là thể hiện hoặc đưa ra bằng chứng về điều gì đó",
+        "examples": [
+          {
+            "en": "The program aroused strong feelings, as witnessed by the number of letters the station received.",
+            "vi": "Chương trình đã khơi dậy những cảm xúc mạnh mẽ, như được chứng minh bởi số lượng thư mà đài nhận được."
+          },
+          {
+            "en": "Rock music is becoming a health problem – witness the loss of hearing (= for proof, look at the loss of hearing) in some of our youth.",
+            "vi": "Nhạc rock đang trở thành một vấn đề sức khỏe — bằng chứng là tình trạng mất thính lực (= để làm chứng, hãy nhìn vào tình trạng mất thính lực) ở một số bạn trẻ."
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "cefr": "B2",
+        "senseEn": "If you are asked to witness an event, you are asked to be present at it and sign your name to prove that things have been done correctly.",
+        "vi": "Nếu bạn được yêu cầu làm chứng (witness) cho một sự kiện, bạn được yêu cầu có mặt tại đó và ký tên để chứng minh mọi việc được thực hiện đúng",
+        "examples": []
+      },
+      {
+        "id": 16,
+        "cefr": "B2",
+        "senseEn": "someone who gives information in a court of law about a particular person or event, usually when there has been a crime or an accident:",
+        "vi": "người cung cấp thông tin tại tòa án về một người hoặc sự việc cụ thể, thường khi có một vụ tội phạm hoặc tai nạn",
+        "examples": [
+          {
+            "en": "witness for the defence/prosecution The key witness for the prosecution was given police protection.",
+            "vi": "witness for the defence/prosecution: Nhân chứng chủ chốt của bên công tố đã được cảnh sát bảo vệ."
+          },
+          {
+            "en": "act as/appear as/be called as a witness Doctors confirmed that he was not fit to be called as a witness in the trial.",
+            "vi": "act as/appear as/be called as a witness: Các bác sĩ xác nhận rằng ông không đủ điều kiện sức khỏe để được triệu tập làm nhân chứng trong phiên tòa."
+          },
+          {
+            "en": "The police are appealing for witnesses.",
+            "vi": "Cảnh sát đang kêu gọi các nhân chứng."
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "cefr": "B2",
+        "senseEn": "someone who signs an official document to prove that an event has happened or that someone is who they say they are:",
+        "vi": "người ký vào một văn bản chính thức để chứng minh một sự kiện đã xảy ra hoặc một người đúng như danh tính họ nói",
+        "examples": [
+          {
+            "en": "He signed the treaty in the presence of six witnesses.",
+            "vi": "Ông ấy đã ký hiệp ước trước sự chứng kiến của sáu nhân chứng."
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "cefr": "B2",
+        "senseEn": "to see something happen, especially an accident or a crime:",
+        "vi": "chứng kiến điều gì đó xảy ra, đặc biệt là một tai nạn hoặc một vụ tội phạm",
+        "examples": [
+          {
+            "en": "The police want to hear from anyone who witnessed the incident.",
+            "vi": "Cảnh sát muốn nghe thông tin từ bất kỳ ai đã chứng kiến sự việc."
+          },
+          {
+            "en": "witness an attack/crime",
+            "vi": "chứng kiến một vụ tấn công/vụ tội phạm"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "cefr": "B2",
+        "senseEn": "to sign your name on an official document to prove that an event has happened or that someone is who they say they are:",
+        "vi": "ký tên vào một văn bản chính thức để chứng minh một sự kiện đã xảy ra hoặc một người đúng như danh tính họ nói",
+        "examples": [
+          {
+            "en": "witness an agreement/contract/signature She asked a colleague to witness the contract.",
+            "vi": "witness an agreement/contract/signature: Cô ấy nhờ một đồng nghiệp ký làm chứng hợp đồng."
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "cefr": "B2",
+        "senseEn": "to experience something happening:",
+        "vi": "trải qua việc điều gì đó xảy ra",
+        "examples": [
+          {
+            "en": "India witnessed significant jumps in its growth rates as it opened up its economy to international trade.",
+            "vi": "Ấn Độ đã chứng kiến mức tăng trưởng vượt bậc khi mở cửa nền kinh tế cho thương mại quốc tế."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wound",
+    "lemma": "wound",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/wuːnd/",
+      "us": "/wuːnd/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B2",
+        "senseEn": "a damaged area of the body, such as a cut or hole in the skin or flesh made by a weapon:",
+        "vi": "một vùng bị tổn thương trên cơ thể, chẳng hạn như vết cắt hoặc lỗ thủng trên da hoặc thịt do vũ khí gây ra",
+        "examples": [
+          {
+            "en": "a gunshot wound",
+            "vi": "một vết thương do đạn bắn"
+          },
+          {
+            "en": "a chest/leg wound",
+            "vi": "một vết thương ở ngực/chân"
+          },
+          {
+            "en": "a flesh wound (= one that is not deep)",
+            "vi": "một vết thương ngoài da (vết thương không sâu)"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "a problem or great unhappiness:",
+        "vi": "một vấn đề hoặc nỗi buồn lớn",
+        "examples": [
+          {
+            "en": "She refuses to talk about the incident, saying it would only reopen old wounds (= make her remember unhappy past experiences).",
+            "vi": "Cô ấy từ chối nói về sự việc, cho rằng điều đó chỉ khơi lại những vết thương cũ (= khiến cô nhớ lại những trải nghiệm buồn trong quá khứ)."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "to damage an area of the body, especially by making a cut or hole in the skin:",
+        "vi": "gây tổn thương một vùng trên cơ thể, đặc biệt bằng cách tạo ra một vết cắt hoặc lỗ thủng trên da",
+        "examples": [
+          {
+            "en": "Flying glass wounded her in the face and neck.",
+            "vi": "Mảnh kính văng ra đã làm cô bị thương ở mặt và cổ."
+          },
+          {
+            "en": "The police chief was badly wounded in the explosion.",
+            "vi": "Cảnh sát trưởng đã bị thương nặng trong vụ nổ."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "senseEn": "to make someone feel upset:",
+        "vi": "làm cho ai đó cảm thấy buồn bã, tổn thương",
+        "examples": [
+          {
+            "en": "He was deeply wounded by her fierce criticism.",
+            "vi": "Anh ấy bị tổn thương sâu sắc bởi lời chỉ trích gay gắt của cô."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "senseEn": "past simple and past participle of wind",
+        "vi": "thì quá khứ đơn và quá khứ phân từ của wind",
+        "examples": []
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "senseEn": "past simple and past participle of wind",
+        "vi": "thì quá khứ đơn và quá khứ phân từ của wind",
+        "examples": []
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "senseEn": "a hurt or injury to the body, such as a cut or tear in the skin or flesh:",
+        "vi": "sự tổn thương hoặc chấn thương trên cơ thể, chẳng hạn như vết cắt hoặc vết rách trên da hoặc thịt",
+        "examples": [
+          {
+            "en": "a puncture wound",
+            "vi": "một vết thương thủng"
+          },
+          {
+            "en": "He had a deep wound in his arm and had lost a lot of blood.",
+            "vi": "Anh ấy có một vết thương sâu ở cánh tay và đã mất rất nhiều máu."
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "senseEn": "to hurt the feelings of someone; upset:",
+        "vi": "làm tổn thương cảm xúc của ai đó; làm buồn lòng",
+        "examples": [
+          {
+            "en": "He totally ignored her, and she was deeply wounded.",
+            "vi": "Anh hoàn toàn phớt lờ cô, và cô bị tổn thương sâu sắc."
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "senseEn": "to hurt or injure the body, as with a cut or tear in the skin or flesh:",
+        "vi": "làm đau hoặc gây thương tích cho cơ thể, chẳng hạn như với một vết cắt hoặc vết rách trên da hoặc thịt",
+        "examples": [
+          {
+            "en": "Several people were wounded by falling rocks.",
+            "vi": "Nhiều người đã bị thương do đá rơi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-wrap",
+    "lemma": "wrap",
+    "cefr": "B2",
+    "pos": "phrasal verb",
+    "ipa": {
+      "uk": "/ræp/",
+      "us": "/ræp/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B1",
+        "senseEn": "to cover or surround something with paper, cloth, or other material:",
+        "vi": "bao phủ hoặc bọc quanh vật gì bằng giấy, vải hoặc vật liệu khác",
+        "examples": [
+          {
+            "en": "She wrapped the present and tied it with ribbon.",
+            "vi": "Cô ấy gói món quà và thắt nơ bằng ruy băng."
+          },
+          {
+            "en": "wrap something in something Wrap the chicken in foil and cook it for two hours.",
+            "vi": "wrap something in something: Bọc con gà trong giấy bạc và nấu trong hai giờ."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "to cover someone with a piece of material in order to protect them:",
+        "vi": "quấn ai đó bằng một mảnh vải để bảo vệ họ",
+        "examples": [
+          {
+            "en": "wrap something in something She wrapped the baby in a blanket.",
+            "vi": "wrap something in something: Cô quấn em bé trong một chiếc chăn."
+          },
+          {
+            "en": "wrap something around something He wrapped a towel around his shoulders.",
+            "vi": "wrap something around something: Anh ấy quấn một chiếc khăn quanh vai."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "a sandwich made with one piece of very thin bread that is folded around a filling",
+        "vi": "một loại bánh sandwich làm từ một miếng bánh mì rất mỏng cuốn quanh phần nhân",
+        "examples": []
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "senseEn": "material that is used to cover or protect objects:",
+        "vi": "vật liệu dùng để bọc hoặc bảo vệ đồ vật",
+        "examples": [
+          {
+            "en": "plastic wrap",
+            "vi": "màng bọc nhựa"
+          },
+          {
+            "en": "gift wrap",
+            "vi": "giấy gói quà"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "senseEn": "a piece of paper folded to make a small envelope, used for carrying something such as a drug in the form of a powder:",
+        "vi": "một mảnh giấy gấp lại thành một phong bì nhỏ, dùng để đựng thứ gì đó như ma túy dạng bột",
+        "examples": [
+          {
+            "en": "wrap of People were selling wraps of cocaine and marijuana on the street.",
+            "vi": "wrap of: Mọi người đang rao bán những gói nhỏ cần sa và cocaine trên đường phố."
+          },
+          {
+            "en": "They found 13 heroin wraps in his pocket.",
+            "vi": "Họ tìm thấy 13 gói nhỏ hêrôin trong túi anh ta."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "senseEn": "a loose piece of clothing that is worn tied around the body:",
+        "vi": "một mảnh quần áo rộng được mặc quấn quanh cơ thể",
+        "examples": [
+          {
+            "en": "a beach wrap",
+            "vi": "một chiếc khăn quấn đi biển"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "senseEn": "a long piece of cloth worn around the shoulders for warmth or decoration, usually by women:",
+        "vi": "một mảnh vải dài đeo quanh vai để giữ ấm hoặc trang trí, thường dành cho phụ nữ",
+        "examples": [
+          {
+            "en": "a chiffon/silk wrap",
+            "vi": "một chiếc khăn choàng voan/lụa"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "senseEn": "used to describe a piece of clothing in which one part is pulled over so that it partly covers another part when the clothing is fastened around the body :",
+        "vi": "dùng để mô tả một loại quần áo có một phần được vắt chéo qua để che một phần phía kia khi mặc cố định quanh cơ thể",
+        "examples": [
+          {
+            "en": "wrap dress She showed off her baby bump for the first time in a sleek grey wrap dress.",
+            "vi": "wrap dress: Cô khoe vòng hai của mình lần đầu tiên trong một chiếc đầm quấn màu xám thanh lịch."
+          },
+          {
+            "en": "wrap top She wore a white, knee-length skirt and matching wrap top, teamed with high- heeled cowboy boots.",
+            "vi": "wrap top: Cô mặc một chiếc chân váy trắng dài đến đầu gối và chiếc áo quấn cùng màu, kết hợp với đôi bốt cao bồi gót cao."
+          },
+          {
+            "en": "wrap skirt She's wearing a black scoop-necked T-shirt and a simple, black ankle-length wrap skirt.",
+            "vi": "wrap skirt: Cô đang mặc một chiếc áo thun cổ tròn màu đen và một chiếc chân váy quấn màu đen đơn giản dài đến mắt cá chân."
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "senseEn": "to cover something or someone with paper, cloth, or other material:",
+        "vi": "bọc vật gì hoặc ai đó bằng giấy, vải hoặc vật liệu khác",
+        "examples": [
+          {
+            "en": "She wrapped the present and tied it with a ribbon.",
+            "vi": "Cô ấy gói món quà và thắt nơ bằng một dải ruy băng."
+          },
+          {
+            "en": "Wrap the chicken in foil and cook it for two hours.",
+            "vi": "Bọc gà trong giấy bạc rồi nấu trong hai giờ."
+          },
+          {
+            "en": "If you wrap yourself in this blanket, you will stay warm.",
+            "vi": "Nếu bạn quấn mình trong chiếc chăn này, bạn sẽ giữ được hơi ấm."
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "cefr": "B2",
+        "senseEn": "If you wrap your fingers or arms around something, you hold it tightly:",
+        "vi": "Nếu bạn quấn các ngón tay hoặc cánh tay quanh vật gì đó, nghĩa là bạn giữ nó thật chặt",
+        "examples": [
+          {
+            "en": "She sat back in her chair and wrapped her arms around her knees.",
+            "vi": "Cô ngả người ra ghế và vòng tay ôm lấy đầu gối."
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "cefr": "B2",
+        "senseEn": "a piece of clothing that a person, esp. a woman, wears around the shoulders to keep warm or as a stylish addition to a suit, coat, etc.:",
+        "vi": "một món trang phục mà một người, đặc biệt là phụ nữ, đeo quanh vai để giữ ấm hoặc như một phụ kiện tôn thêm vẻ sang trọng cho bộ vest, áo khoác, v.v.",
+        "examples": [
+          {
+            "en": "[ C ] a silk/woolen wrap",
+            "vi": "một chiếc khăn choàng lụa/len"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "cefr": "B2",
+        "senseEn": "Wrap is material that is used to cover or protect something, such as food:",
+        "vi": "Wrap là vật liệu dùng để bọc hoặc bảo vệ thứ gì đó, chẳng hạn như thực phẩm",
+        "examples": [
+          {
+            "en": "[ U ] Put some plastic wrap around the leftover meat.",
+            "vi": "Bọc một lớp màng nhựa quanh phần thịt thừa."
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "cefr": "B2",
+        "senseEn": "to put paper, cloth, or other material around something:",
+        "vi": "đặt giấy, vải hoặc vật liệu khác quanh vật gì đó",
+        "examples": [
+          {
+            "en": "She wrapped the gift in tissue paper and a red bow.",
+            "vi": "Cô gói món quà trong giấy mỏng và một chiếc nơ đỏ."
+          },
+          {
+            "en": "wrap sth in sth I got the dealer to deliver the car wrapped in a ribbon.",
+            "vi": "wrap sth in sth: Tôi nhờ người bán giao chiếc xe được quấn một dải ruy băng."
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "cefr": "B2",
+        "senseEn": "paper, cloth, or other material that is used to cover something:",
+        "vi": "giấy, vải hoặc vật liệu khác dùng để bọc vật gì đó",
+        "examples": [
+          {
+            "en": "The company decided to serve hamburgers in wraps made mainly of paper.",
+            "vi": "Công ty quyết định bán hamburger trong loại giấy gói chủ yếu làm từ giấy."
+          },
+          {
+            "en": "foil/plastic wrap",
+            "vi": "giấy bạc/màng bọc nhựa"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "cefr": "B2",
+        "senseEn": "to keep something secret or to be secret:",
+        "vi": "giữ điều gì đó bí mật hoặc được giữ kín",
+        "examples": [
+          {
+            "en": "The firm kept its troubles under wraps.",
+            "vi": "Công ty đã giấu kín những rắc rối của mình."
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "cefr": "B2",
+        "senseEn": "to make something that was secret known to other people or the public:",
+        "vi": "tiết lộ điều từng được giữ bí mật cho người khác hoặc công chúng biết",
+        "examples": [
+          {
+            "en": "Apple took the wraps off the new model of the iMac yesterday.",
+            "vi": "Apple đã vén màn ra mắt phiên bản mới của iMac vào ngày hôm qua."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-zone",
+    "lemma": "zone",
+    "cefr": "B2",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/zəʊn/",
+      "us": "/zoʊn/"
+    },
+    "senses": [
+      {
+        "id": 1,
+        "cefr": "B1",
+        "senseEn": "an area, especially one that is different from the areas around it because it has different characteristics or is used for different purposes:",
+        "vi": "một khu vực, đặc biệt là khu vực khác với các khu vực xung quanh bởi có đặc điểm khác hoặc được sử dụng cho các mục đích khác nhau",
+        "examples": [
+          {
+            "en": "He was charged with driving at 75 mph in a 55 mph zone.",
+            "vi": "Anh ta bị buộc tội lái xe với tốc độ 75 dặm/giờ trong khu vực giới hạn 55 dặm/giờ."
+          },
+          {
+            "en": "danger zone This stretch of coast has been designated a danger zone.",
+            "vi": "danger zone: Đoạn bờ biển này đã được chỉ định là khu vực nguy hiểm."
+          },
+          {
+            "en": "no-fly zone The UN Security Council has established a no-fly zone (= one where aircraft are not permitted to fly).",
+            "vi": "no-fly zone: Hội đồng Bảo an Liên Hợp Quốc đã thiết lập một vùng cấm bay (= nơi máy bay không được phép bay)."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "cefr": "B2",
+        "senseEn": "one of the five parts the earth is divided into according to temperature, marked by imaginary lines going around it from east to west:",
+        "vi": "một trong năm phần mà trái đất được chia theo nhiệt độ, được đánh dấu bởi những đường tưởng tượng chạy vòng quanh nó từ đông sang tây",
+        "examples": [
+          {
+            "en": "temperate zone",
+            "vi": "vùng ôn đới"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "cefr": "B2",
+        "senseEn": "in basketball, American football, and some other sports, a system of defending in which each player is responsible for defending an area rather than an opposing player:",
+        "vi": "trong bóng rổ, bóng bầu dục Mỹ và một số môn thể thao khác, một hệ thống phòng thủ trong đó mỗi cầu thủ chịu trách nhiệm bảo vệ một khu vực thay vì kèm một cầu thủ đối phương",
+        "examples": [
+          {
+            "en": "They have been working on playing zone when it is too difficult to cover a fast opponent one one one.",
+            "vi": "Họ đã tập luyện cách chơi phòng thủ khu vực khi quá khó để kèm một đối thủ nhanh theo kiểu một đấu một."
+          },
+          {
+            "en": "Their opponents are almost guaranteed to play a lot of zone.",
+            "vi": "Đối thủ của họ gần như chắc chắn sẽ chơi phòng thủ khu vực rất nhiều."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "cefr": "B2",
+        "senseEn": "to give a special purpose to a particular area, such as an area in a town:",
+        "vi": "quy hoạch một mục đích sử dụng đặc biệt cho một khu vực cụ thể, chẳng hạn như một khu vực trong thị trấn",
+        "examples": [
+          {
+            "en": "be zoned for The former dockyard has been zoned for industrial use.",
+            "vi": "be zoned for: Khu xưởng đóng tàu cũ đã được quy hoạch cho mục đích công nghiệp."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "cefr": "B2",
+        "senseEn": "an area, esp. one that has different characteristics from the ones around it or is used for different purposes:",
+        "vi": "một khu vực, đặc biệt là khu vực có đặc điểm khác so với các khu vực xung quanh hoặc được sử dụng cho các mục đích khác nhau",
+        "examples": [
+          {
+            "en": "a construction/work/flood/combat/war zone",
+            "vi": "một khu vực xây dựng/nơi làm việc/vùng ngập lụt/vùng giao tranh/vùng chiến tranh"
+          },
+          {
+            "en": "He was charged with driving 75 mph in a 55 mph zone.",
+            "vi": "Anh ta bị buộc tội lái xe với tốc độ 75 dặm/giờ trong khu vực giới hạn 55 dặm/giờ."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "cefr": "B2",
+        "senseEn": "to set rules for the use of land or for the types of structures that can be built on it:",
+        "vi": "đặt ra các quy định cho việc sử dụng đất hoặc cho các loại công trình có thể xây dựng trên khu đất đó",
+        "examples": [
+          {
+            "en": "The land is now zoned for single-family homes on two-acre plots.",
+            "vi": "Khu đất hiện được quy hoạch cho nhà ở của một gia đình trên các lô đất hai mẫu."
+          },
+          {
+            "en": "This area was originally zoned commercial.",
+            "vi": "Khu vực này ban đầu được quy hoạch cho mục đích thương mại."
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "cefr": "B2",
+        "senseEn": "an area, especially one that is different from the areas around it, because it has different characteristics or is used for different purposes:",
+        "vi": "một khu vực, đặc biệt là khu vực khác với các khu vực xung quanh vì có đặc điểm khác hoặc được sử dụng cho các mục đích khác nhau",
+        "examples": [
+          {
+            "en": "a danger/safety zone",
+            "vi": "một khu vực nguy hiểm/an toàn"
+          },
+          {
+            "en": "a construction/no-parking/nuclear-free zone",
+            "vi": "một khu vực xây dựng/khu vực cấm đỗ xe/khu vực phi hạt nhân"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "cefr": "B2",
+        "senseEn": "one of the areas into which a larger area is divided for a particular purpose:",
+        "vi": "một trong những khu vực mà một khu vực lớn hơn được chia ra cho một mục đích cụ thể",
+        "examples": [
+          {
+            "en": "Most bus fares in the borough are to rise by 43%, while tube users in zone 1 will see an increase of 25%.",
+            "vi": "Hầu hết giá vé xe buýt trong quận dự kiến tăng 43%, trong khi hành khách tàu điện ngầm ở khu vực 1 sẽ thấy mức tăng 25%."
+          },
+          {
+            "en": "The car was going faster than 60 mph in a 40-mph zone.",
+            "vi": "Chiếc xe đang chạy nhanh hơn 60 dặm/giờ trong khu vực giới hạn 40 dặm/giờ."
+          },
+          {
+            "en": "a charging/fare zone New technology makes it much cheaper to determine whether a vehicle is in a charging zone.",
+            "vi": "a charging/fare zone: Công nghệ mới giúp việc xác định một phương tiện có nằm trong vùng thu phí hay không trở nên rẻ hơn nhiều."
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "cefr": "B2",
+        "senseEn": "an area of a city that is used for a particular purpose or activity:",
+        "vi": "một khu vực trong thành phố được sử dụng cho một mục đích hoặc hoạt động cụ thể",
+        "examples": [
+          {
+            "en": "a commercial/industrial/residential zone Trucks are permitted within a 20-25 mile commercial zone where they drop off their trailers.",
+            "vi": "a commercial/industrial/residential zone: Xe tải được phép hoạt động trong phạm vi khu thương mại rộng 20-25 dặm, nơi chúng trả rơ moóc của mình."
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "cefr": "B2",
+        "senseEn": "a geographical region or group of countries that share a particular system, law, etc.:",
+        "vi": "một vùng địa lý hoặc nhóm các quốc gia chia sẻ một hệ thống, luật lệ cụ thể, v.v.",
+        "examples": [
+          {
+            "en": "customs-free/passport-free zones",
+            "vi": "các khu vực miễn thuế hải quan/khu vực miễn hộ chiếu"
+          },
+          {
+            "en": "Next to the airport is a special economic zone, an enclave of relative economic freedom designed to attract investors.",
+            "vi": "Bên cạnh sân bay là một khu kinh tế đặc biệt, một vùng đất có nền kinh tế tương đối tự do được thiết kế để thu hút các nhà đầu tư."
+          },
+          {
+            "en": "External exchange rates matter less in a single currency zone of such size.",
+            "vi": "Tỷ giá hối đoái bên ngoài ít quan trọng hơn trong một khu vực dùng chung một đồng tiền có quy mô như vậy."
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "cefr": "B2",
+        "senseEn": "to divide an area of land into different smaller areas:",
+        "vi": "chia một khu vực đất đai thành các khu vực nhỏ hơn khác nhau",
+        "examples": [
+          {
+            "en": "They will have to zone a sufficient amount of land to meet housing needs.",
+            "vi": "Họ sẽ phải phân vùng một lượng đất đủ để đáp ứng nhu cầu nhà ở."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{
+ "id": "oxford-regional",
+ "lemma": "regional",
+ "cefr": "B2",
+ "pos": "phrase",
+ "ipa": {
+  "uk": "/ˈriː.dʒən.əl/",
+  "us": "/ˈriː.dʒən.əl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "phrase",
+   "senseEn": "relating to or coming from a particular part of a country:",
+   "ipa": {
+    "uk": "ˈriː.dʒən.əl",
+    "us": "ˈriː.dʒən.əl"
+   },
+   "examples": [
+    "a regional newspaper",
+    "regional accent He spoke with with such a strong regional accent that I could hardly understand him.",
+    "regional dialect There are, by some counts, over 40 different regional dialects in the UK"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "relating to or coming from a particular part of a country or a particular part of the world:",
+   "ipa": null,
+   "examples": [
+    "a regional director/manager",
+    "regional demand/distribution",
+    "a regional economy/market"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "used to describe a company or an organization that operates in a particular part of a country rather than the whole country:",
+   "ipa": null,
+   "examples": [
+    "regional businesses/companies",
+    "a regional bank/newspaper"
+   ]
+  }
+ ]
+}

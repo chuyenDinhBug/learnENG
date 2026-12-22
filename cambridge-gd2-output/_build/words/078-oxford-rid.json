@@ -1,0 +1,74 @@
+{
+ "id": "oxford-rid",
+ "lemma": "rid",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/rɪd/",
+  "us": "/rɪd/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "to not now have an unwanted or unpleasant task, object, or person:",
+   "ipa": {
+    "uk": "rɪd",
+    "us": "rɪd"
+   },
+   "examples": [
+    "I didn't enjoy marking those papers and I was glad to be rid of them."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B1",
+   "pos": "adjective",
+   "senseEn": "to remove or throw away something unwanted:",
+   "ipa": {
+    "uk": "rɪd",
+    "us": "rɪd"
+   },
+   "examples": [
+    "That cream got rid of my skin rash."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B1",
+   "pos": "adjective",
+   "senseEn": "to sell an old or unwanted possession:",
+   "ipa": {
+    "uk": "rɪd",
+    "us": "rɪd"
+   },
+   "examples": [
+    "Have you managed to get rid of your old Volvo yet?"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "C1",
+   "pos": "adjective",
+   "senseEn": "to send away someone annoying or to persuade them to leave:",
+   "ipa": {
+    "uk": "rɪd",
+    "us": "rɪd"
+   },
+   "examples": [
+    "We got rid of our unwelcome guests by saying we had to go to bed."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to free a person or place of something unwanted or harmful:",
+   "ipa": null,
+   "examples": [
+    "In the city, it is hard to rid a building permanently of pests."
+   ]
+  }
+ ]
+}

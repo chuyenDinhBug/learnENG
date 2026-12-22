@@ -1,0 +1,25 @@
+{
+ "id": "oxford-popularity",
+ "lemma": "popularity",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˌpɒp.jəˈlær.ə.ti/",
+  "us": "/ˌpɑː.pjəˈler.ə.t̬i/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "the fact that something or someone is liked, enjoyed, or supported by many people:",
+   "ipa": {
+    "uk": "ˌpɒp.jəˈlær.ə.ti",
+    "us": "ˌpɑː.pjəˈler.ə.t̬i"
+   },
+   "examples": [
+    "the increasing popularity of organic food"
+   ]
+  }
+ ]
+}

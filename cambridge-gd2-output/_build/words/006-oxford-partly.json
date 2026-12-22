@@ -1,0 +1,26 @@
+{
+ "id": "oxford-partly",
+ "lemma": "partly",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˈpɑːt.li/",
+  "us": "/ˈpɑːrt.li/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "idiom",
+   "senseEn": "to some degree, but not completely:",
+   "ipa": {
+    "uk": "ˈpɑːt.li",
+    "us": "ˈpɑːrt.li"
+   },
+   "examples": [
+    "His attractiveness is partly due to his self-confidence.",
+    "The house is partly owned by her father."
+   ]
+  }
+ ]
+}

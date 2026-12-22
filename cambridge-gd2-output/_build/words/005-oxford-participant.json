@@ -1,0 +1,43 @@
+{
+ "id": "oxford-participant",
+ "lemma": "participant",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/pɑːˈtɪs.ɪ.pənt/",
+  "us": "/pɑːrˈtɪs.ə.pənt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "idiom",
+   "senseEn": "a person who takes part in or becomes involved in a particular activity",
+   "ipa": {
+    "uk": "pɑːˈtɪs.ɪ.pənt",
+    "us": "pɑːrˈtɪs.ə.pənt"
+   },
+   "examples": []
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person who takes part in or becomes involved in a particular activity:",
+   "ipa": null,
+   "examples": [
+    "Participants in the experiment also keep track of what they eat and drink over three days so their eating habits can be evaluated."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone who takes part in an event or activity:",
+   "ipa": null,
+   "examples": [
+    "a participant in sth We need to double the number of participants in the annual staff survey."
+   ]
+  }
+ ]
+}

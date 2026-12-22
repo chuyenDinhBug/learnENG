@@ -1,0 +1,85 @@
+{
+ "id": "oxford-publication",
+ "lemma": "publication",
+ "cefr": "B2",
+ "pos": "phrasal verb",
+ "ipa": {
+  "uk": "/ˌpʌb.lɪˈkeɪ.ʃən/",
+  "us": "/ˌpʌb.ləˈkeɪ.ʃən/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "the act of making information or stories available to people in a printed or electronic form:",
+   "ipa": {
+    "uk": "ˌpʌb.lɪˈkeɪ.ʃən",
+    "us": "ˌpʌb.ləˈkeɪ.ʃən"
+   },
+   "examples": [
+    "The brochure will be ready for publication in September.",
+    "Will you arrange the publication of the names of the winners?",
+    "When is the publication date? (= When will the book be available to buy?)"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "a book, magazine, newspaper, or document in which information or stories are published:",
+   "ipa": {
+    "uk": "ˌpʌb.lɪˈkeɪ.ʃən",
+    "us": "ˌpʌb.ləˈkeɪ.ʃən"
+   },
+   "examples": [
+    "Our latest publication is a magazine for health enthusiasts."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a book, magazine, newspaper, or document, or the act of making information or writing available, esp. in a printed form:",
+   "ipa": null,
+   "examples": [
+    "[ C ] His writing appears frequently in French, Mexican, and Canadian publications.",
+    "[ U ] The publication of the marathon finishers will be in next Sunday’s newspaper."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the act of making information, stories, or pictures available to people either in books, newspapers, magazines, etc. or online:",
+   "ipa": null,
+   "examples": [
+    "They secured a High Court injunction to stop the publication of a misleading advertisement.",
+    "The catalogue will be ready for publication in September.",
+    "A new publication date of April 21 has been agreed."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a book, magazine, report, etc. that is published:",
+   "ipa": null,
+   "examples": [
+    "The company placed ads in many different publications.",
+    "print/online/trade publications",
+    "monthly/weekly publications"
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the act of giving the public details about a particular thing:",
+   "ipa": null,
+   "examples": [
+    "Their shares were pushed up nearly 8% after publication of the figures."
+   ]
+  }
+ ]
+}

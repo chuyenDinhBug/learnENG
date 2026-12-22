@@ -1,0 +1,125 @@
+{
+ "id": "oxford-potential",
+ "lemma": "potential",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/pəˈten.ʃəl/",
+  "us": "/poʊˈten.ʃəl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "possible when the necessary conditions exist:",
+   "ipa": {
+    "uk": "pəˈten.ʃəl",
+    "us": "poʊˈten.ʃəl"
+   },
+   "examples": [
+    "potential buyer A number of potential buyers have expressed interest in the company.",
+    "potential customer Many potential customers are waiting for a fall in prices before buying.",
+    "potential danger The accident is a grim reminder of the potential dangers involved in North Sea oil production."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone's or something's ability to develop, achieve, or succeed:",
+   "ipa": {
+    "uk": "pəˈten.ʃəl",
+    "us": "poʊˈten.ʃəl"
+   },
+   "examples": [
+    "potential for The region has enormous potential for economic development.",
+    "achieve your potential I don't feel I'm achieving my full potential in my present job.",
+    "[ + to infinitive ] You have the potential to reach the top of your profession."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the amount of electricity passing through an electric circuit, measured in volts",
+   "ipa": {
+    "uk": "pəˈten.ʃəl",
+    "us": "poʊˈten.ʃəl"
+   },
+   "examples": []
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "possible but not yet achieved:",
+   "ipa": null,
+   "examples": [
+    "He was eager to talk with potential customers."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "Someone’s potential is an ability the person has not yet developed:",
+   "ipa": null,
+   "examples": [
+    "She keeps saying I should live up to my potential."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "Potential energy is the energy that something has because of its position and structure, not because of its movement.",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "Electric potential is a measure of the power of electrical energy, measured in volts.",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "able to develop into something in the future when the necessary conditions exist:",
+   "ipa": null,
+   "examples": [
+    "There are potential problems at every stage of the drug production chain.",
+    "A number of potential buyers are thought to have shown interest.",
+    "a potential cost/market"
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "the possibility of something developing or happening in a particular way:",
+   "ipa": null,
+   "examples": [
+    "have the potential for sth/to do sth These equity securities are believed to have the potential for high earnings growth.",
+    "commercial/economic potential",
+    "growth/market/sales potential"
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "natural qualities or abilities that mean that someone or something may or should succeed or achieve something:",
+   "ipa": null,
+   "examples": [
+    "enormous/great/huge potential This marketing idea has great potential.",
+    "We have put additional resources into the company to ensure it reaches its full potential in Scotland.",
+    "have the potential to be sth He has the potential to be the very best."
+   ]
+  }
+ ]
+}

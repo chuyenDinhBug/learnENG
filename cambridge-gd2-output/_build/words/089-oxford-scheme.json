@@ -1,0 +1,118 @@
+{
+ "id": "oxford-scheme",
+ "lemma": "scheme",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/skiːm/",
+  "us": "/skiːm/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "an organized plan for doing something, especially something dishonest or illegal that will bring a good result for you:",
+   "ipa": {
+    "uk": "skiːm",
+    "us": "skiːm"
+   },
+   "examples": [
+    "He has a hare-brained/crazy scheme for getting rich before he's 20."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "an officially organized plan or system:",
+   "ipa": {
+    "uk": "skiːm",
+    "us": "skiːm"
+   },
+   "examples": [
+    "Under the current marking/mark scheme, you need 90 percent to get an A.",
+    "a training/housing/play scheme",
+    "a pension/savings scheme"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to make clever, secret plans that often deceive others:",
+   "ipa": {
+    "uk": "skiːm",
+    "us": "skiːm"
+   },
+   "examples": [
+    "All her assistants were scheming against her.",
+    "[ + to infinitive ] For months he had been scheming to prevent her from getting the top job."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a plan for doing or organizing something:",
+   "ipa": null,
+   "examples": [
+    "The committee came up with a creative fundraising scheme.",
+    "The yellow and white color scheme brightened up the kitchen."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "A scheme is also a secret and dishonest plan:",
+   "ipa": null,
+   "examples": [
+    "[ + to infinitive ] They devised a scheme to defraud the government of millions of dollars."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to make a plan, esp. a secret and dishonest one:",
+   "ipa": null,
+   "examples": [
+    "[ + to infinitive ] He was scheming to get the top job from the moment he joined the company."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an officially organized plan or system:",
+   "ipa": null,
+   "examples": [
+    "a scheme to do sth The firm is lead developer on a scheme to construct 800 homes.",
+    "devise/come up with a scheme They have devised a scheme that allows entrepreneurs to benefit from each other's success.",
+    "introduce/launch/set up a scheme"
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a plan for getting an advantage for yourself, especially by deceiving others:",
+   "ipa": null,
+   "examples": [
+    "a scheme to do sth He was planning a scheme to rob people of their savings.",
+    "participate in/be involved in a scheme"
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to make clever secret plans which are intended to deceive people:",
+   "ipa": null,
+   "examples": [
+    "scheme against sb His staff were scheming against him."
+   ]
+  }
+ ]
+}

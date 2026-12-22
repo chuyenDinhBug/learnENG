@@ -1,0 +1,115 @@
+{
+ "id": "oxford-rubber",
+ "lemma": "rubber",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈrʌb.ər/",
+  "us": "/ˈrʌb.ɚ/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an elastic substance (= that stretches) made either from the juice of particular tropical trees or artificially:",
+   "ipa": {
+    "uk": "ˈrʌb.ər",
+    "us": "ˈrʌb.ɚ"
+   },
+   "examples": [
+    "Tyres are almost always made of rubber."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "A2",
+   "pos": "noun",
+   "senseEn": "an eraser mainly US",
+   "ipa": {
+    "uk": "ˈrʌb.ər",
+    "us": "ˈrʌb.ɚ"
+   },
+   "examples": []
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "slang for a condom",
+   "ipa": {
+    "uk": "ˈrʌb.ər",
+    "us": "ˈrʌb.ɚ"
+   },
+   "examples": []
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "in baseball, a strip of rubber on a mound (= raised area) that the foot of the pitcher must be touching when they start to throw the ball:",
+   "ipa": {
+    "uk": "ˈrʌb.ər",
+    "us": "ˈrʌb.ɚ"
+   },
+   "examples": [
+    "He likes to pitch from the far left side of the rubber."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "old-fashioned for overshoes :",
+   "ipa": {
+    "uk": "ˈrʌb.ər",
+    "us": "ˈrʌb.ɚ"
+   },
+   "examples": [
+    "It looks like rain so you might want to wear your rubbers."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a series of three or five games between two teams, especially in card games or cricket:",
+   "ipa": {
+    "uk": "ˈrʌb.ər",
+    "us": "ˈrʌb.ɚ"
+   },
+   "examples": [
+    "We played a rubber of bridge."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an elastic, waterproof substance made either from the juice of a tree that grows in hotter parts of the world or artificially:",
+   "ipa": null,
+   "examples": [
+    "[ U ] rubber boots/gloves",
+    "[ U ] Tires are made of rubber."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "Br A rubber is an eraser.",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "Rubbers are waterproof shoes made of rubber, which are worn over regular shoes to keep them dry:",
+   "ipa": null,
+   "examples": [
+    "[ pl ] Wear your rubbers – it’s raining."
+   ]
+  }
+ ]
+}

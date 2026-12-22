@@ -1,0 +1,137 @@
+{
+ "id": "oxford-pursue",
+ "lemma": "pursue",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/pəˈsjuː/",
+  "us": "/pɚˈsuː/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to follow someone or something, usually to try to catch him, her, or it:",
+   "ipa": {
+    "uk": "pəˈsjuː",
+    "us": "pɚˈsuː"
+   },
+   "examples": [
+    "The car was pursued by helicopters.",
+    "The hunters spent hours pursuing their prey.",
+    "He was killed by the driver of a stolen car who was being hotly pursued by the police."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to try very hard to persuade someone to accept a job:",
+   "ipa": {
+    "uk": "pəˈsjuː",
+    "us": "pɚˈsuː"
+   },
+   "examples": [
+    "The company has been pursuing Holton for some time, but so far he has rejected all their offers."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to try to discover information about a subject:",
+   "ipa": {
+    "uk": "pəˈsjuː",
+    "us": "pɚˈsuː"
+   },
+   "examples": [
+    "We will not be pursuing this matter any further.",
+    "The police are currently pursuing several lines of inquiry into the case.",
+    "I don't think this idea is worth pursuing any further."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to try very hard to persuade someone to have a relationship with you:",
+   "ipa": {
+    "uk": "pəˈsjuː",
+    "us": "pɚˈsuː"
+   },
+   "examples": [
+    "He's been pursuing her for months and yet she's so clearly not interested."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "C1",
+   "pos": "verb",
+   "senseEn": "If you pursue a plan, activity, or situation, you try to do it or achieve it, usually over a long period of time:",
+   "ipa": {
+    "uk": "pəˈsjuː",
+    "us": "pɚˈsuː"
+   },
+   "examples": [
+    "He decided to pursue a career in television.",
+    "We need to decide soon what marketing strategy we should pursue for these new products.",
+    "Michael Evans is leaving the company to pursue his own business interests."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to follow or search for someone or something, in order to catch or attack that person or thing:",
+   "ipa": null,
+   "examples": [
+    "[ I ] The police pursued on foot, but lost him in the crowd."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to try to achieve:",
+   "ipa": null,
+   "examples": [
+    "She single-mindedly pursued her goal of earning a law degree."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to continue to do:",
+   "ipa": null,
+   "examples": [
+    "The hobbies that I pursue in my spare time are crafts – woodworking, mainly."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "To pursue is also to continue to consider:",
+   "ipa": null,
+   "examples": [
+    "I don’t think the idea is worth pursuing."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to try to achieve something:",
+   "ipa": {
+    "uk": "pəˈsjuː",
+    "us": "pərˈsuː"
+   },
+   "examples": [
+    "He plans to pursue a career in advertising.",
+    "to pursue a goal/dream/solution"
+   ]
+  }
+ ]
+}

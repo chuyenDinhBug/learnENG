@@ -1,0 +1,39 @@
+{
+ "id": "oxford-rapid",
+ "lemma": "rapid",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˈræp.ɪd/",
+  "us": "/ˈræp.ɪd/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "fast or sudden:",
+   "ipa": {
+    "uk": "ˈræp.ɪd",
+    "us": "ˈræp.ɪd"
+   },
+   "examples": [
+    "The 1990s were a period of rapid change/growth.",
+    "I was startled by a rapid movement to my left.",
+    "His response to the accusation was rapid."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "quick or sudden:",
+   "ipa": null,
+   "examples": [
+    "rapid growth",
+    "There’s been rapid change in China.",
+    "We kept up a rapid pace."
+   ]
+  }
+ ]
+}

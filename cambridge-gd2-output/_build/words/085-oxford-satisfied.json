@@ -1,0 +1,40 @@
+{
+ "id": "oxford-satisfied",
+ "lemma": "satisfied",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/ˈsæt.ɪs.faɪd/",
+  "us": "/ˈsæt̬.ɪs.faɪd/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "adjective",
+   "senseEn": "pleased because you have got what you wanted, or because something has happened in the way that you wanted:",
+   "ipa": {
+    "uk": "ˈsæt.ɪs.faɪd",
+    "us": "ˈsæt̬.ɪs.faɪd"
+   },
+   "examples": [
+    "Some people are never satisfied!",
+    "a satisfied smile",
+    "Are you satisfied with the new arrangement?"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C1",
+   "pos": "adjective",
+   "senseEn": "If you are satisfied that something is true, you believe it:",
+   "ipa": {
+    "uk": "ˈsæt.ɪs.faɪd",
+    "us": "ˈsæt̬.ɪs.faɪd"
+   },
+   "examples": [
+    "The judge was satisfied (that) she was telling the truth."
+   ]
+  }
+ ]
+}

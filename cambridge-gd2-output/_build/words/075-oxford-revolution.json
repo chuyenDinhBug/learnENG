@@ -1,0 +1,99 @@
+{
+ "id": "oxford-revolution",
+ "lemma": "revolution",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˌrev.əˈluː.ʃən/",
+  "us": "/ˌrev.əˈluː.ʃən/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a change in the way a country is governed, usually to a different political system and often using violence or war:",
+   "ipa": {
+    "uk": "ˌrev.əˈluː.ʃən",
+    "us": "ˌrev.əˈluː.ʃən"
+   },
+   "examples": [
+    "The French Revolution changed France from a monarchy to a republic.",
+    "The country seems to be heading towards revolution."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a very important change in the way that people do things:",
+   "ipa": {
+    "uk": "ˌrev.əˈluː.ʃən",
+    "us": "ˌrev.əˈluː.ʃən"
+   },
+   "examples": [
+    "a technological revolution",
+    "Penicillin produced a revolution in medicine."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a circular movement:",
+   "ipa": {
+    "uk": "ˌrev.əˈluː.ʃən",
+    "us": "ˌrev.əˈluː.ʃən"
+   },
+   "examples": [
+    "The revolution of the earth around the sun was proposed by Copernicus."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "one complete circular movement of something, for example a wheel:",
+   "ipa": {
+    "uk": "ˌrev.əˈluː.ʃən",
+    "us": "ˌrev.əˈluː.ʃən"
+   },
+   "examples": [
+    "Engine speed can be measured in revolutions per minute (abbreviation rpm)."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a sudden and great change, esp. the violent change of a system of government:",
+   "ipa": null,
+   "examples": [
+    "[ U ] The country seems to be heading toward revolution.",
+    "[ C ] The discovery of penicillin produced a revolution in medicine."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a movement in a circle or curve around a central point:",
+   "ipa": null,
+   "examples": [
+    "[ C ] The moon makes one revolution around the earth in about 29.5 days."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a big change or improvement in the way that something works or looks, or in the way that people do a particular activity:",
+   "ipa": null,
+   "examples": [
+    "a revolution in sth Facing up to climate change requires a revolution in business thinking.",
+    "an economic/technological/green revolution",
+    "the digital/internet/IT revolution"
+   ]
+  }
+ ]
+}

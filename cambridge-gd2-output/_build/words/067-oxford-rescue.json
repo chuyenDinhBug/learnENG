@@ -1,0 +1,130 @@
+{
+ "id": "oxford-rescue",
+ "lemma": "rescue",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/ˈres.kjuː/",
+  "us": "/ˈres.kjuː/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "verb",
+   "senseEn": "to help someone or something out of a dangerous, harmful, or unpleasant situation:",
+   "ipa": {
+    "uk": "ˈres.kjuː",
+    "us": "ˈres.kjuː"
+   },
+   "examples": [
+    "rescue someone/something from something The lifeboat rescued the sailors from the sinking boat.",
+    "The government has refused to rescue the company from bankruptcy."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B1",
+   "pos": "verb",
+   "senseEn": "the act of helping someone out of a dangerous or unpleasant situation:",
+   "ipa": {
+    "uk": "ˈres.kjuː",
+    "us": "ˈres.kjuː"
+   },
+   "examples": [
+    "Lifeboats carry out many rescues every month.",
+    "We huddled together on the cliff ledge, waiting for rescue.",
+    "come to your rescue I didn't know anybody at the party, but the hostess came to my rescue (= helped me out of a difficult situation) by introducing me to a few people."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "a place where animals who are ill, injured, not cared for, or badly treated can be taken and given treatment and care:",
+   "ipa": {
+    "uk": "ˈres.kjuː",
+    "us": "ˈres.kjuː"
+   },
+   "examples": [
+    "We got our dog from a rescue.",
+    "A lot of rescues take in domestic cats, but not ferals."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "an animal that has been taken from a situation in which it was not cared for or was treated badly and has been given a home:",
+   "ipa": {
+    "uk": "ˈres.kjuː",
+    "us": "ˈres.kjuː"
+   },
+   "examples": [
+    "She owns three dogs; two of them are rescues."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "A rescue animal is one that has been taken from a situation where it was not cared for or was treated badly and has been given a home:",
+   "ipa": {
+    "uk": "ˈres.kjuː",
+    "us": "ˈres.kjuː"
+   },
+   "examples": [
+    "I'm determined our next dog is going to be a rescue animal.",
+    "We encourage people to consider taking an older rescue cat."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "A rescue animal is one that is trained to help people out of dangerous situations:",
+   "ipa": {
+    "uk": "ˈres.kjuː",
+    "us": "ˈres.kjuː"
+   },
+   "examples": [
+    "Supplies and rescue dogs were prevented from reaching the earthquake-hit region.",
+    "Vets treated rescue animals for pain and exhaustion during the search."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to save someone or something from a dangerous, harmful, or difficult situation:",
+   "ipa": null,
+   "examples": [
+    "Medical teams immediately rushed in to rescue persons trapped in buildings and give medical aid."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to save a person, company, economy, etc. from financial failure:",
+   "ipa": null,
+   "examples": [
+    "The government is under pressure to rescue people who lost their pensions in the banking crisis.",
+    "These are desperate measures aimed at rescuing a sinking economy.",
+    "rescue sb/sth from sth The company was rescued from administration by the Government two years ago."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "the saving of someone or something from financial failure :",
+   "ipa": null,
+   "examples": [
+    "The rescue of the banks by government will work only if it restores economic growth.",
+    "An Indian company came to the rescue with a ten million dollar investment.",
+    "a rescue plan/strategy"
+   ]
+  }
+ ]
+}

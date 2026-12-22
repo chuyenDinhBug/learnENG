@@ -1,0 +1,50 @@
+{
+ "id": "oxford-relevant",
+ "lemma": "relevant",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˈrel.ə.vənt/",
+  "us": "/ˈrel.ə.vənt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "connected with what is happening or being discussed:",
+   "ipa": {
+    "uk": "ˈrel.ə.vənt",
+    "us": "ˈrel.ə.vənt"
+   },
+   "examples": [
+    "Education should be relevant to the child's needs.",
+    "For further information, please refer to the relevant leaflet.",
+    "The point is highly relevant to this discussion."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "correct or suitable for a particular purpose:",
+   "ipa": {
+    "uk": "ˈrel.ə.vənt",
+    "us": "ˈrel.ə.vənt"
+   },
+   "examples": [
+    "plans to make schooling more relevant to life beyond school"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "related to a subject or to something happening or being discussed:",
+   "ipa": null,
+   "examples": [
+    "We turned over relevant documents to the investigating team."
+   ]
+  }
+ ]
+}

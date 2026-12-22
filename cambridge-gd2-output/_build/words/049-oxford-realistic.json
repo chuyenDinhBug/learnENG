@@ -1,0 +1,59 @@
+{
+ "id": "oxford-realistic",
+ "lemma": "realistic",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˌrɪəˈlɪs.tɪk/",
+  "us": "/ˌriː.əˈlɪs.tɪk/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "accepting things as they are in fact and not making decisions based on unlikely hopes for the future:",
+   "ipa": {
+    "uk": "ˌrɪəˈlɪs.tɪk",
+    "us": "ˌriː.əˈlɪs.tɪk"
+   },
+   "examples": [
+    "Let's be realistic (about this) - I just can't afford to pay that much money.",
+    "It isn't realistic to expect people to work for so little money."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "seeming to exist or be happening in fact:",
+   "ipa": {
+    "uk": "ˌrɪəˈlɪs.tɪk",
+    "us": "ˌriː.əˈlɪs.tɪk"
+   },
+   "examples": [
+    "The special effects were so realistic."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "having or showing a practical awareness of things as they are:",
+   "ipa": null,
+   "examples": [
+    "She is realistic about her chances of winning."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "Realistic also means appearing to be existing or happening in fact:",
+   "ipa": null,
+   "examples": [
+    "The scene in the movie where the dinosaur hatches from the egg is incredibly realistic."
+   ]
+  }
+ ]
+}

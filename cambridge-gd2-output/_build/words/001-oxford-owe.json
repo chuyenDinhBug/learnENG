@@ -1,0 +1,85 @@
+{
+ "id": "oxford-owe",
+ "lemma": "owe",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/əʊ/",
+  "us": "/oʊ/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "verb",
+   "senseEn": "to need to pay or give something to someone because they have lent money to you, or in exchange for something they have done for you:",
+   "ipa": {
+    "uk": "əʊ",
+    "us": "oʊ"
+   },
+   "examples": [
+    "[ + two objects ] I owe Janet $50.",
+    "owe something on something We still owe $1,000 on our car (= we still need to pay $1,000 before we own our car).",
+    "owe someone for something I owe you a drink for helping me move."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C2",
+   "pos": "verb",
+   "senseEn": "to have success, happiness, a job, etc. only because of what someone has given you or done for you or because of your own efforts:",
+   "ipa": {
+    "uk": "əʊ",
+    "us": "oʊ"
+   },
+   "examples": [
+    "owe something to someone/something I owe my success to my education.",
+    "He owes his life to the staff at the hospital.",
+    "I owe everything (= I am very grateful) to my parents."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to have the responsibility to pay or give back something you have received from someone:",
+   "ipa": null,
+   "examples": [
+    "[ T ] Don’t forget – you owe me ten dollars."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to be grateful to someone or something because of what the person or thing provided or made possible:",
+   "ipa": null,
+   "examples": [
+    "I owe a lot to my parents, who have always supported and encouraged me."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to need to pay or give something to someone because they have lent money to you:",
+   "ipa": null,
+   "examples": [
+    "owe sb $5/$500, etc. I owe you £200.",
+    "How much do we owe the bank?",
+    "He claims the firm owes him money."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to have had someone help you or do something good for you, so that you should do something similar for them:",
+   "ipa": null,
+   "examples": [
+    "He owes you a favor for helping him with the project.",
+    "owe sb (one) Thanks - I owe you one!"
+   ]
+  }
+ ]
+}

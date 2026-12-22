@@ -1,0 +1,89 @@
+{
+ "id": "oxford-praise",
+ "lemma": "praise",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/preɪz/",
+  "us": "/preɪz/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to express admiration or approval of the achievements or characteristics of a person or thing:",
+   "ipa": {
+    "uk": "preɪz",
+    "us": "preɪz"
+   },
+   "examples": [
+    "be praised for He should be praised for his honesty.",
+    "My parents always praised me when I did well at school.",
+    "be highly praised He was highly praised for his research on heart disease."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to honour, worship, and express admiration for a god:",
+   "ipa": {
+    "uk": "preɪz",
+    "us": "preɪz"
+   },
+   "examples": [
+    "They sang hymns praising God."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C1",
+   "pos": "noun",
+   "senseEn": "things that you say that express your admiration and approval of someone or something:",
+   "ipa": {
+    "uk": "preɪz",
+    "us": "preɪz"
+   },
+   "examples": [
+    "praise for They deserve praise for all their hard work.",
+    "win praise His economic policies have won widespread praise for reducing government debt.",
+    "in praise of She wrote a long article in praise of the film."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an expression of respect and worship to a god:",
+   "ipa": {
+    "uk": "preɪz",
+    "us": "preɪz"
+   },
+   "examples": [
+    "give praise As we give praise to God, let us remember those who are less fortunate than ourselves.",
+    "praise be \"Praise be to God,\" he says and crosses himself."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to express strong admiration for or approval of a person or something done:",
+   "ipa": null,
+   "examples": [
+    "The \"Times\" praised the mayor’s decision to reappoint the parks commissioner."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to honor, worship, and express admiration for (God or a god):",
+   "ipa": null,
+   "examples": [
+    "Praise God/the Lord."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "id": "oxford-protection",
+ "lemma": "protection",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/prəˈtek.ʃən/",
+  "us": "/prəˈtek.ʃən/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the act of protecting or state of being protected:",
+   "ipa": {
+    "uk": "prəˈtek.ʃən",
+    "us": "prəˈtek.ʃən"
+   },
+   "examples": [
+    "give/offer protection against Their flimsy tent gave/offered little protection against the severe storm.",
+    "Round-the-clock police protection is given to all senior politicians.",
+    "protection for New legislation still does not offer adequate protection for many endangered species."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "informal for protection money",
+   "ipa": {
+    "uk": "prəˈtek.ʃən",
+    "us": "prəˈtek.ʃən"
+   },
+   "examples": []
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a method of preventing pregnancy or the spread of sexual disease that works by physically blocking substances such as sperm from coming into contact with the body :",
+   "ipa": {
+    "uk": "prəˈtek.ʃən",
+    "us": "prəˈtek.ʃən"
+   },
+   "examples": [
+    "Did you use any protection?",
+    "If you have an IUD, you still need to use some form of protection like condoms or dental dams to reduce the risk of sexually transmitted infections."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "special clothing or equipment that you use to protect yourself during a particular task or sport:",
+   "ipa": {
+    "uk": "prəˈtek.ʃən",
+    "us": "prəˈtek.ʃən"
+   },
+   "examples": [
+    "Many DJs and musicians wear protection for their ears.",
+    "Cyclists should wear helmets and body protection.",
+    "Many athletes involved in contact sports - rugby and ice hockey players, for instance - wear head protection."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the condition or state of being kept safe from injury, damage, or loss:",
+   "ipa": null,
+   "examples": [
+    "[ U ] Their tent offered little protection against the storm.",
+    "[ C ] The proposed law is intended to provide legal protections for farm workers.",
+    "[ U ] These laws may not provide enough protection for some endangered species."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the act of keeping someone or something safe from injury, damage, or loss, or the state of being protected in this way:",
+   "ipa": null,
+   "examples": [
+    "We need protection from bad or incompetent doctors.",
+    "Retailers believe the magnetic cards give the banks less protection against fraud.",
+    "The package of employments rights included full legal protection from dismissal for strikers."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a situation in which a company in financial difficulty gets special legal treatment to help it stay in business:",
+   "ipa": null,
+   "examples": [
+    "Chapter 11 would grant protection from creditors while the company attempts to reorganize."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a situation in which a government helps a part of its country's industry by taxing goods from other countries or by limiting the amount of goods that can be imported:",
+   "ipa": null,
+   "examples": [
+    "Import protection has formed a key part of industrial development policies in many Asian economies."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "insurance against injury, damage, or loss:",
+   "ipa": null,
+   "examples": [
+    "The insurance policy provides protection in case of accidental loss of life or serious injury.",
+    "an income protection policy"
+   ]
+  }
+ ]
+}

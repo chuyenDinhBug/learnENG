@@ -1,0 +1,110 @@
+{
+ "id": "oxford-retain",
+ "lemma": "retain",
+ "cefr": "B2",
+ "pos": "phrasal verb",
+ "ipa": {
+  "uk": "/rɪˈteɪn/",
+  "us": "/rɪˈteɪn/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C2",
+   "pos": "phrasal verb",
+   "senseEn": "to keep or continue to have something:",
+   "ipa": {
+    "uk": "rɪˈteɪn",
+    "us": "rɪˈteɪn"
+   },
+   "examples": [
+    "She has lost her battle to retain control of the company.",
+    "He managed to retain his dignity throughout the performance.",
+    "She succeeded in retaining her lead in the second half of the race."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "If a substance retains something, such as heat or water, it continues to hold or contain it:",
+   "ipa": {
+    "uk": "rɪˈteɪn",
+    "us": "rɪˈteɪn"
+   },
+   "examples": [
+    "The sea retains the sun's warmth longer than the land."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "to get the services of a lawyer by paying them before you need them",
+   "ipa": {
+    "uk": "rɪˈteɪn",
+    "us": "rɪˈteɪn"
+   },
+   "examples": []
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to keep or continue to have something:",
+   "ipa": null,
+   "examples": [
+    "Francis retained control of the company.",
+    "His capacity to retain (= remember) facts was as keen as ever, but he had trouble remembering people’s names."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to keep or continue to have something, especially a position or money, or control of something:",
+   "ipa": null,
+   "examples": [
+    "Salespeople have developed novel ways to use the Web to reach or retain customers.",
+    "You retain the right to take legal action if you do not accept his decision.",
+    "retain control/ownership/possession The group will retain control of the business."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to continue to employ people in a company or organization:",
+   "ipa": null,
+   "examples": [
+    "retain staff/talent/employees We will retain all of the employees currently employed at the plant.",
+    "Companies will achieve a competitive advantage by attracting and retaining the best talent.",
+    "Recruiting and retaining good staff will be among his top priorities."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to employ a lawyer, consultant (= someone paid to give expert advice or training), etc. by paying them before you need them:",
+   "ipa": null,
+   "examples": [
+    "The contractor had failed to disclose that he had retained an outside lobbyist.",
+    "Smith had retained a lawyer and filed a complaint with the US Equal Employment Opportunity Commission.",
+    "retain sb as sth Van Hellemond resigned, though the NHL has retained him as a consultant."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to keep a record, document, etc. that might be needed in the future:",
+   "ipa": null,
+   "examples": [
+    "The office must retain all e-mails pertaining to audits for at least 11 years.",
+    "He said he protected himself by retaining all the records on the project.",
+    "Please retain your receipt for future reference."
+   ]
+  }
+ ]
+}

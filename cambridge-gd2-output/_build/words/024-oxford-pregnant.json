@@ -1,0 +1,60 @@
+{
+ "id": "oxford-pregnant",
+ "lemma": "pregnant",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/ˈpreɡ.nənt/",
+  "us": "/ˈpreɡ.nənt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "adjective",
+   "senseEn": "(of a woman and some female animals) having a baby or babies developing inside the womb:",
+   "ipa": {
+    "uk": "ˈpreɡ.nənt",
+    "us": "ˈpreɡ.nənt"
+   },
+   "examples": [
+    "She's five and a half months pregnant.",
+    "become pregnant My mother stopped smoking when she became pregnant.",
+    "get someone pregnant He denied rumours that he'd got (= made) his bandmate pregnant."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "filled with meaning or importance that has not yet been expressed or understood:",
+   "ipa": {
+    "uk": "ˈpreɡ.nənt",
+    "us": "ˈpreɡ.nənt"
+   },
+   "examples": [
+    "pregnant pause There followed a pregnant pause in which both knew what the other was thinking but neither knew what to say."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "(of female mammals) having young developing in the uterus:",
+   "ipa": null,
+   "examples": [
+    "She’s seven months pregnant."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "filled with meaning that has not been expressed:",
+   "ipa": null,
+   "examples": [
+    "There followed a pregnant pause in which each knew what the other was thinking but neither knew what to say."
+   ]
+  }
+ ]
+}

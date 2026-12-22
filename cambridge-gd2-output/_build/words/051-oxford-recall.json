@@ -1,0 +1,170 @@
+{
+ "id": "oxford-recall",
+ "lemma": "recall",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/rɪˈkɔːl/",
+  "us": "/rɪˈkɑːl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to bring the memory of a past event into your mind, and often to give a description of what you remember:",
+   "ipa": {
+    "uk": "rɪˈkɔːl",
+    "us": "rɪˈkɑːl"
+   },
+   "examples": [
+    "The old man recalled the city as it had been before the war.",
+    "\"As I recall,\" he said with some irritation, \"you still owe me €150.\"",
+    "[ + (that) ] He recalled (that) he had sent the letter over a month ago."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to cause you to think of a particular event, situation, or style:",
+   "ipa": {
+    "uk": "rɪˈkɔːl",
+    "us": "rɪˈkɑːl"
+   },
+   "examples": [
+    "His paintings recall the style of Picasso."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to order the return of a person who belongs to an organization or of products made by a company:",
+   "ipa": {
+    "uk": "rɪˈkɔːl",
+    "us": "rɪˈkɑːl"
+   },
+   "examples": [
+    "The ambassador was recalled when war broke out.",
+    "The company recalled thousands of jars of baby food after a salmonella scare."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the ability to remember things:",
+   "ipa": {
+    "uk": "rɪˈkɔːl",
+    "us": "rɪˈkɑːl"
+   },
+   "examples": [
+    "powers of recall Old people often have astonishing powers of recall.",
+    "total recall My brother has total recall (= he can remember every detail of past events)."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an occasion when someone orders the return of a person who belongs to an organization, or orders the return of products made by a company:",
+   "ipa": {
+    "uk": "rɪˈkɔːl",
+    "us": "rɪˈkɑːl"
+   },
+   "examples": [
+    "an emergency recall of Parliament",
+    "recall of The company issued a recall of all their latest antibiotics."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a process by which voters can remove an elected person from their position before the time when they are meant to leave:",
+   "ipa": {
+    "uk": "rɪˈkɔːl",
+    "us": "rɪˈkɑːl"
+   },
+   "examples": [
+    "Voters supported his leadership by voting no in the recall.",
+    "recall election She was removed from office in a recall election last year.",
+    "recall campaign The mayor is facing a recall campaign, sponsored by a residents' group, for her failure to act on the issue."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to bring the memory of a past event into your mind:",
+   "ipa": null,
+   "examples": [
+    "I can vividly recall our first kiss.",
+    "[ + that clause ] He recalled that he had sent the letter over a month ago.",
+    "[ + question word ] Can you recall what happened last night?"
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to order the return of a product made by a company because of a fault in the product",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an order for the return of a product made by a company because of a fault in the product:",
+   "ipa": null,
+   "examples": [
+    "The government ordered a recall of the garment, saying it could burst into flames."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "if a company or manufacturer recalls a particular product, it officially asks stores and consumers to return it because it is not safe to use:",
+   "ipa": null,
+   "examples": [
+    "The Consumer Product Safety Commission said the company is recalling 773,900 toys because of safety concerns.",
+    "At least six pet food companies have recalled products made with imported wheat gluten tainted with a toxic chemical."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to remember something you have seen or heard in an advertisement:",
+   "ipa": null,
+   "examples": [
+    "Research by a leading marketing corporation shows that 42% of shoppers can recall a brand they've seen on in-store screens."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "a process in which a company or manufacturer officially asks stores and consumers to return a product because it is not safe to use:",
+   "ipa": null,
+   "examples": [
+    "The current recall involves salad mix that was processed at a plant in Ohio.",
+    "The group's global recall of nearly ten million laptop computer batteries had devastated its third-quarter earnings.",
+    "a product recall"
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "someone's ability to remember something that they have seen or heard in an advertisement:",
+   "ipa": null,
+   "examples": [
+    "Creating a memorable tagline can be a highly effective way to boost brand recall."
+   ]
+  }
+ ]
+}

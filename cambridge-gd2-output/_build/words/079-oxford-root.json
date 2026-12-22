@@ -1,0 +1,192 @@
+{
+ "id": "oxford-root",
+ "lemma": "root",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ruːt/",
+  "us": "/ruːt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the part of a plant that grows down into the earth to get water and food and holds the plant firm in the ground",
+   "ipa": {
+    "uk": "ruːt",
+    "us": "ruːt"
+   },
+   "examples": []
+  },
+  {
+   "id": 2,
+   "cefr": "C1",
+   "pos": "noun",
+   "senseEn": "the cause or origin of something bad:",
+   "ipa": {
+    "uk": "ruːt",
+    "us": "ruːt"
+   },
+   "examples": [
+    "get to the root of We must get to the root of (= discover the cause of) this problem.",
+    "be/lie at the root of What is/lies at the root of the problem is their lack of interest.",
+    "root in The high crime rate has its roots in unemployment and poverty."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "origins:",
+   "ipa": {
+    "uk": "ruːt",
+    "us": "ruːt"
+   },
+   "examples": [
+    "trace its/your roots back to The city of Tours can trace its roots back to Roman times."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the part of a hair, tooth, or nail that is under the skin",
+   "ipa": {
+    "uk": "ruːt",
+    "us": "ruːt"
+   },
+   "examples": []
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "The root of a word is its most basic form, to which other parts, such as affixes, can be added:",
+   "ipa": {
+    "uk": "ruːt",
+    "us": "ruːt"
+   },
+   "examples": [
+    "The root of the word \"sitting\" is \"sit\"."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a solution of some equations (= mathematical statements)",
+   "ipa": {
+    "uk": "ruːt",
+    "us": "ruːt"
+   },
+   "examples": []
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "A root of a particular number is another number that, when multiplied by itself one or more times, reaches that number:",
+   "ipa": {
+    "uk": "ruːt",
+    "us": "ruːt"
+   },
+   "examples": [
+    "square/cube root The square root of 64 is 8, and the cube root of 64 is 4."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the basic note of a chord (= a group of notes played together), which tells you what chord it is:",
+   "ipa": {
+    "uk": "ruːt",
+    "us": "ruːt"
+   },
+   "examples": [
+    "Now sing the root note of the chord you are playing.",
+    "The horns play the root of the chord."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to look for something by turning things over:",
+   "ipa": {
+    "uk": "ruːt",
+    "us": "ruːt"
+   },
+   "examples": [
+    "root through/among She rooted through/among the papers on her desk.",
+    "root for The pigs rooted for acorns in the forest."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to grow roots:",
+   "ipa": {
+    "uk": "ruːt",
+    "us": "ruːt"
+   },
+   "examples": [
+    "The trees failed to root and so died."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the part of a plant which grows down into the earth",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "The root of a hair, tooth, or nail is the part of it that is inside the body.",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the origin or source of something:",
+   "ipa": null,
+   "examples": [
+    "We must get to the root of this problem."
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the basic form of a word, to which prefixes or endings can be added:",
+   "ipa": null,
+   "examples": [
+    "The root of the word \"sitting\" is \"sit.\""
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a number that is the solution of an equation (= mathematical statement)",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "(of a plant) to develop roots and begin to grow",
+   "ipa": null,
+   "examples": []
+  }
+ ]
+}

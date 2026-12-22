@@ -1,0 +1,47 @@
+{
+ "id": "oxford-rural",
+ "lemma": "rural",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/ˈrʊə.rəl/",
+  "us": "/ˈrʊr.əl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "in, of, or like the countryside:",
+   "ipa": {
+    "uk": "ˈrʊə.rəl",
+    "us": "ˈrʊr.əl"
+   },
+   "examples": [
+    "The area is still very rural and undeveloped."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "in, of, or like the country (= land not in cities):",
+   "ipa": null,
+   "examples": [
+    "She grew up in rural Utah."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "in or from the countryside:",
+   "ipa": null,
+   "examples": [
+    "the rural economy",
+    "The difficulties facing rural communities today are very real.",
+    "rural areas."
+   ]
+  }
+ ]
+}

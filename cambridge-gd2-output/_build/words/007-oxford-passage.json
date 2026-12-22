@@ -1,0 +1,223 @@
+{
+ "id": "oxford-passage",
+ "lemma": "passage",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈpæs.ɪdʒ/",
+  "us": "/ˈpæs.ɪdʒ/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a usually long and narrow part of a building with rooms on one or both sides, or a covered path that connects places:",
+   "ipa": {
+    "uk": "ˈpæs.ɪdʒ",
+    "us": "ˈpæs.ɪdʒ"
+   },
+   "examples": [
+    "A narrow passage led directly through the house into the garden.",
+    "The bathroom's on the right at the end of the passage."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a hollow part of the body through which something goes:",
+   "ipa": {
+    "uk": "ˈpæs.ɪdʒ",
+    "us": "ˈpæs.ɪdʒ"
+   },
+   "examples": [
+    "the nasal passages",
+    "the anal passage"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a short piece of writing or music that is part of a larger piece of work:",
+   "ipa": {
+    "uk": "ˈpæs.ɪdʒ",
+    "us": "ˈpæs.ɪdʒ"
+   },
+   "examples": [
+    "passage from Several passages from the book were printed in a national newspaper before it was published."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "travel, especially as a way of escape:",
+   "ipa": {
+    "uk": "ˈpæs.ɪdʒ",
+    "us": "ˈpæs.ɪdʒ"
+   },
+   "examples": [
+    "safe passage The gunman demanded a plane and safe passage to an unspecified destination."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a journey, especially over the sea:",
+   "ipa": {
+    "uk": "ˈpæs.ɪdʒ",
+    "us": "ˈpæs.ɪdʒ"
+   },
+   "examples": [
+    "passage to He had booked his passage to Rio de Janeiro."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to do work on a ship during your trip instead of paying for a ticket:",
+   "ipa": {
+    "uk": "ˈpæs.ɪdʒ",
+    "us": "ˈpæs.ɪdʒ"
+   },
+   "examples": [
+    "He was allowed to work his passage from the port of Perth."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "an act of moving through somewhere:",
+   "ipa": {
+    "uk": "ˈpæs.ɪdʒ",
+    "us": "ˈpæs.ɪdʒ"
+   },
+   "examples": [
+    "passage through Many meteors disintegrate during their passage through the atmosphere.",
+    "passage across The government prohibits the passage of foreign troops and planes across its territory."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the process of time going past:",
+   "ipa": {
+    "uk": "ˈpæs.ɪdʒ",
+    "us": "ˈpæs.ɪdʒ"
+   },
+   "examples": [
+    "Memories fade with the passage of time."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the official approval of something, especially a new law:",
+   "ipa": {
+    "uk": "ˈpæs.ɪdʒ",
+    "us": "ˈpæs.ɪdʒ"
+   },
+   "examples": [
+    "passage of He again urged passage of a constitutional amendment outlawing abortion."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a usually long and narrow part of a building with rooms on one or both sides, or an enclosed path that connects places:",
+   "ipa": null,
+   "examples": [
+    "A narrow passage led through the house to the yard."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "A passage is also an entrance or opening:",
+   "ipa": null,
+   "examples": [
+    "the nasal passages"
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a short piece of writing or music that is part of a larger piece:",
+   "ipa": null,
+   "examples": [
+    "a short passage for a trumpet solo"
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the right to travel or to leave a place:",
+   "ipa": null,
+   "examples": [
+    "We booked passage on a cruise ship.",
+    "He was guaranteed safe passage to the border."
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a usually long and narrow part of a building with rooms on one or both sides, or a covered path which connects places:",
+   "ipa": null,
+   "examples": [
+    "There's a passage on the side of the building – the maintenance department is along there."
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a short piece of writing that is part of a larger piece of work:",
+   "ipa": null,
+   "examples": [
+    "There's one passage in the report which seems incorrect."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an act of moving through a place:",
+   "ipa": null,
+   "examples": [
+    "Despite security checks, our passage through the airport was fairly quick."
+   ]
+  },
+  {
+   "id": 17,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the way that time passes:",
+   "ipa": null,
+   "examples": [
+    "The directors are hopeful that, with the passage of time, trading conditions will improve."
+   ]
+  },
+  {
+   "id": 18,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "official approval of something, especially a new law:",
+   "ipa": null,
+   "examples": [
+    "passage of sth Protesters are opposing passage of the new energy bill through parliament."
+   ]
+  }
+ ]
+}

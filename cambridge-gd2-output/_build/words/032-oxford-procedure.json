@@ -1,0 +1,72 @@
+{
+ "id": "oxford-procedure",
+ "lemma": "procedure",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/prəˈsiː.dʒər/",
+  "us": "/prəˈsiː.dʒɚ/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a set of actions that is the official or accepted way of doing something:",
+   "ipa": {
+    "uk": "prəˈsiː.dʒər",
+    "us": "prəˈsiː.dʒɚ"
+   },
+   "examples": [
+    "The company has new procedures for dealing with complaints.",
+    "You must follow correct procedure at all times."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a medical operation:",
+   "ipa": {
+    "uk": "prəˈsiː.dʒər",
+    "us": "prəˈsiː.dʒɚ"
+   },
+   "examples": [
+    "It's a routine/standard surgical procedure."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a set of instructions in a computer program that does a particular task",
+   "ipa": {
+    "uk": "prəˈsiː.dʒər",
+    "us": "prəˈsiː.dʒɚ"
+   },
+   "examples": []
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an order or method of doing something:",
+   "ipa": null,
+   "examples": [
+    "[ U ] It’s standard procedure for those at the top of the list to be called first."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a set of actions which is the usual or official way of doing something:",
+   "ipa": null,
+   "examples": [
+    "procedure for sth The company has introduced new procedures for dealing with customer complaints.",
+    "accepted/established/standard procedure Staff must follow correct procedure at all times.",
+    "normal/proper/usual procedure"
+   ]
+  }
+ ]
+}

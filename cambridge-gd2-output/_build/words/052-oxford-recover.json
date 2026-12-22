@@ -1,0 +1,143 @@
+{
+ "id": "oxford-recover",
+ "lemma": "recover",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/rɪˈkʌv.ər/",
+  "us": "/rɪˈkʌv.ɚ/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to become completely well again after an illness or injury:",
+   "ipa": {
+    "uk": "rɪˈkʌv.ər",
+    "us": "rɪˈkʌv.ɚ"
+   },
+   "examples": [
+    "recover from He never really recovered from the shock of his wife dying.",
+    "recover after It took her a long time to recover after her heart operation."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to become successful or normal again after being damaged or having problems:",
+   "ipa": {
+    "uk": "rɪˈkʌv.ər",
+    "us": "rɪˈkʌv.ɚ"
+   },
+   "examples": [
+    "recover after It took a long time for the economy to recover after the slump."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B1",
+   "pos": "verb",
+   "senseEn": "to get back something lost or spent:",
+   "ipa": {
+    "uk": "rɪˈkʌv.ər",
+    "us": "rɪˈkʌv.ɚ"
+   },
+   "examples": [
+    "She went into a coma and died without recovering consciousness.",
+    "recover yourself She was astonished to see me, but she soon recovered herself (= soon gave the appearance of being calm).",
+    "Police only recover a very small percentage of stolen goods."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "in sports such as American football, to pick up and hold a ball that is not being controlled by either team:",
+   "ipa": {
+    "uk": "rɪˈkʌv.ər",
+    "us": "rɪˈkʌv.ɚ"
+   },
+   "examples": [
+    "The running back fumbled the ball and the defensive back was able to recover it.",
+    "The receiver dropped the punt and it was recovered in the end zone for a touchdown."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to get better after an illness or a period of difficulty or trouble:",
+   "ipa": null,
+   "examples": [
+    "[ I ] It took her a while to recover after the operation."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "To recover something is to find or get back the use of something lost or taken away:",
+   "ipa": null,
+   "examples": [
+    "[ T ] The police recovered her handbag, but her wallet was gone."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to improve after a difficult period or after falling in value:",
+   "ipa": null,
+   "examples": [
+    "Consumer confidence has been slow to recover in the aftermath of the credit crunch.",
+    "Profits are expected to recover in the current financial year.",
+    "Over the past week shares have recovered considerably."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to get back money you have spent, invested, or lost:",
+   "ipa": null,
+   "examples": [
+    "Airlines are imposing higher surcharges in an attempt to recover a percentage of the increase in fuel prices.",
+    "recover debts/investments/funds Cautious investors are likely to stay out of the market until they have recovered their initial investment."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to get money from a person or company that has caused you loss or damage by order of a court of law:",
+   "ipa": null,
+   "examples": [
+    "recover costs/damages/money Current legislation does not permit an employee to recover damages for a hostile working environment.",
+    "Harrington led the lawsuit to recover losses from the bonds issued by the fraudulent corporation."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to get something back that was lost or almost destroyed:",
+   "ipa": null,
+   "examples": [
+    "New Orleans has recovered much of its economic base, and sales tax revenues are approaching normal.",
+    "We had to bring in a computer expert to help us recover the data from the hard drive."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to get natural resources such as oil or gas from under the ground or sea:",
+   "ipa": null,
+   "examples": [
+    "Technological advances are helping companies recover more of the oil and gas they find."
+   ]
+  }
+ ]
+}

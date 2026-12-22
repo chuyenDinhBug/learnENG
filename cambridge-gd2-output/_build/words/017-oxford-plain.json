@@ -1,0 +1,165 @@
+{
+ "id": "oxford-plain",
+ "lemma": "plain",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/pleɪn/",
+  "us": "/pleɪn/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "adjective",
+   "senseEn": "not decorated in any way; with nothing added:",
+   "ipa": {
+    "uk": "pleɪn",
+    "us": "pleɪn"
+   },
+   "examples": [
+    "She wore a plain black dress.",
+    "We've chosen a plain carpet (= one without a pattern) and patterned curtains.",
+    "He prefers plain food - nothing too fancy."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "paper that has no lines on it:",
+   "ipa": {
+    "uk": "pleɪn",
+    "us": "pleɪn"
+   },
+   "examples": [
+    "a letter written on plain paper"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C2",
+   "pos": "adjective",
+   "senseEn": "obvious and clear to understand:",
+   "ipa": {
+    "uk": "pleɪn",
+    "us": "pleɪn"
+   },
+   "examples": [
+    "it is plain that It's quite plain that they don't want to speak to us.",
+    "The reason is perfectly plain.",
+    "make it plain that I made it quite plain that (= explained clearly that) I wasn't interested."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "(used for emphasis) complete:",
+   "ipa": {
+    "uk": "pleɪn",
+    "us": "pleɪn"
+   },
+   "examples": [
+    "It was plain stupidity on Richard's part."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "C2",
+   "pos": "adjective",
+   "senseEn": "(especially of a woman or girl) not beautiful:",
+   "ipa": {
+    "uk": "pleɪn",
+    "us": "pleɪn"
+   },
+   "examples": [
+    "She had been a very plain child."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "a woman or girl who is not attractive:",
+   "ipa": {
+    "uk": "pleɪn",
+    "us": "pleɪn"
+   },
+   "examples": [
+    "If she'd been a plain Jane, she wouldn't have had all the attention."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a large area of flat land:",
+   "ipa": {
+    "uk": "pleɪn",
+    "us": "pleɪn"
+   },
+   "examples": [
+    "the coastal plain",
+    "High mountains rise above the plain."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a type of simple stitch in knitting:",
+   "ipa": {
+    "uk": "pleɪn",
+    "us": "pleɪn"
+   },
+   "examples": [
+    "a row of plain and two rows of purl"
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "completely:",
+   "ipa": {
+    "uk": "pleɪn",
+    "us": "pleɪn"
+   },
+   "examples": [
+    "plain stupid I mean, taking the wrong equipment with you - that's just plain stupid."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "obvious, or clear and easy to see or understand; not complicated:",
+   "ipa": null,
+   "examples": [
+    "A group of wild horses was in plain view (= We could see them clearly).",
+    "Why can’t they write these instructions in plain English?"
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "(esp. of a woman or girl) not attractive:",
+   "ipa": null,
+   "examples": [
+    "She always thought of herself as plain."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a large area of flat land at low elevation (= height above the surface of the earth):",
+   "ipa": null,
+   "examples": [
+    "A number of paintings by Western artists show Indian settlements in the plains."
+   ]
+  }
+ ]
+}

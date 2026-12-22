@@ -1,0 +1,70 @@
+{
+ "id": "oxford-requirement",
+ "lemma": "requirement",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/rɪˈkwaɪə.mənt/",
+  "us": "/rɪˈkwaɪr.mənt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "something that you must do, or something you need:",
+   "ipa": {
+    "uk": "rɪˈkwaɪə.mənt",
+    "us": "rɪˈkwaɪr.mənt"
+   },
+   "examples": [
+    "A good degree is a minimum requirement for many jobs.",
+    "[ + that ] It is a legal requirement that you have insurance for your car.",
+    "Students who fail to meet the requirements (of the course) will fail."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "something needed or necessary:",
+   "ipa": null,
+   "examples": [
+    "Previous experience is one of the requirements for the job."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "what is wanted or needed by someone:",
+   "ipa": null,
+   "examples": [
+    "I've been asked to estimate our budget requirements for next year.",
+    "meet/suit sb's requirements The design has been adapted to meet customer requirements."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an official rule about something that it is necessary to have or to do:",
+   "ipa": null,
+   "examples": [
+    "I am afraid the safety system fails to meet minimum requirements.",
+    "It is a requirement that an announcement be made at each stage of any possible venture.",
+    "a legal/necessary requirement"
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "if someone or something is surplus to requirements, they are not needed:",
+   "ipa": null,
+   "examples": [
+    "The company have said 3,000 managers are surplus to requirements."
+   ]
+  }
+ ]
+}

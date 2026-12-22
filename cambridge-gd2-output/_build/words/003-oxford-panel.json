@@ -1,0 +1,136 @@
+{
+ "id": "oxford-panel",
+ "lemma": "panel",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈpæn.əl/",
+  "us": "/ˈpæn.əl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "noun",
+   "senseEn": "a small group of people chosen to give advice, make a decision, or publicly discuss their opinions as entertainment:",
+   "ipa": {
+    "uk": "ˈpæn.əl",
+    "us": "ˈpæn.əl"
+   },
+   "examples": [
+    "panel of The competition will be judged by a panel of experts.",
+    "panel discussion The book fair includes author readings, panel discussions, and book signings.",
+    "panel member Each individual panel member forms an opinion based on the available evidence."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "in the sport of hurling (= an Irish team game similar to hockey) the group from which the players for a game are chosen:",
+   "ipa": {
+    "uk": "ˈpæn.əl",
+    "us": "ˈpæn.əl"
+   },
+   "examples": [
+    "They have strengthened the panel with some exciting young talent.",
+    "He has been part of the Tipperary panel for over nine years."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "a flat, usually rectangular part, or piece of wood, metal, cloth, etc., that fits into or onto something larger:",
+   "ipa": {
+    "uk": "ˈpæn.əl",
+    "us": "ˈpæn.əl"
+   },
+   "examples": [
+    "a beautiful old door with oak panels",
+    "White silk panels were inset into the sides of the dress.",
+    "At the bottom of each page is a panel with grammatical information."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a board or surface that has controls and other devices on it for operating an aircraft or other large machine:",
+   "ipa": {
+    "uk": "ˈpæn.əl",
+    "us": "ˈpæn.əl"
+   },
+   "examples": [
+    "instrument panel Williams was sitting at the instrument panel watching a radar screen.",
+    "control panel The air conditioning has a digital control panel with an LED display."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to cover or decorate with flat, usually rectangular pieces of wood, metal, cloth, etc.:",
+   "ipa": {
+    "uk": "ˈpæn.əl",
+    "us": "ˈpæn.əl"
+   },
+   "examples": [
+    "be panelled in The walls of the dining hall were panelled in oak.",
+    "a panelled room/wall/door"
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a flat section in the shape of a rectangle that is part of or fits into something larger:",
+   "ipa": null,
+   "examples": [
+    "We sanded down the insides of the door panels."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a surface with devices that a person uses to control or get information about the operation of one or more machines:",
+   "ipa": null,
+   "examples": [
+    "The car’s instrument panel has buttons that give off a little blue-green light at night."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a small group of people chosen to give advice, make a decision, or publicly discuss their opinions:",
+   "ipa": null,
+   "examples": [
+    "A panel of experts was formed to look into the causes of the fire."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a small group of people chosen to give advice or make a decision on something:",
+   "ipa": null,
+   "examples": [
+    "The 31-member panel is charged with recommending system improvements.",
+    "a panel of experts/reviewers/judges The governor will appoint a panel of experts to make a statewide climate action plan.",
+    "advisory/disciplinary/review panel She served on a federal energy advisory panel ."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a small group of people chosen to give their opinion on a product or service:",
+   "ipa": null,
+   "examples": [
+    "As a member of our research panel, we will periodically send you an email invitation to answer online."
+   ]
+  }
+ ]
+}

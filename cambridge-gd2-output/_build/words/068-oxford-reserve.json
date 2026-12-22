@@ -1,0 +1,315 @@
+{
+ "id": "oxford-reserve",
+ "lemma": "reserve",
+ "cefr": "B2",
+ "pos": "phrasal verb",
+ "ipa": {
+  "uk": "/rɪˈzɜːv/",
+  "us": "/rɪˈzɝːv/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "phrasal verb",
+   "senseEn": "to keep something for a particular purpose or time:",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "reserve something for something I reserve Mondays for tidying my desk and answering letters.",
+    "be reserved for These seats are reserved for the elderly and women with babies.",
+    "reserve judgment I reserve judgment on this issue (= I won't give an opinion on it now) until we have more information."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B1",
+   "pos": "phrasal verb",
+   "senseEn": "If you reserve something such as a seat on an aircraft or a table at a restaurant, you arrange for it to be kept for your use:",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "I reserved a double room at the Lamb Hotel.",
+    "[ + two objects ] If you get there early, reserve me a seat/reserve a seat for me."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the habit of not showing your feelings or thoughts:",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "I took her out for a drink and tried to break through her reserve."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "the act of keeping something or a supply of something until it is needed, or a supply that you keep:",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "in reserve She keeps a little money in reserve (= for use if and when needed).",
+    "on reserve for The librarian has put the book on reserve for me (= will keep it for me when it becomes available).",
+    "We still have a reserve of food/food reserves in case of emergency."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a supply of something such as money or fuel that you are not using, but that is available if you need it:",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "Government reserves include a £1.3 billion \"rainy day\" fund set aside for emergencies.",
+    "Cash reserves on June 30 stood at about £950 million, giving them some protection against future shocks.",
+    "Maybe, when the Earth's oil reserves finally run dry, we'll all get back on our bikes."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an area of land kept in its natural state, especially for wild animals to live in and be protected:",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "nature reserve The wetlands have been declared a nature reserve by the government.",
+    "game reserve Kenya's game reserves support a wide range of unique habitats.",
+    "wildlife reserve There is no hiking or bicycling allowed in the wildlife reserve."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "in Canada, an area of land set aside by the Crown for the use and benefit of First Nations :",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "Gregoire Lake 176 is a reserve of the Fort McMurray First Nation and is located in Treaty 8 territory.",
+    "off reserve As environmental pollution has increased and logging and fishing has moved offshore, many young Blackfoot families want to move off reserve.",
+    "on reserve Mohawk society is matrilineal, which means women entrepreneurs have very different experiences on reserve than they do when networking off reserve."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "in sports, an extra player who is ready to play if needed:",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "We had two reserves in case anyone was injured."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "a football team consisting of players who are not in the first team, but who play in a league against reserve teams from other clubs:",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "Frank was a prolific scorer for the reserves before he graduated to the first team."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "a group of people who are not permanently in the armed forces but are used only if needed:",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "call up the reserves They will call up the reserves."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a feeling of doubt about someone or something:",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "without reserve I can recommend him to you without reserve."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the lowest amount of money the owners will accept for something being sold, especially at auction (= public sale):",
+   "ipa": {
+    "uk": "rɪˈzɜːv",
+    "us": "rɪˈzɝːv"
+   },
+   "examples": [
+    "reach a reserve A rare Stradivarius violin failed to reach its reserve price (= no one offered to pay it) when put up for auction on Tuesday.",
+    "reserve of something on something We set/put a reserve of €500 on the picture."
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to keep something for a particular purpose or time:",
+   "ipa": null,
+   "examples": [
+    "[ T ] He reserved the right to veto any future plans."
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "If you reserve something such as a table in a restaurant or a room in a hotel, you arrange for it to be kept for your use at a later time:",
+   "ipa": null,
+   "examples": [
+    "[ I ] It’s a popular restaurant, and you’ll have to reserve well in advance.",
+    "[ T ] I’m sorry, this seat is reserved."
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "something kept for a particular purpose or time, or the state of being kept for future use by someone:",
+   "ipa": null,
+   "examples": [
+    "[ C ] I have a reserve of food in case of emergency.",
+    "[ U ] The book is on reserve and can’t be checked out.",
+    "She keeps a little money in reserve (= for use if and when needed)."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "A reserve (also (also preserve)) is also an area of land kept for the protection of animals and plants:",
+   "ipa": null,
+   "examples": [
+    "[ C ] a nature/game reserve"
+   ]
+  },
+  {
+   "id": 17,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "The reserves are a part of a country’s armed forces that are not always on active duty but are available in an emergency.",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 18,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to arrange for something to be kept for you, for example, a seat on an aircraft or a table at a restaurant:",
+   "ipa": null,
+   "examples": [
+    "He's reserved a table for 8pm."
+   ]
+  },
+  {
+   "id": 19,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to state, especially in a written agreement, that you may change something in the future:",
+   "ipa": null,
+   "examples": [
+    "I reserve the right to disagree to any future changes in the company structure."
+   ]
+  },
+  {
+   "id": 20,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to not decide on something immediately:",
+   "ipa": null,
+   "examples": [
+    "I thought I'd reserve judgement until he'd finished his presentation."
+   ]
+  },
+  {
+   "id": 21,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "a supply of something that you have available to use if you need to:",
+   "ipa": null,
+   "examples": [
+    "You will need a reasonable reserve of cash to start the process.",
+    "coal/oil/fuel reserves"
+   ]
+  },
+  {
+   "id": 22,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "kept in order to use later if needed:",
+   "ipa": null,
+   "examples": [
+    "They do not have money in reserve like many of the bigger companies.",
+    "Land should be kept in reserve at the airport for a second runway which could be built by the mid-2020s."
+   ]
+  },
+  {
+   "id": 23,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "the lowest amount of money that the owner will accept for something that is being sold, especially at an auction:",
+   "ipa": null,
+   "examples": [
+    "I set the reserve price at $50 in the hope that it would sell for much more."
+   ]
+  },
+  {
+   "id": 24,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "the amount of foreign currency or gold that a central bank has at a particular time:",
+   "ipa": null,
+   "examples": [
+    "It has around 8bn dollars in foreign currency reserves.",
+    "No country has limitless reserves of gold."
+   ]
+  },
+  {
+   "id": 25,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "money kept by a company for a particular use, for example, a future project or emergency:",
+   "ipa": null,
+   "examples": [
+    "use/dip into reserves It became necessary for the company to dip into its reserves.",
+    "cash/money reserves"
+   ]
+  }
+ ]
+}

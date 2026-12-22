@@ -1,0 +1,85 @@
+{
+ "id": "oxford-rhythm",
+ "lemma": "rhythm",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈrɪð.əm/",
+  "us": "/ˈrɪð.əm/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a strong pattern of sounds, words, or musical notes that is used in music, poetry, and dancing:",
+   "ipa": {
+    "uk": "ˈrɪð.əm",
+    "us": "ˈrɪð.əm"
+   },
+   "examples": [
+    "He beat out a jazz rhythm on the drums.",
+    "I've got no sense of rhythm, so I'm a terrible dancer."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a regular movement or pattern of movements:",
+   "ipa": {
+    "uk": "ˈrɪð.əm",
+    "us": "ˈrɪð.əm"
+   },
+   "examples": [
+    "She was lulled to sleep by the gentle rhythm of the boat in the water.",
+    "She hit the ball so hard that her opponent had no chance to establish any rhythm in her game."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a regular pattern of change, especially one that happens in nature:",
+   "ipa": {
+    "uk": "ˈrɪð.əm",
+    "us": "ˈrɪð.əm"
+   },
+   "examples": [
+    "the rhythm of the seasons",
+    "Breathing and sleeping are examples of biological rhythms in humans."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a regularly repeated pattern of sounds or beats used in music, poems, and dances:",
+   "ipa": null,
+   "examples": [
+    "[ C ] a jazz rhythm",
+    "[ U ] You need a sense of rhythm to be a good dancer."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "Rhythm is also a regular movement:",
+   "ipa": null,
+   "examples": [
+    "[ C ] The rhythm of a boat rocking in the water lulled him to sleep."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "Rhythm is also a regular pattern of change:",
+   "ipa": null,
+   "examples": [
+    "[ C ] Waking and sleeping are examples of biological rhythms."
+   ]
+  }
+ ]
+}

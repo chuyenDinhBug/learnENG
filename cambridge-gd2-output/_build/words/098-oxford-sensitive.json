@@ -1,0 +1,185 @@
+{
+ "id": "oxford-sensitive",
+ "lemma": "sensitive",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/ˈsen.sɪ.tɪv/",
+  "us": "/ˈsen.sə.t̬ɪv/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "easily upset by the things people say or do, or causing people to be upset, embarrassed, or angry:",
+   "ipa": {
+    "uk": "ˈsen.sɪ.tɪv",
+    "us": "ˈsen.sə.t̬ɪv"
+   },
+   "examples": [
+    "sensitive to Her reply showed that she was very sensitive to criticism.",
+    "sensitive about He was very sensitive about his scar and thought everyone was staring at him."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "A sensitive subject, situation, etc. needs to be dealt with carefully in order to avoid upsetting people:",
+   "ipa": {
+    "uk": "ˈsen.sɪ.tɪv",
+    "us": "ˈsen.sə.t̬ɪv"
+   },
+   "examples": [
+    "sensitive issue Sex education and birth control are sensitive issues.",
+    "The stolen car contained military documents described as very sensitive."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "understanding what other people need, and being helpful and kind to them:",
+   "ipa": {
+    "uk": "ˈsen.sɪ.tɪv",
+    "us": "ˈsen.sə.t̬ɪv"
+   },
+   "examples": [
+    "sensitive to Representatives of the company claim their plan will be sensitive to local needs.",
+    "In the movie, he plays a concerned and sensitive father trying to bring up two teenage children on his own."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "easily influenced, changed, or damaged, especially by a physical activity or effect:",
+   "ipa": {
+    "uk": "ˈsen.sɪ.tɪv",
+    "us": "ˈsen.sə.t̬ɪv"
+   },
+   "examples": [
+    "sensitive to Some people's teeth are highly sensitive to cold.",
+    "sensitive skin All our products are fragrance-free and suitable for sensitive skin."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "Sensitive equipment is able to record small changes:",
+   "ipa": {
+    "uk": "ˈsen.sɪ.tɪv",
+    "us": "ˈsen.sə.t̬ɪv"
+   },
+   "examples": [
+    "The patient's responses are recorded on a sensitive piece of equipment which gives extremely accurate readings."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "reacting to the presence of a particular substance or physical effect:",
+   "ipa": {
+    "uk": "-sen.sɪ.tɪv",
+    "us": "-sen.sə.t̬ɪv"
+   },
+   "examples": [
+    "They have heat-sensitive infrared cameras.",
+    "We use a pH-sensitive dye."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "easily influenced, changed, or damaged by a particular thing:",
+   "ipa": {
+    "uk": "-sen.sɪ.tɪv",
+    "us": "-sen.sə.t̬ɪv"
+   },
+   "examples": [
+    "After the exam, the patient's eyes are light-sensitive for two to four hours, which can cause blurred vision.",
+    "Some types of debt are particularly risk-sensitive."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "having or showing awareness and understanding, esp. of other people’s feelings and needs:",
+   "ipa": null,
+   "examples": [
+    "My experience made me very sensitive to the suffering of others."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "(of a person) easily upset:",
+   "ipa": null,
+   "examples": [
+    "Tom is extremely sensitive about his hair.",
+    "She’s very sensitive to criticism."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "easily influenced, changed, or damaged, esp. by a physical activity or effect:",
+   "ipa": null,
+   "examples": [
+    "an environmentally sensitive river",
+    "Their products include cleansers and moisturizers for sensitive skin."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "needing to be treated with care or secrecy:",
+   "ipa": null,
+   "examples": [
+    "Raising fuel prices can be a sensitive issue."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "easily influenced or affected by something:",
+   "ipa": null,
+   "examples": [
+    "This sector is more likely to be more price sensitive than the domestic sector.",
+    "economically sensitive",
+    "sensitive to sth Investors were increasingly sensitive to interest rates."
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "used to describe a subject, situation, etc. that needs to be dealt with carefully or kept secret:",
+   "ipa": null,
+   "examples": [
+    "The secret service has acknowledged that there's classified and sensitive information that they are not able to tell the public.",
+    "sensitive documents",
+    "sensitive email"
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "understanding what other people need, and being helpful to them:",
+   "ipa": null,
+   "examples": [
+    "sensitive to sth A local board could be more sensitive to the education needs of students."
+   ]
+  }
+ ]
+}

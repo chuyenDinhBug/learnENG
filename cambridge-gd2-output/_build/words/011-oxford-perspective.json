@@ -1,0 +1,131 @@
+{
+ "id": "oxford-perspective",
+ "lemma": "perspective",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/pəˈspek.tɪv/",
+  "us": "/pɚˈspek.tɪv/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "noun",
+   "senseEn": "a particular way of considering something:",
+   "ipa": {
+    "uk": "pəˈspek.tɪv",
+    "us": "pɚˈspek.tɪv"
+   },
+   "examples": [
+    "Her attitude lends a fresh perspective to the subject.",
+    "from a perspective He writes from a Marxist perspective.",
+    "perspective on Because of its geographical position, Germany's perspective on the situation in Russia is very different from Washington's."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "to think about a situation or problem in a wise and reasonable way:",
+   "ipa": {
+    "uk": "pəˈspek.tɪv",
+    "us": "pɚˈspek.tɪv"
+   },
+   "examples": [
+    "You must keep things in perspective - the overall situation isn't really that bad."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "to compare something to other things so that it can be accurately and fairly judged:",
+   "ipa": {
+    "uk": "pəˈspek.tɪv",
+    "us": "pɚˈspek.tɪv"
+   },
+   "examples": [
+    "Total investments for this year reached $53 million, and, to put this into perspective, investments this year were double those made in 2013."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the way that objects appear smaller when they are further away and the way parallel lines appear to meet each other at a point in the distance:",
+   "ipa": {
+    "uk": "pəˈspek.tɪv",
+    "us": "pɚˈspek.tɪv"
+   },
+   "examples": [
+    "In 15th-century Italy, artists rediscovered the rules of perspective."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "An object or person that is in perspective has the correct size and position in comparison with other things in the picture:",
+   "ipa": {
+    "uk": "pəˈspek.tɪv",
+    "us": "pɚˈspek.tɪv"
+   },
+   "examples": [
+    "Make sure that the figures are in perspective."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "An object or person that is out of perspective does not have the correct size or position in comparison with other things in the picture, and therefore does not look real or natural:",
+   "ipa": {
+    "uk": "pəˈspek.tɪv",
+    "us": "pɚˈspek.tɪv"
+   },
+   "examples": [
+    "The painting had a naive, out-of-perspective style."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a particular way of viewing things that depends on one’s experience and personality:",
+   "ipa": null,
+   "examples": [
+    "[ C ] He brings a new perspective to the job.",
+    "[ C ] From a social perspective, I am very much a liberal, although my economic policies are very conservative."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "Perspective also means the ability to consider things in relation to one another accurately and fairly:",
+   "ipa": null,
+   "examples": [
+    "[ U ] With more maturity and experience, you will gradually acquire perspective."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "If something is in perspective, it is considered as part of a complete situation so that you have an accurate and fair understanding of it:",
+   "ipa": null,
+   "examples": [
+    "Let's try to talk about both sides of the issue and put it in perspective."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the method by which solid objects drawn or painted on a flat surface are given the appearance of depth and distance",
+   "ipa": null,
+   "examples": []
+  }
+ ]
+}

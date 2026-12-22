@@ -1,0 +1,88 @@
+{
+ "id": "oxford-self",
+ "lemma": "self",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/self/",
+  "us": "/self/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "noun",
+   "senseEn": "the set of someone's characteristics, such as personality and ability, that are not physical and make that person different from other people:",
+   "ipa": {
+    "uk": "self",
+    "us": "self"
+   },
+   "examples": [
+    "The hero of the movie finally finds his true self (= discovers what his true personality and feelings are).",
+    "When I saw them this afternoon they were more like their old/normal selves (= as they were in the past).",
+    "a sense of self"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "interest only in your own advantage:",
+   "ipa": {
+    "uk": "self",
+    "us": "self"
+   },
+   "examples": [
+    "Her reply was typical of her constant regard for self."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "phrase",
+   "senseEn": "of or by yourself or itself:",
+   "ipa": {
+    "uk": "self-",
+    "us": "self-"
+   },
+   "examples": [
+    "self-educated",
+    "a self-winding watch"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "who a person is, including the qualities such as personality and ability that make one person different from another:",
+   "ipa": null,
+   "examples": [
+    "[ C ] Now I’m feeling better, and I’m back to my old self again.",
+    "[ U ] I still assert the validity of self over social convention."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "written on cheques, official documents, business letters, etc. to refer to yourself:",
+   "ipa": null,
+   "examples": [
+    "a cheque written to self",
+    "Most health plans have a three-tier system of coverage: self only, self and one other person, or self and family."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "prefix",
+   "senseEn": "used to form words that describe something or someone as doing something themselves:",
+   "ipa": null,
+   "examples": [
+    "a self-winding watch",
+    "a self-catering holiday",
+    "self-build homes"
+   ]
+  }
+ ]
+}

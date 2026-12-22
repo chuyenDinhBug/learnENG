@@ -1,0 +1,85 @@
+{
+ "id": "oxford-seek",
+ "lemma": "seek",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/siːk/",
+  "us": "/siːk/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to try to find or get something, especially something that is not a physical object:",
+   "ipa": {
+    "uk": "siːk",
+    "us": "siːk"
+   },
+   "examples": [
+    "\"Are you actively seeking jobs?\" she asked.",
+    "Hundreds of dissidents are seeking refuge/asylum in the US embassy."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to ask for advice, help, approval, permission, etc.:",
+   "ipa": {
+    "uk": "siːk",
+    "us": "siːk"
+   },
+   "examples": [
+    "Legal advice should be sought before you take any further action."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C2",
+   "pos": "verb",
+   "senseEn": "to try or attempt:",
+   "ipa": {
+    "uk": "siːk",
+    "us": "siːk"
+   },
+   "examples": [
+    "They sought to reassure the public."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to search for something or try to find or obtain something:",
+   "ipa": null,
+   "examples": [
+    "She is actively seeking work.",
+    "The government is seeking ways to reduce the cost of health care."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "If you seek advice/approval/help/permission, you ask for it:",
+   "ipa": null,
+   "examples": [
+    "They suggested she seek advice from the legal department."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to try to find or get something:",
+   "ipa": null,
+   "examples": [
+    "seek advice/help",
+    "seek to do sth The investment objective of the fund is to seek to achieve long-term growth.",
+    "The unemployment rate among disabled people seeking work stands at 19%."
+   ]
+  }
+ ]
+}

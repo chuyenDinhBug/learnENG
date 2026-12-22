@@ -1,0 +1,250 @@
+{
+ "id": "oxford-pace",
+ "lemma": "pace",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/peɪs/",
+  "us": "/peɪs/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the speed at which someone or something moves, or with which something happens or changes:",
+   "ipa": {
+    "uk": "peɪs",
+    "us": "peɪs"
+   },
+   "examples": [
+    "a slow/fast pace",
+    "quicken your pace When she thought she heard someone following her, she quickened her pace.",
+    "keep pace Could you slow down - I can't keep pace with (= walk or run as fast as) you."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "while moving quickly:",
+   "ipa": {
+    "uk": "peɪs",
+    "us": "peɪs"
+   },
+   "examples": [
+    "It can be scary for a defender when you see an attacker coming towards you at pace."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "while progressing quickly:",
+   "ipa": {
+    "uk": "peɪs",
+    "us": "peɪs"
+   },
+   "examples": [
+    "The novel's plot moves forward at pace and there is no time to get bored."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to make other people in a race go faster by going faster yourself:",
+   "ipa": {
+    "uk": "peɪs",
+    "us": "peɪs"
+   },
+   "examples": [
+    "Sylva, in a red shirt and shorts, forced the pace lap after exhausting lap."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the ability of a football player or team to move quickly with the ball:",
+   "ipa": {
+    "uk": "peɪs",
+    "us": "peɪs"
+   },
+   "examples": [
+    "He plays on the right wing and has pace as well as skill.",
+    "Chelsea lacked pace up front."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a single step, or the distance you move when you take a single step:",
+   "ipa": {
+    "uk": "peɪs",
+    "us": "peɪs"
+   },
+   "examples": [
+    "Take two paces forwards/backwards.",
+    "The runner collapsed just a few paces from the finish."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to get someone to run a race at a particular speed, for example by running with them",
+   "ipa": {
+    "uk": "peɪs",
+    "us": "peɪs"
+   },
+   "examples": []
+  },
+  {
+   "id": 8,
+   "cefr": "C2",
+   "pos": "noun",
+   "senseEn": "to be careful not to do something too quickly, so that you do not get too tired to finish it:",
+   "ipa": {
+    "uk": "peɪs",
+    "us": "peɪs"
+   },
+   "examples": [
+    "No more soup, thank you. I'm pacing myself so that I have room for a dessert.",
+    "Don't try to do everything at once - pace yourself.",
+    "There's a tremendous amount to see and do in the city, so pace yourself and don't try to do it all on the first day."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "C2",
+   "pos": "verb",
+   "senseEn": "to walk with regular steps in one direction and then back again, usually because you are worried or nervous:",
+   "ipa": {
+    "uk": "peɪs",
+    "us": "peɪs"
+   },
+   "examples": [
+    "He paced the room nervously.",
+    "pace up and down He paced up and down, waiting for the doctor to call."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "To keep pace is to be in the same position as someone or something else as each progresses or moves forward:",
+   "ipa": null,
+   "examples": [
+    "fig. The Orioles won their ninth straight game to keep pace with Boston."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to walk in one direction and then in the opposite direction, often because you are worried or waiting for something to happen:",
+   "ipa": null,
+   "examples": [
+    "[ I ] She paced back and forth outside the courtroom."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to move, happen, or progress:",
+   "ipa": null,
+   "examples": [
+    "It was a cheaply produced film, sluggishly paced and poorly acted."
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "To pace a group or the members of a group is to lead them or stay even with them:",
+   "ipa": null,
+   "examples": [
+    "Smith scored 17 points to pace North Springs to a 78-38 victory."
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the speed at which something happens or is done:",
+   "ipa": null,
+   "examples": [
+    "a fast/rapid pace",
+    "a slow/leisurely/sustainable pace",
+    "Their economy is expanding at an increasing pace."
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to make things happen more quickly or to force other people to do things more quickly:",
+   "ipa": null,
+   "examples": [
+    "New technologies are forcing the pace of globalization.",
+    "There will be no attempt to force the pace at next week's meeting."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to manage to do things at the same time or speed as someone else, or as quickly as necessary:",
+   "ipa": null,
+   "examples": [
+    "They simply can't keep pace with the competition.",
+    "We need to keep pace with the latest IT developments."
+   ]
+  },
+  {
+   "id": 17,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to start to happen more quickly:",
+   "ipa": null,
+   "examples": [
+    "The recovery from the global economic crisis is now gathering pace."
+   ]
+  },
+  {
+   "id": 18,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to make someone show you their skills and knowledge, or to test how well something works:",
+   "ipa": null,
+   "examples": [
+    "As the machines come off the assembly line, a team of quality controllers puts them through their paces.",
+    "The interview panel will put all candidates through their paces especially in relation to financial skills."
+   ]
+  },
+  {
+   "id": 19,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to be the first to do new things or to do them particularly well, so that other people or organizations have to follow your example if they want to succeed:",
+   "ipa": null,
+   "examples": [
+    "The company has set the pace for flexibility and rapid turnaround of orders.",
+    "The department is setting the pace with its use of virtual technology."
+   ]
+  },
+  {
+   "id": 20,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to try not to do things too quickly so that you have enough energy to be able to complete your task successfully:",
+   "ipa": null,
+   "examples": [
+    "Pacing yourself and setting achievable goals are the keys to success in this business."
+   ]
+  }
+ ]
+}

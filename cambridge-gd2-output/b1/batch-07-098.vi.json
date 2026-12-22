@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "oxford-string",
+    "senses": [
+      {
+        "vi": "sợi dây chắc, mảnh làm bằng cách xe các sợi chỉ mảnh lại với nhau, dùng để buộc, cột đồ vật",
+        "examples": [
+          "một bưu kiện được buộc bằng dây",
+          "sợi dây — Cô ấy bọc gói hàng bằng giấy nâu và một sợi dây dài.",
+          "cuộn dây — Con mèo của chúng tôi chỉ thích chơi với một cuộn dây hơn bất cứ thứ gì."
+        ]
+      },
+      {
+        "vi": "một chuỗi các vật được xâu lại với nhau thành một hàng trên cùng một sợi dây hoặc chỉ",
+        "examples": [
+          "chuỗi hạt cườm/ngọc trai — Cô ấy mặc một bộ đồ vải tuýt gọn gàng cùng một chuỗi hạt cườm/ngọc trai.",
+          "một chuỗi — Một chuỗi hành treo trên xà nhà trong bếp."
+        ]
+      },
+      {
+        "vi": "một chuỗi các sự vật hoặc sự kiện có liên quan với nhau",
+        "examples": [
+          "chuỗi — Bạn nghĩ gì về chuỗi bê bối chính trị gần đây?",
+          "chuỗi bản hit — Ông ấy có một chuỗi các bản hit lọt top 20 trong thập niên 80."
+        ]
+      },
+      {
+        "vi": "sợi dây kim loại mảnh căng ngang trên nhạc cụ, dùng để tạo ra các nốt nhạc khác nhau tùy theo độ dày, độ dài và độ căng của nó",
+        "examples": [
+          "Một cây vĩ cầm có bốn dây đàn.",
+          "dây ghi-ta — Dây ghi-ta được làm từ thép hoặc nylon.",
+          "gảy dây đàn — Bạn có thể gảy dây đàn ghi-ta bằng ngón tay hoặc bằng miếng gảy."
+        ]
+      },
+      {
+        "vi": "nhóm các nhạc cụ có dây được chơi bằng vĩ hoặc bằng ngón tay, hoặc nhóm người chơi các nhạc cụ này trong một dàn nhạc",
+        "examples": [
+          "Tôi thích các tác phẩm viết cho nhóm nhạc dây của ông ấy hơn."
+        ]
+      },
+      {
+        "vi": "một trong những sợi dây nhựa mảnh căng giữa hai bên khung vợt dùng trong thể thao",
+        "examples": []
+      },
+      {
+        "vi": "một đoạn văn bản thường ngắn gồm các chữ cái, con số hoặc ký hiệu, dùng trong các quá trình xử lý máy tính như tìm kiếm khối lượng lớn thông tin",
+        "examples": [
+          "chuỗi tìm kiếm — Nếu bạn gõ chuỗi tìm kiếm “ing”, máy tính sẽ tìm thấy tất cả các từ chứa “ing”."
+        ]
+      },
+      {
+        "vi": "gồm hoặc liên quan đến các nhạc cụ dây",
+        "examples": [
+          "bộ phận nhạc cụ dây",
+          "một bản tứ tấu đàn dây",
+          "dàn nhạc dây — Dàn nhạc dây chơi bản nhạc của Mozart khi các bậc phụ huynh bước vào hội trường."
+        ]
+      },
+      {
+        "vi": "lên dây cho nhạc cụ",
+        "examples": [
+          "Trước tiên bạn cần học cách lên dây và chỉnh âm cho cây ghi-ta của mình."
+        ]
+      },
+      {
+        "vi": "thay dây mới cho vợt thể thao",
+        "examples": [
+          "Bạn nên thay dây mới cho cây vợt trước khi thi đấu."
+        ]
+      },
+      {
+        "vi": "luồn dây qua một loạt vật thể",
+        "examples": [
+          "Bạn có thể giúp tôi xâu chuỗi hạt này không?"
+        ]
+      },
+      {
+        "vi": "một đoạn dây mảnh",
+        "examples": [
+          "một sợi dây"
+        ]
+      },
+      {
+        "vi": "sợi dây kim loại hoặc chỉ mảnh căng ngang trên nhạc cụ, phát ra nốt nhạc khi được gảy hoặc kéo",
+        "examples": [
+          "Dây ghi-ta được làm từ thép hoặc nylon."
+        ]
+      },
+      {
+        "vi": "nhóm nhạc cụ dây trong dàn nhạc giao hưởng là một nhóm các nhạc cụ tạo ra âm thanh bằng dây",
+        "examples": [
+          "Vĩ cầm, hồ cầm và đại hồ cầm đều là nhạc cụ dây."
+        ]
+      },
+      {
+        "vi": "một chuỗi các vật được xâu lại thành một hàng trên cùng một sợi dây hoặc chỉ",
+        "examples": [
+          "một chuỗi ngọc trai"
+        ]
+      },
+      {
+        "vi": "buộc cố định một đoạn dây hoặc vật tương tự ở hai đầu sao cho phần giữa vắt ngang hoặc chùng xuống",
+        "examples": [
+          "Họ giăng những dải ruy-băng giấy rực rỡ quanh phòng để chuẩn bị cho bữa tiệc."
+        ]
+      },
+      {
+        "vi": "luồn một sợi chỉ hoặc dây qua từng vật trong một tập hợp các vật",
+        "examples": [
+          "Đứa trẻ ngồi trên sàn, xâu những hạt gỗ.",
+          "nghĩa bóng — Tôi chỉ có thể nói được vài câu tiếng Nhật thôi, mà còn rất khó khăn."
+        ]
+      },
+      {
+        "vi": "dùng quyền lực hoặc ảnh hưởng của mình để đạt được điều mình muốn",
+        "examples": [
+          "Cô ấy trở thành phóng viên cho một trong những tờ báo hàng đầu của Anh sau khi cha cô vận động quan hệ giúp đỡ."
+        ]
+      },
+      {
+        "vi": "người giật dây trong một tổ chức, tình huống cụ thể nào đó là người đưa ra các quyết định quan trọng và kiểm soát tổ chức, tình huống đó",
+        "examples": [
+          "Các cổ đông lo ngại vì họ không còn thực sự biết ai đang giật dây ở ngân hàng."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-strongly",
+    "senses": [
+      {
+        "vi": "ở mức rất lớn hoặc theo một cách rất nghiêm túc",
+        "examples": [
+          "Họ tin tưởng mạnh mẽ rằng con cái họ nên tự đưa ra lựa chọn.",
+          "Nhiều người dân địa phương phản đối kịch liệt dự án phát triển này."
+        ]
+      },
+      {
+        "vi": "một cách chắc chắn, khó bị phá vỡ",
+        "examples": [
+          "Thiết bị phải được chế tạo chắc chắn để chịu được điều kiện thời tiết trên các khối băng."
+        ]
+      },
+      {
+        "vi": "một cách rất quan trọng hoặc nghiêm túc",
+        "examples": [
+          "Tín ngưỡng gắn bó mật thiết với văn hóa."
+        ]
+      },
+      {
+        "vi": "theo cách thuyết phục hoặc kiên quyết",
+        "examples": [
+          "Ông ấy phản đối gay gắt việc kiểm duyệt.",
+          "Các cử tri ủng hộ mạnh mẽ ứng cử viên."
+        ]
+      },
+      {
+        "vi": "theo cách cho thấy điều gì đó đang hoạt động tốt hoặc cải thiện nhiều",
+        "examples": [
+          "Thị trường ở cả hai bên bờ Đại Tây Dương đã hoạt động rất tốt.",
+          "Chỉ số FTSE 100 sau đó phục hồi mạnh mẽ, đóng cửa tăng 134,6 điểm lên mức 4131."
+        ]
+      },
+      {
+        "vi": "theo cách thể hiện cảm xúc hoặc ý kiến mạnh mẽ",
+        "examples": [
+          "Dự án bị các nhóm hoạt động vì môi trường phản đối kịch liệt.",
+          "Cô ấy đã kịch liệt phủ nhận các cáo buộc."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-studio",
+    "senses": [
+      {
+        "vi": "nơi hoặc phòng được trang bị thiết bị đặc biệt để sản xuất chương trình truyền hình, phát thanh hoặc thu âm nhạc",
+        "examples": [
+          "Cô ấy đã dành ba tháng trong phòng thu để thực hiện album mới nhất của mình.",
+          "khán giả tại trường quay (tức những người xem chương trình ngay trong lúc chương trình đang được ghi hình tại trường quay)"
+        ]
+      },
+      {
+        "vi": "tòa nhà hoặc nơi sản xuất phim, hoặc công ty sản xuất phim",
+        "examples": [
+          "Hãng phim Ealing Studios đã sản xuất một số bộ phim hài nổi tiếng của Anh trong những năm 40 và 50."
+        ]
+      },
+      {
+        "vi": "phòng hoặc tòa nhà dạy hoặc tập nhảy",
+        "examples": [
+          "một phòng tập nhảy"
+        ]
+      },
+      {
+        "vi": "phòng làm việc của nghệ sĩ, đặc biệt là họa sĩ hoặc nhiếp ảnh gia",
+        "examples": []
+      },
+      {
+        "vi": "công ty sản xuất các sản phẩm nghệ thuật hoặc nhiếp ảnh",
+        "examples": [
+          "Công ty đã phát triển thành một trong những studio đồ họa hàng đầu châu Âu."
+        ]
+      },
+      {
+        "vi": "căn hộ nhỏ dành cho một hoặc hai người ở, thường có một phòng lớn vừa để ngủ vừa để sinh hoạt, một phòng tắm và đôi khi có một nhà bếp riêng",
+        "examples": []
+      },
+      {
+        "vi": "phòng làm việc của họa sĩ hoặc nơi luyện tập của nhạc công",
+        "examples": [
+          "xưởng vẽ của một họa sĩ"
+        ]
+      },
+      {
+        "vi": "nơi được trang bị đặc biệt để sản xuất chương trình truyền hình, phát thanh hoặc thu âm nhạc",
+        "examples": []
+      },
+      {
+        "vi": "nơi sản xuất phim, hoặc công ty sản xuất phim",
+        "examples": [
+          "Hầu hết các hãng phim lớn đều ở Hollywood."
+        ]
+      },
+      {
+        "vi": "tòa nhà hoặc nơi sản xuất phim chiếu rạp, hoặc công ty sản xuất phim",
+        "examples": [
+          "Một hãng phim lớn được cho là đã mua bản quyền chuyển thể phim cuốn sách của cô ấy.",
+          "một hãng phim/trường quay Hollywood"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-stuff",
+    "senses": [
+      {
+        "vi": "một chất, thứ gì đó, đặc biệt khi bạn không biết hoặc không nói rõ nó là gì",
+        "examples": [
+          "Có thứ gì đó dính khắp chiếc ghế.",
+          "Thứ màu đen này là gì?",
+          "Ông ấy uống cả ga-lông trà — ông ấy mê thứ nước này lắm."
+        ]
+      },
+      {
+        "vi": "những điều mà ai đó nói hoặc làm, khi bạn nhắc đến chúng một cách chung chung mà không nói rõ chúng là gì",
+        "examples": [
+          "Tất cả những điều cô ấy nói về Lee đều không đúng sự thật.",
+          "Hôm nay chúng tôi đã làm vài việc thật thú vị.",
+          "Tôi phải đi bây giờ — tôi còn có việc phải làm."
+        ]
+      },
+      {
+        "vi": "vật dụng của ai đó hoặc những thứ họ mang theo bên mình",
+        "examples": [
+          "Chúng tôi sẽ phải mang theo tất cả đồ dùng cắm trại.",
+          "Bạn có cần giúp mang đồ vào nhà từ xe tải không?",
+          "Chúng tôi không thể chuyển đến chỗ nhỏ hơn — chúng tôi có quá nhiều đồ đạc."
+        ]
+      },
+      {
+        "vi": "dùng để nói về những thứ tương tự với những thứ đã được nhắc đến, khi bạn không nói rõ chúng là gì",
+        "examples": [
+          "Đây là ngăn kéo tôi đựng giấy, phong bì và những thứ tương tự."
+        ]
+      },
+      {
+        "vi": "kỹ năng hoặc năng lực vượt trội của ai đó",
+        "examples": [
+          "tài năng đỉnh cao — Avery có tài năng đỉnh cao, làm chủ hoàn toàn cả ba cú ném của mình.",
+          "khoe tài — Một buổi phỏng vấn là cơ hội để bạn khoe tài năng."
+        ]
+      },
+      {
+        "vi": "nhồi đầy một vật chứa bằng thứ gì đó",
+        "examples": [
+          "Nhồi gối rồi khâu lại đường may cuối cùng.",
+          "được nhồi đầy — Dưới gầm giường của cô, họ tìm thấy một chiếc túi nhồi đầy tiền."
+        ]
+      },
+      {
+        "vi": "nhét thứ gì đó vào một khoảng trống nhỏ, thường là nhanh chóng hoặc bất cẩn",
+        "examples": [
+          "nhét thứ gì đó vào nơi nào — Chiếc va-li này đặc quá rồi — tôi không thể nhét thêm bất cứ thứ gì vào nữa."
+        ]
+      },
+      {
+        "vi": "nhồi giữ xác động vật chết bằng vật liệu đặc biệt để trông như vẫn còn sống",
+        "examples": []
+      },
+      {
+        "vi": "(thô tục) quan hệ tình dục với phụ nữ",
+        "examples": []
+      },
+      {
+        "vi": "nhồi nhân vào đồ ăn",
+        "examples": [
+          "Nhồi nhân vào gà tây, sau đó cho vào lò đã làm nóng trước."
+        ]
+      },
+      {
+        "vi": "ăn rất nhiều",
+        "examples": [
+          "nhét đầy bụng bằng thứ gì đó — Họ đã nhồi nhét đầy bụng đồ ăn vặt cả buổi chiều, nên họ chẳng muốn ăn tối.",
+          "Tôi dành cả buổi tối để nhồi nhét món tôm to bằng cả tôm hùm.",
+          "Cô ấy ở đó, ăn ngấu nghiến mấy chiếc bánh rán."
+        ]
+      },
+      {
+        "vi": "bật nhảy và dùng tay nhấn quả bóng rổ xuống qua rổ để ghi điểm",
+        "examples": [
+          "Anh ấy có thể úp rổ bằng cả hai tay."
+        ]
+      },
+      {
+        "vi": "một chất hoặc vật liệu",
+        "examples": [
+          "Thứ màu đen trên tấm thảm là gì?",
+          "Thứ này ăn ngon đấy."
+        ]
+      },
+      {
+        "vi": "một nhóm các sự vật, hoạt động hoặc vấn đề khác nhau",
+        "examples": [
+          "Chúng tôi đã giúp anh ấy chuyển đồ đến căn hộ mới.",
+          "Cuối tuần này tôi có rất nhiều việc phải làm.",
+          "Họ đã nghe tất cả những điều này trước đây rồi."
+        ]
+      },
+      {
+        "vi": "nhồi đầy bên trong của một vật gì đó",
+        "examples": [
+          "Tôi không thể nhét thêm bất cứ thứ gì vào chiếc va-li này nữa."
+        ]
+      },
+      {
+        "vi": "nhồi nhân vào gà tây hoặc các loại thịt, rau khác trước khi nấu",
+        "examples": []
+      },
+      {
+        "vi": "nếu bạn ăn no bụng, tức là bạn ăn một lượng thức ăn rất lớn",
+        "examples": [
+          "Đám trẻ đã nhồi nhét đầy bụng đồ ăn vặt."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-substance",
+    "senses": [
+      {
+        "vi": "vật liệu có các đặc tính vật lý cụ thể",
+        "examples": [
+          "Loại vật chất nào có thể chịu được những nhiệt độ đó?",
+          "chất hữu cơ",
+          "chất hóa học"
+        ]
+      },
+      {
+        "vi": "một loại ma túy bất hợp pháp",
+        "examples": [
+          "Tất cả các vận động viên đều được kiểm tra chất cấm."
+        ]
+      },
+      {
+        "vi": "phần quan trọng nhất trong những gì ai đó đã nói hoặc viết",
+        "examples": [
+          "Cuối năm đó, nội dung cốt lõi của cuộc trò chuyện bí mật của họ xuất hiện trong một bài báo."
+        ]
+      },
+      {
+        "vi": "sự quan trọng, sự nghiêm túc, hoặc mối liên hệ với sự thật thực tế",
+        "examples": [
+          "có căn cứ — Lời cáo buộc đó không có căn cứ gì.",
+          "tạo cơ sở cho — Thông tin mới này tạo cơ sở cho những câu chuyện mà chúng ta đã nghe."
+        ]
+      },
+      {
+        "vi": "một vật liệu có các đặc tính vật lý cụ thể",
+        "examples": [
+          "Thuốc trừ sâu chứa một chất độc hại đối với côn trùng."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-successfully",
+    "senses": [
+      {
+        "vi": "theo cách đạt được kết quả mong muốn hoặc hy vọng",
+        "examples": [
+          "Một số bệnh nhân đã được điều trị thành công bằng loại thuốc mới.",
+          "Điều mà cuốn sách truyền tải rất thành công chính là nỗi kinh hoàng của chiến tranh."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-sudden",
+    "senses": [
+      {
+        "vi": "xảy ra hoặc được thực hiện nhanh chóng và không có báo trước",
+        "examples": [
+          "Bỏ súng xuống, đưa tay lên cao và đừng có những cử động đột ngột.",
+          "Ông ấy bị đau tim đột ngột khi đang đi nghỉ.",
+          "Đầu tiên họ thông báo đính hôn, rồi họ bảo tôi Angie có thai — mọi chuyện hơi đột ngột."
+        ]
+      },
+      {
+        "vi": "xảy ra hoặc được thực hiện nhanh chóng hoặc bất ngờ",
+        "examples": [
+          "Người đi xe đạp cúi đầu xuống và đột ngột bứt tốc."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-suffer",
+    "senses": [
+      {
+        "vi": "chịu đựng nỗi đau về thể xác hoặc tinh thần",
+        "examples": [
+          "Tôi nghĩ ông ấy đã đau khổ rất nhiều khi vợ ông rời bỏ ông.",
+          "Bà ấy thấy khó chịu vào mùa đông khi trời lạnh và các khớp bị cứng.",
+          "Bà ấy đã mắc bệnh ung thư được hai năm."
+        ]
+      },
+      {
+        "vi": "gánh chịu hoặc hứng chịu những tác động của điều gì đó không tốt",
+        "examples": [
+          "Đảng Dân chủ đã phải chịu một thất bại nặng nề trong cuộc bầu cử gần nhất.",
+          "25 cảnh sát bị thương nhẹ trong các cuộc bạo loạn.",
+          "Thành phố hứng chịu một đòn giáng nữa vào tháng trước khi nhà máy sản xuất ô tô địa phương đóng cửa."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-suitable",
+    "senses": [
+      {
+        "vi": "chấp nhận được hoặc phù hợp với ai đó hoặc điều gì đó",
+        "examples": [
+          "Bộ phim không phù hợp với trẻ em.",
+          "Một hội nghị đã được lên kế hoạch, nhưng việc tìm một địa điểm phù hợp lại rất khó khăn.",
+          "Mỗi phòng đều có sách, đồ chơi và trò chơi phù hợp với từng nhóm tuổi cụ thể."
+        ]
+      },
+      {
+        "vi": "đúng hoặc chính xác cho một tình huống hoặc một người cụ thể",
+        "examples": [
+          "Cuốn sách phù hợp làm giáo trình cho một khóa học hóa học nhập môn.",
+          "Bộ phim có thể không phù hợp với trẻ rất nhỏ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-summarize",
+    "senses": [
+      {
+        "vi": "trình bày những sự thật hoặc ý tưởng quan trọng nhất về điều gì đó hoặc ai đó một cách ngắn gọn và rõ ràng",
+        "examples": [
+          "Tôi sẽ chỉ tóm tắt những điểm chính của lập luận trong vài lời.",
+          "Tóm lại, chúng tôi tin rằng công ty không thể tiếp tục hoạt động với hình thức hiện tại."
+        ]
+      },
+      {
+        "vi": "đưa ra một tuyên bố rõ ràng về những điểm quan trọng",
+        "examples": [
+          "Trước mỗi tập, người dẫn chuyện tóm tắt các sự kiện trước đó trong câu chuyện."
+        ]
+      },
+      {
+        "vi": "nêu trong vài lời những ý tưởng hoặc sự thật chính trong một báo cáo, cuộc thảo luận, v.v.",
+        "examples": [
+          "Kết quả của phân tích được tóm tắt trong Bảng 14.2.",
+          "tóm tắt phát hiện/thông tin/diễn biến — Chương 9 tóm tắt các diễn biến trong thương mại điện tử trong năm năm qua."
+        ]
+      },
+      {
+        "vi": "đưa ra danh sách các khoản tiền khác nhau đã chi và thu, ví dụ trên sao kê ngân hàng",
+        "examples": [
+          "Quý vị sẽ nhận được các sao kê quý của tài khoản tóm tắt tất cả các giao dịch trong kỳ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-summary",
+    "senses": [
+      {
+        "vi": "mô tả ngắn gọn, rõ ràng nêu các sự kiện hoặc ý tưởng chính về điều gì đó",
+        "examples": [
+          "Vào cuối bản tin, họ thường đưa ra phần tóm tắt các câu chuyện chính.",
+          "Tóm lại, họ đã quyết định phản đối đề xuất."
+        ]
+      },
+      {
+        "vi": "diễn ra đột ngột, không có thảo luận hoặc quá trình pháp lý",
+        "examples": [
+          "bắt giữ/sa thải/xử tử tức thì"
+        ]
+      },
+      {
+        "vi": "một tuyên bố ngắn gọn, rõ ràng nêu những sự kiện quan trọng nhất về điều gì đó",
+        "examples": [
+          "Bài tập là viết một bản tóm tắt bản tin."
+        ]
+      },
+      {
+        "vi": "In summary được nói khi đưa ra một tuyên bố cuối cùng, ngắn gọn",
+        "examples": [
+          "Tóm lại, cuốn sách của Chen là một lời giới thiệu tốt về chủ đề này."
+        ]
+      },
+      {
+        "vi": "một tuyên bố ngắn về những ý tưởng hoặc sự thật chính trong một báo cáo, cuộc thảo luận, v.v.",
+        "examples": [
+          "tóm tắt về điều gì đó — Bài báo đưa ra một bản tóm tắt các phương pháp tốt nhất.",
+          "Nhiều vấn đề trong số này lẽ ra có thể tránh được theo một bản tóm tắt nghiên cứu được công bố hôm qua.",
+          "một bản tóm tắt ngắn gọn/bằng văn bản"
+        ]
+      },
+      {
+        "vi": "danh sách các khoản tiền khác nhau đã chi và thu, ví dụ trên sao kê ngân hàng",
+        "examples": []
+      },
+      {
+        "vi": "một cách diễn đạt dùng khi kết thúc một báo cáo hoặc cuộc thảo luận trước khi nêu những ý tưởng hoặc sự thật chính",
+        "examples": [
+          "Tóm lại, chúng ta phải hướng tới việc duy trì nguồn cung dầu thô ổn định đồng thời bảo vệ môi trường."
+        ]
+      },
+      {
+        "vi": "nêu các ý tưởng hoặc sự thật chính của một cuộc thảo luận, báo cáo, v.v. nhưng không nêu chi tiết",
+        "examples": [
+          "thông tin/báo cáo/ghi nhận tóm tắt"
+        ]
+      },
+      {
+        "vi": "diễn ra đột ngột, không có thảo luận hoặc các quá trình thông thường hoặc được chấp nhận",
+        "examples": [
+          "bắt giữ/xử tử/tố tụng tức thì"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-supply",
+    "senses": [
+      {
+        "vi": "cung cấp thứ gì đó được cần đến, thường với số lượng lớn và trong thời gian dài",
+        "examples": [
+          "Điện được cung cấp bằng các dây cáp ngầm.",
+          "cung cấp thứ gì cho ai — Ba người đã bị bắt vì cung cấp vũ khí cho bọn khủng bố.",
+          "Công ty đã cung cấp cho hoàng gia (= cung cấp những thứ họ cần) trong nhiều năm."
+        ]
+      },
+      {
+        "vi": "một lượng thứ gì đó có sẵn để sử dụng",
+        "examples": [
+          "nguồn cung — Mỗi khi ra ngoài cùng con, cô ấy luôn mang theo một lượng lớn thức ăn cho em bé.",
+          "Ở thủ đô, nhu cầu nhà ở giá rẻ vượt xa nguồn cung (= những gì được cung cấp)."
+        ]
+      },
+      {
+        "vi": "thực phẩm hoặc những thứ khác cần thiết cho cuộc sống",
+        "examples": [
+          "Những người tị nạn đang rất cần thực phẩm và vật tư y tế."
+        ]
+      },
+      {
+        "vi": "một lượng thứ gì đó có sẵn",
+        "examples": [
+          "trữ lượng — Việc khai thác rộng rãi đã làm giảm trữ lượng than trong khu vực."
+        ]
+      },
+      {
+        "vi": "hệ thống cung cấp khí đốt, điện, v.v. cho người dân",
+        "examples": [
+          "Ai đó đã tắt nguồn cấp điện."
+        ]
+      },
+      {
+        "vi": "nếu cái gì đó khan hiếm, có rất ít thứ đó có sẵn",
+        "examples": [
+          "Mùa hè này dâu tây đang khan hiếm."
+        ]
+      },
+      {
+        "vi": "cung cấp thứ gì đó được cần hoặc muốn, hoặc cung cấp cho ai đó những gì người đó cần hoặc muốn",
+        "examples": [
+          "Fran Gebus đã cung cấp công thức làm mấy chiếc bánh muffin này.",
+          "Con đập cung cấp nước và điện cho San Francisco."
+        ]
+      },
+      {
+        "vi": "một lượng thứ gì đó có sẵn để sử dụng",
+        "examples": [
+          "Ở New York, nhu cầu nhà ở vượt xa nguồn cung.",
+          "Vật tư y tế vô cùng cần thiết trong vùng chiến sự."
+        ]
+      },
+      {
+        "vi": "cung cấp vật liệu, hoặc hàng hóa và dịch vụ",
+        "examples": [
+          "cung cấp thứ gì cho ai/cái gì — Họ cung cấp phụ tùng cho ngành công nghiệp ô tô.",
+          "Điện được cung cấp bằng các dây cáp ngầm.",
+          "Chúng tôi cung cấp các hệ thống cho khách hàng ở khu vực ven Thái Bình Dương."
+        ]
+      },
+      {
+        "vi": "đưa thứ gì đó cần thiết cho ai đó hoặc cái gì đó",
+        "examples": [
+          "cung cấp cho ai/cái gì thứ gì — Tất cả nhân viên đều được cấp thiết bị an toàn.",
+          "Họ không thể cung cấp cho chúng tôi các dữ liệu liên quan."
+        ]
+      },
+      {
+        "vi": "hành động cung cấp thứ gì đó",
+        "examples": [
+          "Họ đã được mời đấu thầu cung cấp vật liệu vệ sinh cho tất cả các văn phòng của công ty."
+        ]
+      },
+      {
+        "vi": "hệ thống cung cấp khí đốt, điện, v.v. cho khách hàng",
+        "examples": [
+          "Hệ thống lưu trữ năng lượng bổ sung cho nguồn cấp điện vào giờ cao điểm."
+        ]
+      },
+      {
+        "vi": "thực phẩm hoặc những thứ khác cần thiết cho cuộc sống",
+        "examples": [
+          "Những người tị nạn đang rất cần thực phẩm và vật tư y tế."
+        ]
+      },
+      {
+        "vi": "những thứ cần thiết cho một mục đích cụ thể",
+        "examples": [
+          "đồ dùng văn phòng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-supporter",
+    "senses": [
+      {
+        "vi": "người ủng hộ một ý tưởng, nhóm hoặc người cụ thể",
+        "examples": [
+          "Ông ấy là một trong những người ủng hộ mạnh mẽ nhất của tổng thống trong ngành công nghiệp."
+        ]
+      },
+      {
+        "vi": "người muốn một đội cụ thể giành chiến thắng và có thể thể hiện điều này bằng cách đến xem đội thi đấu",
+        "examples": [
+          "Hàng nghìn cổ động viên đã đến London để dự trận chung kết cúp."
+        ]
+      },
+      {
+        "vi": "người tích cực giúp đỡ ai đó",
+        "examples": [
+          "Những người ủng hộ dự luật hy vọng nó sẽ được thông qua."
+        ]
+      },
+      {
+        "vi": "người động viên và tán thành ai đó hoặc điều gì đó",
+        "examples": [
+          "Ông ấy là người ủng hộ nhiệt thành quyền của các tiểu bang."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-surely",
+    "senses": [
+      {
+        "vi": "dùng để diễn tả rằng bạn chắc chắn hoặc gần như chắc chắn về điều gì đó",
+        "examples": [
+          "Vấn đề chắc chắn nằm ở thiết kế của thiết bị.",
+          "“Tôi ngồi đây được chứ?” “Chắc chắn rồi.” (= Vâng, dĩ nhiên.)",
+          "Không có thêm thực phẩm và vật tư y tế, những người này chắc chắn sẽ không sống nổi."
+        ]
+      },
+      {
+        "vi": "dùng để diễn tả sự ngạc nhiên rằng điều gì đó đã xảy ra hoặc sắp xảy ra",
+        "examples": [
+          "Chắc hẳn bạn không mong tôi tin điều đó chứ?",
+          "Chắc hẳn bạn không định ra ngoài vào một đêm như thế này chứ?"
+        ]
+      },
+      {
+        "vi": "chắc chắn; không chút nghi ngờ",
+        "examples": [
+          "Cô ấy đang dần dần nhưng chắc chắn hồi phục sức khỏe."
+        ]
+      },
+      {
+        "vi": "Surely được dùng để diễn tả sự ngạc nhiên, nghi ngờ hoặc bất đồng",
+        "examples": [
+          "Chắc hẳn bạn đang đùa!",
+          "Lẽ ra họ có thể làm tốt hơn thế chứ (= Tôi tin họ đã có thể làm tốt hơn)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-surface",
+    "senses": [
+      {
+        "vi": "phần bên ngoài hoặc phía trên cùng hoặc lớp của một vật",
+        "examples": [
+          "Rừng mưa nhiệt đới từng bao phủ mười phần trăm bề mặt Trái Đất.",
+          "Khối đá cẩm thạch có bề mặt nhẵn bóng.",
+          "trên bề mặt — Neil Armstrong là người đầu tiên đặt chân lên bề mặt Mặt Trăng."
+        ]
+      },
+      {
+        "vi": "lớp trên cùng của mặt sân hoặc đường đua dùng để thi đấu thể thao",
+        "examples": [
+          "Trận đấu sẽ được thi đấu trên mặt sân nhân tạo/mọi thời tiết."
+        ]
+      },
+      {
+        "vi": "mặt trên cùng, phẳng của bàn, tủ, v.v.",
+        "examples": [
+          "một bề mặt làm việc",
+          "trên bề mặt — Đừng đặt bất cứ thứ gì ẩm ướt trên bề mặt đã đánh bóng, nếu không nó sẽ để lại vết."
+        ]
+      },
+      {
+        "vi": "bề mặt của một tình huống hoặc một người là những gì họ thể hiện ra, hoặc những đặc điểm không bị che giấu hoặc khó nhìn thấy",
+        "examples": [
+          "bề ngoài — Về bề ngoài, đây có vẻ là một vấn đề khó, nhưng thực ra có một giải pháp đơn giản cho nó.",
+          "ẩn dưới bề mặt — Ẩn dưới bề mặt cuộc sống Tây Ấn hiện đại là những ký ức về chế độ nô lệ.",
+          "trào lên bề mặt — Đột nhiên, mọi cảm xúc của cô ấy trào lên."
+        ]
+      },
+      {
+        "vi": "nổi lên mặt nước",
+        "examples": [
+          "Chiếc tàu ngầm nổi lên mặt nước cách bờ biển vài dặm."
+        ]
+      },
+      {
+        "vi": "phủ một bề mặt cứng lên đường hoặc khu vực khác",
+        "examples": []
+      },
+      {
+        "vi": "nếu một cảm xúc hoặc thông tin nổi lên, nó trở nên được biết đến",
+        "examples": [
+          "Những nghi ngờ đang bắt đầu xuất hiện về việc liệu quyết định đúng đắn đã được đưa ra hay chưa.",
+          "Một tin đồn đã xuất hiện rằng công ty sắp phá sản."
+        ]
+      },
+      {
+        "vi": "dậy khỏi giường",
+        "examples": [
+          "Anh ấy không bao giờ dậy cho đến ít nhất 11 giờ trưa Chủ nhật."
+        ]
+      },
+      {
+        "vi": "hoạt động trên mặt đất hoặc mặt biển, thay vì dưới lòng đất, lòng biển hoặc bằng đường hàng không",
+        "examples": []
+      },
+      {
+        "vi": "biểu hiện theo một cách nhất định nhưng không phải lúc nào cũng cho thấy sự thật",
+        "examples": [
+          "vẻ bề ngoài tự tin điềm tĩnh của anh ấy"
+        ]
+      },
+      {
+        "vi": "một hình dạng hoặc khu vực phẳng, bằng",
+        "examples": []
+      },
+      {
+        "vi": "bề mặt cũng có thể là những gì rõ ràng về một người hoặc một tình huống, khác với những sự thật ẩn giấu hoặc khó thấy hơn",
+        "examples": [
+          "Nhưng nỗi sợ ẩn giấu ngay dưới bề mặt nhanh chóng lộ ra trong các cuộc trò chuyện với dân làng.",
+          "Điều đó có vẻ vô lý trên bề mặt, nhưng trong vài năm nữa nó sẽ có vẻ như là sự sáng suốt."
+        ]
+      },
+      {
+        "vi": "xuất hiện trên bề mặt của một vật gì đó",
+        "examples": [
+          "Lũ vịt lặn xuống đáy hồ rồi ngoi lên mặt nước một hoặc hai phút sau đó cách vài thước."
+        ]
+      },
+      {
+        "vi": "nếu một cảm xúc hoặc thông tin nổi lên, nó trở nên được biết đến",
+        "examples": [
+          "Câu chuyện này lần đầu xuất hiện khoảng một tuần trước."
+        ]
+      },
+      {
+        "vi": "dùng mặt đất hoặc mặt biển",
+        "examples": [
+          "Khi hạ cánh ở sân bay, hãy tìm biển chỉ dẫn đến các phương tiện mặt đất để bắt xe buýt vào thành phố.",
+          "Nếu bạn gửi nó ra nước ngoài bằng đường bưu điện đường biển, nó sẽ mất rất lâu."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-survive",
+    "senses": [
+      {
+        "vi": "tiếp tục sống hoặc tồn tại, đặc biệt sau khi suýt chết hoặc bị hủy diệt hoặc sau khi gặp tình huống khó khăn hoặc đe dọa",
+        "examples": [
+          "Đứa bé sinh ra với một chứng bệnh về tim và chỉ sống được vài giờ.",
+          "Những loài cây này không thể sống trong điều kiện rất lạnh.",
+          "Không vở kịch nào của Shakespeare còn tồn tại ở dạng bản thảo gốc."
+        ]
+      },
+      {
+        "vi": "tiếp tục sống sau khi ai đó, đặc biệt là một thành viên trong gia đình bạn, đã qua đời",
+        "examples": [
+          "Ông ra đi để lại vợ và bốn người con."
+        ]
+      },
+      {
+        "vi": "tiếp tục sống hoặc tồn tại, đặc biệt sau một sự kiện nguy hiểm",
+        "examples": [
+          "Đứa bé sinh ra với một trái tim khiếm khuyết và chỉ sống được vài giờ.",
+          "Tòa nhà sống sót sau trận động đất với ít hư hại."
+        ]
+      },
+      {
+        "vi": "nếu ai đó ra đi để lại những người thân, những người đó vẫn còn sống khi người đó chết",
+        "examples": [
+          "Ông ra đi để lại vợ và hai người con."
+        ]
+      },
+      {
+        "vi": "tiếp tục tồn tại, không thất bại hoặc bị hủy diệt",
+        "examples": [
+          "Gia đình đang chật vật để sống với thu nhập bị cắt giảm nhiều.",
+          "Một khoản tiền lớn sẽ phải được bơm vào công ty nếu nó muốn tồn tại.",
+          "Vị giám đốc đã thành công vượt qua thách thức đối với quyền lực của mình."
+        ]
+      },
+      {
+        "vi": "sống lâu hơn người khác",
+        "examples": [
+          "Nếu người vợ sống lâu hơn chồng, bà sẽ được hưởng một phần lương hưu của ông.",
+          "Cuốn sách nhỏ cung cấp chi tiết về cách nhận trợ cấp cho người bạn đời còn sống."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-switch",
+    "senses": [
+      {
+        "vi": "một thiết bị nhỏ, thường dùng ngón tay gạt lên xuống, dùng để điều khiển bật tắt dòng điện",
+        "examples": [
+          "một công tắc đèn",
+          "Bạn có thể bật công tắc được không?"
+        ]
+      },
+      {
+        "vi": "một vị trí trên đường ray nơi các thanh ray có thể được di chuyển để cho phép tàu chuyển từ đường này sang đường khác",
+        "examples": [
+          "Chiếc tàu kêu rầm rầm khi chạy qua các ghi đường ray."
+        ]
+      },
+      {
+        "vi": "một sự thay đổi đột ngột hoặc hoàn toàn, đặc biệt là từ người hoặc vật này sang người hoặc vật khác",
+        "examples": [
+          "Khi nào nhà văn chuyển từ hư cấu sang phi hư cấu?",
+          "Việc chuyển sang phần mềm kế toán mới đã cải thiện rất nhiều khâu sổ sách của tổ chức."
+        ]
+      },
+      {
+        "vi": "dùng công tắc để chuyển thiết bị từ trạng thái hoặc kiểu hoạt động này sang kiểu khác",
+        "examples": [
+          "tắt/bật ti-vi bằng công tắc"
+        ]
+      },
+      {
+        "vi": "thay đổi đột ngột hoặc hoàn toàn, đặc biệt từ thứ này sang thứ khác, hoặc trao đổi bằng cách thay thế người hoặc vật này bằng người hoặc vật khác",
+        "examples": [
+          "Cô ấy bắt đầu học tiếng Anh, nhưng chuyển sang học Lịch sử vào năm thứ hai.",
+          "Năm 1971, nước Anh chuyển hẳn sang hệ tiền tệ thập phân.",
+          "Sau vụ cướp ngân hàng, băng cướp đã đổi xe."
+        ]
+      },
+      {
+        "vi": "một thiết bị điều khiển dòng điện và bật tắt nó",
+        "examples": [
+          "Bật một công tắc là cà phê tự làm xong."
+        ]
+      },
+      {
+        "vi": "một cây gậy mảnh dẻ được dùng đặc biệt để đánh động vật",
+        "examples": []
+      },
+      {
+        "vi": "một sự thay đổi đột ngột hoặc hoàn toàn từ thứ này sang thứ khác, hoặc sự trao đổi người hoặc vật này lấy người hoặc vật khác",
+        "examples": [
+          "Đội đã chuyển sang đội hình nhỏ hơn, nhanh hơn."
+        ]
+      },
+      {
+        "vi": "thay đổi đột ngột hoặc hoàn toàn từ thứ này sang thứ khác, hoặc trao đổi người hoặc vật này lấy người hoặc vật khác",
+        "examples": [
+          "Jeff quyết định chuyển ngành từ kỹ thuật sang y học.",
+          "Tôi từng dùng băng cát-xét, nhưng tôi đã chuyển sang đĩa CD."
+        ]
+      },
+      {
+        "vi": "một sự thay đổi hoàn toàn từ thứ này sang thứ khác",
+        "examples": [
+          "một sự chuyển đổi từ/sang điều gì — Việc chuyển sang thuế suất đồng nhất có thể thúc đẩy chi tiêu.",
+          "Các ngân hàng đang khuyến khích khách hàng chuyển từ sao kê giấy sang sao kê điện tử."
+        ]
+      },
+      {
+        "vi": "một thiết bị trong mạng lưới tiếp nhận dữ liệu điện tử và chuyển nó đến đúng nơi",
+        "examples": []
+      },
+      {
+        "vi": "một bộ phận nhỏ mà bạn gạt hoặc nhấn để bật đèn, khởi động máy, v.v.",
+        "examples": [
+          "nhấn/bật công tắc"
+        ]
+      },
+      {
+        "vi": "chuyển từ hệ thống này sang hệ thống khác, hoặc làm cho điều gì đó chuyển như vậy",
+        "examples": [
+          "chuyển sang điều gì — Người dùng internet nên cân nhắc chuyển sang ngân hàng trực tuyến.",
+          "chuyển từ điều gì sang điều gì — Tổ chức từ thiện đã chuyển từ quảng cáo truyền hình sang gửi thư trực tiếp.",
+          "đổi nhà cung cấp — Bạn có thể tiết kiệm tiền bằng cách đổi nhà cung cấp năng lượng."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-symptom",
+    "senses": [
+      {
+        "vi": "bất kỳ cảm giác bệnh tật hoặc thay đổi thể chất hay tinh thần nào do một căn bệnh cụ thể gây ra",
+        "examples": [
+          "Anh ấy than phiền tất cả các triệu chứng cúm thông thường - sốt cao, nhức đầu, v.v.",
+          "Anh ấy đã dương tính với HIV sáu năm, nhưng gần đây anh ấy mới bắt đầu xuất hiện các triệu chứng của AIDS."
+        ]
+      },
+      {
+        "vi": "bất kỳ vấn đề đơn lẻ nào do một vấn đề nghiêm trọng và tổng quát hơn gây ra và cho thấy vấn đề đó",
+        "examples": [
+          "Bà ấy cho rằng các vụ bạo lực bùng phát gần đây là một triệu chứng của sự bất mãn đang ảnh hưởng đến xã hội chúng ta hiện nay."
+        ]
+      },
+      {
+        "vi": "bất kỳ cảm giác bệnh tật hoặc thay đổi thể chất hay tinh thần nào do một căn bệnh gây ra",
+        "examples": [
+          "Đau nhức cơ và sốt là các triệu chứng của bệnh cúm."
+        ]
+      },
+      {
+        "vi": "một triệu chứng cũng có thể là một tình huống hoặc vấn đề có vẻ đại diện cho một vấn đề nghiêm trọng và tổng quát hơn",
+        "examples": [
+          "Cuộc tranh luận không hồi kết này là triệu chứng của sự thiếu tự tin của chúng ta."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-tail",
+    "senses": [
+      {
+        "vi": "một phần cơ thể động vật nhô ra từ gốc lưng, hoặc thứ gì đó có hình dạng hoặc vị trí tương tự",
+        "examples": [
+          "vẫy đuôi — Con chó vẫy đuôi một cách phấn khích."
+        ]
+      },
+      {
+        "vi": "người đi theo người khác để khám phá nơi người đó đến, việc người đó làm, v.v.",
+        "examples": []
+      },
+      {
+        "vi": "mặt của đồng xu không có hình đầu người",
+        "examples": [
+          "Sấp chúng ta chuyển đến Pháp, ngửa đến Canada."
+        ]
+      },
+      {
+        "vi": "một chiếc áo đuôi tôm",
+        "examples": [
+          "Hầu hết đàn ông mặc áo đuôi tôm đến sự kiện."
+        ]
+      },
+      {
+        "vi": "phần mông của ai đó",
+        "examples": [
+          "Anh chỉ cần nhấc đít lên và bắt đầu tìm việc thôi."
+        ]
+      },
+      {
+        "vi": "một cụm từ được đặt ở cuối câu và đề cập đến một điều gì đó đã được nhắc đến trong câu",
+        "examples": []
+      },
+      {
+        "vi": "trong môn cricket, các vận động viên đánh bóng được đánh cuối cùng của một đội, thường là những người kém kỹ năng hơn",
+        "examples": [
+          "Các tuyển trạch viên đã chọn thêm một vận động viên ném bóng cho trận này nên giai đoạn cuối trận sẽ kéo dài.",
+          "Người ném bóng xoáy đã loại hết các vận động viên đánh bóng cuối, kết thúc với năm wicket trong lượt."
+        ]
+      },
+      {
+        "vi": "đi theo và theo dõi ai đó rất sát sao, đặc biệt để lấy thông tin một cách bí mật",
+        "examples": [
+          "Chiếc xe đó đã bám theo tôi suốt mười phút vừa qua."
+        ]
+      },
+      {
+        "vi": "một phần cơ thể của động vật gắn với gốc lưng, hoặc thứ gì đó có hình dạng hoặc vị trí tương tự",
+        "examples": [
+          "Con chó chào đón chúng tôi, vẫy đuôi.",
+          "Cái đuôi của sao chổi sáng rực trên bầu trời đêm."
+        ]
+      },
+      {
+        "vi": "người bí mật đi theo và quan sát người khác",
+        "examples": [
+          "Cảnh sát cử người bám theo nghi phạm khi hắn rời sân bay."
+        ]
+      },
+      {
+        "vi": "bí mật đi theo và quan sát ai đó",
+        "examples": [
+          "Các điệp viên FBI đã bám theo ông ta suốt một tháng."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-talent",
+    "senses": [
+      {
+        "vi": "một kỹ năng hoặc khả năng bẩm sinh làm tốt điều gì đó, đặc biệt là không cần được dạy",
+        "examples": [
+          "năng khiếu về — Năng khiếu âm nhạc của cô ấy bộc lộ từ khi còn nhỏ.",
+          "tài năng nghệ thuật — Tài năng nghệ thuật của anh ấy bị lãng phí trong công việc nhàm chán."
+        ]
+      },
+      {
+        "vi": "một người có kỹ năng hoặc khả năng bẩm sinh làm tốt điều gì đó",
+        "examples": [
+          "Cô ấy là một tài năng thực thụ, một nhà văn giỏi với khả năng chơi chữ và sở trường miêu tả.",
+          "Họ tin cầu thủ trẻ này là một tài năng hiếm có, người sẽ gặt hái thành công lớn."
+        ]
+      },
+      {
+        "vi": "những người được tuyển dụng có kỹ năng và năng lực, làm tốt công việc của họ",
+        "examples": [
+          "Đối với các vị trí then chốt, bạn sẽ muốn tuyển dụng những nhân tài tốt nhất có thể.",
+          "Mục tiêu của chúng tôi là tìm và giữ chân những nhân tài hàng đầu.",
+          "Hầu hết các công ty thừa nhận rằng có quá ít nỗ lực dành cho việc quản lý nhân tài."
+        ]
+      },
+      {
+        "vi": "những người hấp dẫn về giới tính",
+        "examples": [
+          "Tối qua có rất nhiều người đẹp ở bữa tiệc."
+        ]
+      },
+      {
+        "vi": "một đơn vị trọng lượng cổ xưa",
+        "examples": [
+          "Bà được cho là đã tặng Solomon 120 talent vàng.",
+          "Đơn vị talent của Lưỡng Hà nặng 30,8 kilôgam."
+        ]
+      },
+      {
+        "vi": "một khả năng bẩm sinh đặc biệt để làm tốt điều gì đó, hoặc những người có khả năng này",
+        "examples": [
+          "Tài năng của anh ấy đang bị lãng phí trong công việc đó.",
+          "Các nhà tuyển trạch bóng chày đang tìm kiếm tài năng mới."
+        ]
+      },
+      {
+        "vi": "một kỹ năng hoặc khả năng bẩm sinh",
+        "examples": [
+          "Ứng viên thành công sẽ có cả tài năng lẫn động lực.",
+          "Công ty được hưởng lợi từ chuyên môn và tài năng bán hàng của cô ấy.",
+          "tài năng về điều gì — Ông ấy có tài kinh doanh tuyệt vời."
+        ]
+      },
+      {
+        "vi": "một người hoặc những người có kỹ năng hoặc khả năng bẩm sinh",
+        "examples": [
+          "Công ty đã cho thấy họ có thể thu hút và giữ chân nhân tài hàng đầu.",
+          "Các ngành công nghiệp khác đang thiếu nhân tài có thể dễ dàng thuê ngoài công việc ở nước ngoài.",
+          "Ông ấy được coi là một trong những tài năng vĩ đại nhất trong giới lập trình."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-talented",
+    "senses": [
+      {
+        "vi": "có tài năng; có năng lực hoặc khéo léo",
+        "examples": [
+          "một tay gôn/nghệ sĩ dương cầm tài năng"
+        ]
+      },
+      {
+        "vi": "có khả năng hoặc kỹ năng bẩm sinh",
+        "examples": [
+          "nhân viên/người/đội ngũ tài năng — Việc phát triển những nhân viên tài năng là yếu tố quan trọng để đảm bảo hiệu quả của tổ chức.",
+          "Peter là một luật sư tài năng đặc biệt.",
+          "Một trong những điều tôi thích khi làm việc ở đây là ai cũng rất tài năng."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-tape",
+    "senses": [
+      {
+        "vi": "nhựa mỏng ở dạng dải dài hẹp có phủ từ tính cho phép ghi và phát lại âm thanh hoặc hình ảnh, đặc biệt là băng ghi âm",
+        "examples": [
+          "băng từ",
+          "trên băng — Tôi có cuốn phim đó trên băng (= đã thu) nếu bạn muốn mượn.",
+          "băng trắng — Nếu bạn đưa tôi một cuộn băng trắng, tôi sẽ thu nó cho bạn."
+        ]
+      },
+      {
+        "vi": "một dải vật liệu dài hẹp, đôi khi có dính một mặt",
+        "examples": [
+          "Tôi cần ít băng dính và kéo để gói quà.",
+          "băng dính (khẩu ngữ Anh)"
+        ]
+      },
+      {
+        "vi": "một dải băng căng ngang vạch đích của đường đua, người chiến thắng sẽ phá băng khi về đích",
+        "examples": [
+          "Cô ấy giơ nắm đấm lên trời phấn khích khi phá băng đích."
+        ]
+      },
+      {
+        "vi": "thu âm thứ gì đó vào băng",
+        "examples": []
+      },
+      {
+        "vi": "dùng các dải vật liệu dính, đặc biệt để gắn hai vật lại với nhau hoặc buộc một bưu kiện",
+        "examples": [
+          "Cô ấy dán một tờ ghi chú lên cửa."
+        ]
+      },
+      {
+        "vi": "một dải dài hẹp bằng nhựa, vải hoặc giấy có dính một mặt, dùng để gắn các vật lại với nhau",
+        "examples": [
+          "băng keo che phủ/băng keo dán ống",
+          "băng keo đóng gói/băng keo điện",
+          "nhãn hiệu băng dính Scotch"
+        ]
+      },
+      {
+        "vi": "một dải dài hẹp bằng nhựa hoặc kim loại mỏng dùng để thu và phát âm thanh hoặc hình ảnh; một cuộn băng cát-xét hoặc băng video",
+        "examples": [
+          "Bạn có thu băng buổi biểu diễn của Tyler không?",
+          "Cuốn phim đó có bản băng rồi chưa?"
+        ]
+      },
+      {
+        "vi": "một dải dài hẹp bằng vải, giấy hoặc kim loại mỏng",
+        "examples": [
+          "một thước dây"
+        ]
+      },
+      {
+        "vi": "dùng một dải vật liệu mảnh để gắn hoặc nối các vật lại với nhau",
+        "examples": [
+          "Tôi dán một tờ ghi chú lên cửa cô ấy.",
+          "Anh ấy dán các trang giấy lại với nhau."
+        ]
+      },
+      {
+        "vi": "thu âm thanh và hình ảnh trên một dải dài hẹp bằng nhựa hoặc kim loại mỏng",
+        "examples": [
+          "Bài hát này được thu trực tiếp trong buổi hòa nhạc."
+        ]
+      },
+      {
+        "vi": "một dải dài rất hẹp bằng nhựa có phủ từ tính dùng để lưu trữ thông tin, hình ảnh hoặc âm thanh",
+        "examples": [
+          "Bằng chứng từ các cuộn băng cho thấy giám đốc bán hàng có liên quan đến các cuộc đàm phán tham nhũng.",
+          "trong băng ghi âm — Họ thừa nhận trong băng ghi âm rằng họ đang làm việc cho một tờ báo lá cải.",
+          "băng từ"
+        ]
+      },
+      {
+        "vi": "một dải dài rất hẹp bằng vật liệu có dính một mặt, dùng để gắn các vật lại với nhau",
+        "examples": [
+          "Gắn tấm thảm vào bảng đỡ bằng băng dính."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-tax",
+    "senses": [
+      {
+        "vi": "(một khoản) tiền nộp cho chính phủ dựa trên thu nhập của bạn hoặc chi phí của hàng hóa, dịch vụ đã mua",
+        "examples": [
+          "thuế đối với — Họ đang tăng thuế đối với thuốc lá.",
+          "cắt giảm thuế — Cắt giảm thuế luôn được ưa chuộng.",
+          "sau thuế — Bạn kiếm được bao nhiêu sau thuế?"
+        ]
+      },
+      {
+        "vi": "một mức giá cao hơn mà bạn phải trả cho thứ gì đó vì bạn thuộc một nhóm cụ thể",
+        "examples": [
+          "Mua nước bên trong công viên giải trí như bị đánh thuế du khách - giá gấp bốn lần cửa hàng đối diện đường.",
+          "Cặp đôi đồng tính nữ đã khởi kiện vụ phân biệt đối xử về “thuế đồng tính” mang tính bước ngoặt chống lại NHS sau khi họ phải đối mặt với chi phí thụ tinh nhân tạo cao hơn."
+        ]
+      },
+      {
+        "vi": "bắt ai đó phải nộp thuế",
+        "examples": [
+          "Vợ chồng có thể bị đánh thuế chung/riêng."
+        ]
+      },
+      {
+        "vi": "đòi hỏi ai đó phải nỗ lực nhiều, về thể chất hoặc tinh thần",
+        "examples": [
+          "Ông ấy chỉ cần đọc một báo cáo ngắn - không nên tạo gánh nặng quá lớn cho ông."
+        ]
+      },
+      {
+        "vi": "(một khoản) tiền nộp cho chính phủ, thường là một tỷ lệ phần trăm trong thu nhập cá nhân hoặc chi phí của hàng hóa, dịch vụ đã mua",
+        "examples": [
+          "thuế thu nhập/bán hàng/an sinh xã hội",
+          "thuế tài sản/xăng dầu",
+          "Thượng nghị sĩ đề xuất tăng/cắt giảm thuế."
+        ]
+      },
+      {
+        "vi": "hoàn thuế (tax refund) là số tiền chính phủ trả lại cho bạn vì bạn đã nộp nhiều hơn mức cần thiết trong một năm cụ thể",
+        "examples": []
+      },
+      {
+        "vi": "gây khó khăn cho ai đó hoặc sử dụng quá nhiều thứ gì đó của họ",
+        "examples": [
+          "Anh ta chỉ cần rửa vài cái đĩa - điều đó không tạo gánh nặng quá lớn cho anh ta.",
+          "Việc chăm sóc y tế suốt ngày đêm đã làm cạn kiệt nguồn lực của bà ấy."
+        ]
+      },
+      {
+        "vi": "yêu cầu một người hoặc tổ chức nộp thuế",
+        "examples": [
+          "Ông ấy khẳng định rằng các tập đoàn chưa bị đánh thuế đủ."
+        ]
+      },
+      {
+        "vi": "một khoản tiền nộp cho chính phủ dựa trên thu nhập của một người, lợi nhuận của một công ty, giá trị của hàng hóa, dịch vụ, v.v., hoặc toàn bộ số tiền này",
+        "examples": [
+          "Các công ty kinh doanh ở nước ngoài phải nộp thuế với mức 5%.",
+          "tránh/lách/thoát thuế — Các công ty lớn có tiền trả cho luật sư để được tư vấn cách tránh thuế.",
+          "thuế đối với điều gì — Luật quy định các doanh nghiệp nước ngoài phải nộp thuế đối với hoạt động kinh doanh tại Mỹ."
+        ]
+      },
+      {
+        "vi": "bắt người dân hoặc doanh nghiệp nộp một khoản tiền cho chính phủ từ thu nhập của họ, hoặc khi họ mua hàng hóa, dịch vụ",
+        "examples": [
+          "Chính quyền bang không đánh thuế thực phẩm hoặc quần áo.",
+          "đánh thuế thứ gì với tư cách gì — Lợi nhuận từ các khoản đầu tư này bị đánh thuế như thu nhập thông thường.",
+          "đánh thuế thứ gì ở mức — Thu nhập trên ngưỡng hiện tại bị đánh thuế 50%."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-technical",
+    "senses": [
+      {
+        "vi": "liên quan đến kiến thức, máy móc hoặc phương pháp dùng trong khoa học và công nghiệp",
+        "examples": [
+          "một vài vấn đề kỹ thuật"
+        ]
+      },
+      {
+        "vi": "liên quan đến kiến thức và phương pháp của một môn học hoặc công việc cụ thể",
+        "examples": [
+          "Cá nhân tôi thấy một số phần của cuốn sách hơi chuyên ngành quá để theo dõi."
+        ]
+      },
+      {
+        "vi": "liên quan đến các kỹ năng và phương pháp thực tế dùng trong một hoạt động cụ thể",
+        "examples": [
+          "Trong màn trình diễn vai Nữ Hoàng Tuyết, cô ấy thể hiện kỹ thuật xuất sắc."
+        ]
+      },
+      {
+        "vi": "liên quan hoặc đòi hỏi kỹ năng hoặc kiến thức chuyên môn, đặc biệt trong khoa học hoặc kỹ thuật",
+        "examples": [
+          "Công ty máy tính gặp phải một số vấn đề kỹ thuật vào phút chót với các ổ đĩa mới."
+        ]
+      },
+      {
+        "vi": "liên quan đến khoa học hoặc công nghiệp",
+        "examples": [
+          "Họ có cả những doanh nhân giỏi nhất lẫn những người kỹ thuật giỏi nhất.",
+          "một công ty kỹ thuật/khu vực kỹ thuật",
+          "Chỉ 3% lực lượng lao động đã trải qua giáo dục kỹ thuật."
+        ]
+      },
+      {
+        "vi": "liên quan đến kiến thức dùng trong một môn học hoặc loại công việc cụ thể",
+        "examples": [
+          "Các chương trình đại học về Kinh tế và Kế toán nhấn mạnh chuyên môn kỹ thuật."
+        ]
+      },
+      {
+        "vi": "một chủ đề, từ ngữ mang tính kỹ thuật là loại khó hiểu nếu không có kiến thức chuyên môn về lĩnh vực đó",
+        "examples": [
+          "Ngôn ngữ này quá chuyên ngành để hầu hết mọi người hiểu.",
+          "Nếu có thể, hãy cố tránh dùng quá nhiều thuật ngữ chuyên ngành."
+        ]
+      },
+      {
+        "vi": "liên quan đến máy móc, hệ thống, v.v. hoặc đến cách vận hành thực tế của một thứ gì đó",
+        "examples": [
+          "sự cố/lỗi/trục trặc kỹ thuật",
+          "Anh ấy là trưởng bộ phận hỗ trợ kỹ thuật của chúng tôi.",
+          "Vui lòng tham khảo sổ tay kỹ thuật."
+        ]
+      },
+      {
+        "vi": "dựa trên cách hiểu rất chính xác và chi tiết về một đạo luật hoặc quy định",
+        "examples": [
+          "Vấn đề này do cách diễn giải quá kỹ thuật đối với các quy định gây ra.",
+          "Định nghĩa kỹ thuật về tập đoàn đa quốc gia không truyền tải được quy mô và sự đa dạng của kinh doanh toàn cầu."
+        ]
+      },
+      {
+        "vi": "các chỉ báo liên quan đến cách thị trường thường vận động, thay vì lợi nhuận thực tế của các công ty được giao dịch cổ phiếu hoặc nền kinh tế thực",
+        "examples": [
+          "Các chỉ báo kỹ thuật cho thấy chúng ta nên bán.",
+          "Các chỉ báo kỹ thuật rất lạc quan."
+        ]
+      },
+      {
+        "vi": "xem mục từ tech",
+        "examples": []
+      }
+    ]
+  },
+  {
+    "id": "oxford-technique",
+    "senses": [
+      {
+        "vi": "một cách thực hiện một hoạt động đòi hỏi kỹ năng",
+        "examples": [
+          "Chúng tôi đã phát triển một kỹ thuật mới để phát hiện lỗi trong quy trình sản xuất.",
+          "Cô ấy là một vũ công sáng tạo tuyệt vời nhưng không có kỹ thuật của một nghệ sĩ biểu diễn thực sự xuất sắc."
+        ]
+      },
+      {
+        "vi": "một cách trình diễn một hoạt động đòi hỏi kỹ năng, hoặc kỹ năng cần có để làm điều đó",
+        "examples": [
+          "Các kỹ thuật phẫu thuật mới liên tục được phát triển.",
+          "Kỹ thuật của nghệ sĩ vĩ cầm hoàn hảo không chê vào đâu được."
+        ]
+      },
+      {
+        "vi": "kỹ thuật cũng là một cách làm bất cứ điều gì đòi hỏi sự lên kế hoạch",
+        "examples": [
+          "Cô ấy nghĩ ra vô số chiêu trò để chọc tức cha mình."
+        ]
+      },
+      {
+        "vi": "một cách làm điều gì đó đòi hỏi kỹ năng hoặc suy nghĩ",
+        "examples": [
+          "kỹ thuật để (làm) điều gì — Bạn cần phát triển các kỹ thuật xử lý những nhân viên có vấn đề về hiệu suất.",
+          "các kỹ thuật quản lý"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-tend",
+    "senses": [
+      {
+        "vi": "có xu hướng cư xử theo một cách nhất định hoặc có một đặc điểm nhất định",
+        "examples": [
+          "Khu vực này của đất nước thường có mùa đông lạnh và mùa hè ấm, khô."
+        ]
+      },
+      {
+        "vi": "chăm sóc thứ gì đó hoặc ai đó",
+        "examples": [
+          "Anh ấy chăm sóc cây hướng dương của mình cẩn thận.",
+          "Y tá nhẹ nhàng chăm sóc các vết cắt và vết bầm của bệnh nhân."
+        ]
+      },
+      {
+        "vi": "pha chế và phục vụ đồ uống trong quán bar hoặc tại bữa tiệc",
+        "examples": [
+          "Cô ấy pha chế trong một quán bar tại khách sạn ở New York.",
+          "Chúng tôi cần hai người giúp việc - một người dọn dẹp trong và sau bữa tiệc và một người pha chế."
+        ]
+      },
+      {
+        "vi": "(trong một số môn thể thao) là cầu thủ đứng trong khung thành đội mình để cản phá bàn thắng của đội khác",
+        "examples": [
+          "Ông đạp xe, đi bộ đường dài, và duy trì niềm đam mê bóng đá - ông từng trấn giữ khung thành - đến tận tuổi già.",
+          "Trong nhiều năm, ông trấn giữ khung thành cho đội Boston Bruins."
+        ]
+      },
+      {
+        "vi": "có xu hướng xảy ra hoặc có một đặc điểm hay tác động nhất định",
+        "examples": [
+          "Chúng tôi thường ăn ở nhà.",
+          "Con cái có xu hướng giống cha mẹ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxford-tent",
+    "senses": [
+      {
+        "vi": "một mái che làm bằng vải bạt hoặc vật liệu tương tự được chống bằng cọc và dây, có thể gấp lại và mang theo",
+        "examples": []
+      },
+      {
+        "vi": "làm cho thứ gì đó tạo thành hình dạng nhô cao ở giữa, giống như hình cái lều",
+        "examples": [
+          "Đậy chảo bằng giấy nhôm mà bạn đã làm phồng ở giữa để hơi nước thoát ra.",
+          "Anh ấy chụm các ngón tay thành hình chóp và tựa cằm lên đó."
+        ]
+      },
+      {
+        "vi": "che phủ thứ gì đó bằng lều hoặc cấu trúc tương tự",
+        "examples": [
+          "Các đội thợ đang gấp rút giăng lều che thảm đỏ.",
+          "Ngôi nhà đã được phủ lều và phun thuốc diệt côn trùng.",
+          "Sau buổi hòa nhạc, các vị khách vào khu vườn đã được giăng lều kín cho bữa ăn tối."
+        ]
+      },
+      {
+        "vi": "một mái che di động, thường làm bằng vải chắc được chống bởi các cọc và giữ vị trí bằng dây cố định xuống đất",
+        "examples": [
+          "Chúng tôi dựng lều gần con suối."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "__PENDING__",
+    "senses": []
+  }
+]

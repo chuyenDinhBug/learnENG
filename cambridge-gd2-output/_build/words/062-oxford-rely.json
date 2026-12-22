@@ -1,0 +1,52 @@
+{
+ "id": "oxford-rely",
+ "lemma": "rely",
+ "cefr": "B2",
+ "pos": "phrase",
+ "ipa": {
+  "uk": "/rɪˈlaɪ/",
+  "us": "/rɪˈlaɪ/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "phrase",
+   "senseEn": "to need a particular thing or the help and support of someone or something in order to continue, to work correctly, or to succeed:",
+   "ipa": {
+    "uk": "rɪˈlaɪ",
+    "us": "rɪˈlaɪ"
+   },
+   "examples": [
+    "[ + -ing verb ] The success of this project relies on everyone making an effort.",
+    "I rely on you for good advice.",
+    "[ + to infinitive ] I'm relying on the garage to fix the car by tomorrow."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "phrase",
+   "senseEn": "to trust someone or something or to expect him, her, or it to behave in a particular way:",
+   "ipa": {
+    "uk": "rɪˈlaɪ",
+    "us": "rɪˈlaɪ"
+   },
+   "examples": [
+    "British weather can never be relied on - it's always changing.",
+    "[ + -ing verb ] Don't rely on finding me here when you get back (= I might have gone)."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "to depend on or trust someone or something:",
+   "ipa": null,
+   "examples": [
+    "You can’t rely on good weather for the whole trip.",
+    "The system relies too heavily on one person."
+   ]
+  }
+ ]
+}

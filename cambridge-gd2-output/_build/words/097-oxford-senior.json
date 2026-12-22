@@ -1,0 +1,196 @@
+{
+ "id": "oxford-senior",
+ "lemma": "senior",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/ˈsiː.ni.ər/",
+  "us": "/ˈsiː.njɚ/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "high or higher in rank:",
+   "ipa": {
+    "uk": "ˈsiː.ni.ər",
+    "us": "ˈsiː.njɚ"
+   },
+   "examples": [
+    "senior management",
+    "a senior government minister",
+    "She's senior to me, so I have to do what she tells me."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "older and more experienced than the other members of a team:",
+   "ipa": {
+    "uk": "ˈsiː.ni.ər",
+    "us": "ˈsiː.njɚ"
+   },
+   "examples": [
+    "The Dragons head coach praised his senior players in the 23-16 win."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "older:",
+   "ipa": {
+    "uk": "ˈsiː.ni.ər",
+    "us": "ˈsiː.njɚ"
+   },
+   "examples": [
+    "The more senior students are given some extra responsibilities."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "used after a man's name to refer to the older of two people in the same family who have the same name:",
+   "ipa": {
+    "uk": "ˈsiː.ni.ər",
+    "us": "ˈsiː.njɚ"
+   },
+   "examples": [
+    "Hello, may I speak to Ken Griffey senior, please?"
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone who is high or higher in rank:",
+   "ipa": {
+    "uk": "ˈsiː.ni.ər",
+    "us": "ˈsiː.njɚ"
+   },
+   "examples": [
+    "It's important to impress your seniors if you want to be promoted."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "20, 30, etc. years older than someone:",
+   "ipa": {
+    "uk": "ˈsiː.ni.ər",
+    "us": "ˈsiː.njɚ"
+   },
+   "examples": [
+    "She married a man 20 years her senior."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an old person:",
+   "ipa": {
+    "uk": "ˈsiː.ni.ər",
+    "us": "ˈsiː.njɚ"
+   },
+   "examples": [
+    "Seniors are entitled to a reduction of around 10%."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a student in their final year of high school or university",
+   "ipa": {
+    "uk": "ˈsiː.ni.ər",
+    "us": "ˈsiː.njɚ"
+   },
+   "examples": []
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "more advanced, or higher in rank:",
+   "ipa": null,
+   "examples": [
+    "Senior officials denied that a problem exists."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "relating to the fourth and final year of college or high school:",
+   "ipa": null,
+   "examples": [
+    "Alanna’s in her senior year of high school."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a student in the fourth and final year of a program of study in a college, university, or high school (= a school for students 15 to 18 years old)",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person who is older than another person:",
+   "ipa": null,
+   "examples": [
+    "She married a man almost 40 years her senior (= almost 40 years older)."
+   ]
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "used to describe someone in a high rank, or in a higher rank in relation to others, in an organization:",
+   "ipa": null,
+   "examples": [
+    "a senior manager",
+    "senior government ministers",
+    "a senior partner"
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "used to describe loans, bonds, etc. that will be paid back before other loans, etc. if the person borrowing the money gets into financial difficulty:",
+   "ipa": null,
+   "examples": [
+    "There are $21.25 million senior bonds and $1.5 million subordinate bonds."
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "someone in a high rank, or in a higher rank in relation to others, in an organization:",
+   "ipa": null,
+   "examples": [
+    "You'll need to impress your seniors if you wish to be offered a permanent position."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "→  senior citizen :",
+   "ipa": null,
+   "examples": [
+    "Admission: $6 adults; $4 seniors, students and children."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "id": "oxford-prime",
+ "lemma": "prime",
+ "cefr": "B2",
+ "pos": "adjective",
+ "ipa": {
+  "uk": "/praɪm/",
+  "us": "/praɪm/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C2",
+   "pos": "adjective",
+   "senseEn": "main or most important:",
+   "ipa": {
+    "uk": "praɪm",
+    "us": "praɪm"
+   },
+   "examples": [
+    "prime example This is a prime example of 1930s architecture.",
+    "the prime suspect in a murder investigation",
+    "a prime source of evidence"
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "of the best quality:",
+   "ipa": {
+    "uk": "praɪm",
+    "us": "praɪm"
+   },
+   "examples": [
+    "prime beef",
+    "The hotel is in a prime location in the city centre."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "(of a number) not able to be divided by any other number except itself and the number 1:",
+   "ipa": {
+    "uk": "praɪm",
+    "us": "praɪm"
+   },
+   "examples": [
+    "A number is prime if it only has 2 divisors: 1 and itself."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the period in your life when you are most active or successful:",
+   "ipa": {
+    "uk": "praɪm",
+    "us": "praɪm"
+   },
+   "examples": [
+    "in your prime This is a dancer in her prime.",
+    "prime of life Middle age can be the prime of life if you have the right attitude.",
+    "past its prime I suspect this cheese is past its prime."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the symbol ( ' ) used, for example, to represent feet in measurements:",
+   "ipa": {
+    "uk": "praɪm",
+    "us": "praɪm"
+   },
+   "examples": [
+    "Prime is used to designate units in mathematics."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a number that cannot be divided by any other number except itself and the number 1 :",
+   "ipa": {
+    "uk": "praɪm",
+    "us": "praɪm"
+   },
+   "examples": [
+    "2, 3, and 7 are primes.",
+    "Primes are central in number theory."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to tell someone something that will prepare them for a particular situation:",
+   "ipa": {
+    "uk": "praɪm",
+    "us": "praɪm"
+   },
+   "examples": [
+    "I'd been primed so I knew not to mention her son."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to cover the surface of wood with a special paint before the main paint is put on",
+   "ipa": {
+    "uk": "praɪm",
+    "us": "praɪm"
+   },
+   "examples": []
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to make a bomb or gun ready to explode or fire",
+   "ipa": {
+    "uk": "praɪm",
+    "us": "praɪm"
+   },
+   "examples": []
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "most important, or of the best quality:",
+   "ipa": null,
+   "examples": [
+    "You’re a prime candidate to be spending money on foolish things.",
+    "This is a prime example of native Utah architecture.",
+    "The hospital is located on prime Upper East Side property."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to prepare someone or something for the next stage in a process:",
+   "ipa": null,
+   "examples": [
+    "Their teachers are getting those kids primed for the tests."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "To prime a surface is to cover it with a special paint before the main paint is put on.",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 13,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "a rating (= measurement of how good something is) given to a loan to show how much of a risk there is that the loan will not be paid back. A Prime-1 rating means that the risk is very low. A Prime-2 or Prime-3 rating means that the risk is higher:",
+   "ipa": null,
+   "examples": [
+    "Issuers rated Prime-1 have a superior ability for repayment of senior short-term debt obligations."
+   ]
+  },
+  {
+   "id": 14,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "the period in your life or your job when you are most active or successful:",
+   "ipa": null,
+   "examples": [
+    "in his/her/their prime He retired while he was still in his prime.",
+    "past my/your prime I plan to work way past my prime."
+   ]
+  },
+  {
+   "id": 15,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "the lowest rate of interest that banks charge their best customers for loans over a short period and that is used for calculating the interest rates on other types of loan:",
+   "ipa": null,
+   "examples": [
+    "above/below prime The loan was issued at a variable interest rate of 1.5% above prime."
+   ]
+  },
+  {
+   "id": 16,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "to prepare someone or something for a particular situation:",
+   "ipa": null,
+   "examples": [
+    "I was well primed for the meeting and gave a very successful presentation.",
+    "The company is primed to move ahead with its public offering."
+   ]
+  },
+  {
+   "id": 17,
+   "cefr": "B2",
+   "pos": "adjective",
+   "senseEn": "to provide money, encouragement, ideas, etc. to help something get started:",
+   "ipa": null,
+   "examples": [
+    "Venture capital needs to be raised to prime the pump of startups, which are long on ideas but short on cash."
+   ]
+  }
+ ]
+}

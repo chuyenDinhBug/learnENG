@@ -1,0 +1,93 @@
+{
+ "id": "oxford-resort",
+ "lemma": "resort",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/rɪˈzɔːt/",
+  "us": "/rɪˈzɔːrt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "noun",
+   "senseEn": "a place where many people go for rest, sport, or another stated purpose:",
+   "ipa": {
+    "uk": "rɪˈzɔːt",
+    "us": "rɪˈzɔːrt"
+   },
+   "examples": [
+    "tourist resort Even the busiest tourist resort can be quiet over the winter.",
+    "holiday resort They spent their honeymoon at a holiday resort.",
+    "seaside resort We tried to avoid the big seaside resorts and package tours."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the fact that you have to do something because there is no other way of achieving something:",
+   "ipa": {
+    "uk": "rɪˈzɔːt",
+    "us": "rɪˈzɔːrt"
+   },
+   "examples": [
+    "resort to He got hold of the money legally, without resort to violence."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a place where people can go on vacations to relax or for an activity they enjoy:",
+   "ipa": null,
+   "examples": [
+    "a ski resort"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a place where people go for a holiday:",
+   "ipa": null,
+   "examples": [
+    "a tourist/holiday/vacation resort He developed popular tourist resorts, including Caneel Bay on St John and Mauna Kea Hotel in Hawaii.",
+    "a seaside/beach/ski resort"
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the fact of doing something in a particular situation because there is no other way of achieving something:",
+   "ipa": null,
+   "examples": [
+    "resort to sth A resort to more autocratic measures could be disastrous."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "used for talking about the first thing that you think of doing or using in a situation:",
+   "ipa": null,
+   "examples": [
+    "Diplomacy ought to be our first resort.",
+    "I'm not advocating detention as a first resort."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "used for talking about something that you only think of doing or using if all other methods fail:",
+   "ipa": null,
+   "examples": [
+    "As a last resort, savers could always open an ISA with their current bank or building society.",
+    "Experts say warning labels are a last resort when a hazard can't be designed out of a product."
+   ]
+  }
+ ]
+}

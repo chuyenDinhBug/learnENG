@@ -1,0 +1,70 @@
+{
+ "id": "oxford-possess",
+ "lemma": "possess",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/pəˈzes/",
+  "us": "/pəˈzes/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "verb",
+   "senseEn": "to have or own something, or to have a particular quality:",
+   "ipa": {
+    "uk": "pəˈzes",
+    "us": "pəˈzes"
+   },
+   "examples": [
+    "I don't possess a single DVD (= I don't have even one DVD).",
+    "In the past the root of this plant was thought to possess magical powers."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "(of a wish or an idea) to take control over a person's mind, making that person behave in a very strange way:",
+   "ipa": {
+    "uk": "pəˈzes",
+    "us": "pəˈzes"
+   },
+   "examples": [
+    "[ + to infinitive ] Whatever possessed him to wear that appalling jacket!"
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "(of a desire or an idea) to take control over a person’s mind, making that person behave in a strange way:",
+   "ipa": null,
+   "examples": [
+    "I don’t know what possessed me to start yelling like that."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to have or own something:",
+   "ipa": null,
+   "examples": [
+    "More than five million German households possess exercise equipment.",
+    "These bonds possess many favorable investment attributes."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to have a particular quality:",
+   "ipa": null,
+   "examples": [
+    "possess knowledge/qualities/skills Sales managers must possess strong leadership qualities."
+   ]
+  }
+ ]
+}

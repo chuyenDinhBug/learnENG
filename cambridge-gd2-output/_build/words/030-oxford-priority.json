@@ -1,0 +1,71 @@
+{
+ "id": "oxford-priority",
+ "lemma": "priority",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/praɪˈɒr.ə.ti/",
+  "us": "/praɪˈɔːr.ə.t̬i/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "something that is very important and must be dealt with before other things:",
+   "ipa": {
+    "uk": "praɪˈɒr.ə.ti",
+    "us": "praɪˈɔːr.ə.t̬i"
+   },
+   "examples": [
+    "The management did not seem to consider office safety a priority.",
+    "My first/top priority is to find somewhere to live.",
+    "You have to learn to get your priorities right/straight (= decide which are the most important jobs or problems and deal with them first)."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "something that is considered more important than other matters:",
+   "ipa": null,
+   "examples": [
+    "[ C ] The president vowed to make education one of his top priorities."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "If something takes priority over something else, it is more important:",
+   "ipa": null,
+   "examples": [
+    "[ U ] Getting fresh water and food to the flood victims takes priority over dealing with their insurance claims."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "something that you do or deal with first because it is more important or urgent than other things:",
+   "ipa": null,
+   "examples": [
+    "The company focuses on business priorities that make a difference: intense commitment to customer service and maintaining low costs.",
+    "strategic/corporate priorities",
+    "spending/financial/investment priorities"
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the state or fact of being the most important job or aim, compared to other jobs or aims:",
+   "ipa": null,
+   "examples": [
+    "high/low/top priority Euro MPs are now demanding higher priority for climate change policy.",
+    "take/have/get priority (over sth) Under certain circumstances, there may be special requirements that take priority over all others.",
+    "give sth priority/give priority to sth Both countries have given priority to corporate investment."
+   ]
+  }
+ ]
+}

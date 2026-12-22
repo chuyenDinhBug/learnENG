@@ -1,0 +1,64 @@
+{
+ "id": "oxford-reveal",
+ "lemma": "reveal",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/rɪˈviːl/",
+  "us": "/rɪˈviːl/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "to make known or show something that is surprising or that was previously secret:",
+   "ipa": {
+    "uk": "rɪˈviːl",
+    "us": "rɪˈviːl"
+   },
+   "examples": [
+    "He was jailed for revealing secrets to the Russians.",
+    "[ + that ] Her biography revealed that she was not as rich as everyone thought.",
+    "[ + question word ] He would not reveal where he had hidden her chocolate eggs."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C2",
+   "pos": "idiom",
+   "senseEn": "to allow something to be seen that, until then, had been hidden:",
+   "ipa": {
+    "uk": "rɪˈviːl",
+    "us": "rɪˈviːl"
+   },
+   "examples": [
+    "A gap in the clouds revealed the Atlantic far below."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "phrase",
+   "senseEn": "an occasion at the end of a television programme, etc. when something that has been hidden or kept secret until then is shown to the audience:",
+   "ipa": {
+    "uk": "rɪˈviːl",
+    "us": "rɪˈviːl"
+   },
+   "examples": [
+    "The final reveal of the new kitchen was a huge success."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to make known or show something usually secret or hidden:",
+   "ipa": null,
+   "examples": [
+    "She revealed her history to him because she thought it was important.",
+    "[ + that clause ] X-rays revealed that my ribs had been cracked but not broken."
+   ]
+  }
+ ]
+}

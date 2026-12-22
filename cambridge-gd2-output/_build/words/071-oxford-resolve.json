@@ -1,0 +1,111 @@
+{
+ "id": "oxford-resolve",
+ "lemma": "resolve",
+ "cefr": "B2",
+ "pos": "verb",
+ "ipa": {
+  "uk": "/rɪˈzɒlv/",
+  "us": "/rɪˈzɑːlv/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "verb",
+   "senseEn": "to solve or end a problem or difficulty:",
+   "ipa": {
+    "uk": "rɪˈzɒlv",
+    "us": "rɪˈzɑːlv"
+   },
+   "examples": [
+    "resolve the problem Have you resolved the problem of transport yet?",
+    "resolve your differences The couple resolved their differences and made an effort to get along."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to make a decision formally or with determination:",
+   "ipa": {
+    "uk": "rɪˈzɒlv",
+    "us": "rɪˈzɑːlv"
+   },
+   "examples": [
+    "[ + that ] She resolved that she would never speak to him again.",
+    "[ + adv/prep ] After hours of argument, they resolved against taking legal action.",
+    "[ + to infinitive ] The company resolved to take no further action against the thieves."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "If a note or a chord (= group of notes played at the same time) resolves or is resolved, it moves from dissonance (= a strange or unpleasant combination of sounds) to harmony (= a pleasant combination of sounds). :",
+   "ipa": {
+    "uk": "rɪˈzɒlv",
+    "us": "rɪˈzɑːlv"
+   },
+   "examples": [
+    "The pianissimo piano chords gradually resolve.",
+    "The third of the final chord is then resolved into the fifth."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "C2",
+   "pos": "idiom",
+   "senseEn": "strong determination:",
+   "ipa": {
+    "uk": "rɪˈzɒlv",
+    "us": "rɪˈzɑːlv"
+   },
+   "examples": [
+    "weaken/strengthen/test someone's resolve I faced many challenges that week which all served to weaken/strengthen/test my resolve."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to make a determined decision:",
+   "ipa": null,
+   "examples": [
+    "[ + that clause ] They resolved that they would never argue over money.",
+    "[ + to infinitive ] I resolved to run a mile a day."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "strong determination:",
+   "ipa": null,
+   "examples": [
+    "The experience increased her resolve to change careers."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to solve or end a problem or disagreement:",
+   "ipa": null,
+   "examples": [
+    "resolve a dispute/problem/conflict Lawyers could not resolve the dispute.",
+    "resolve differences Legislators are meeting this week to resolve differences in versions of the budget."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "strong determination:",
+   "ipa": null,
+   "examples": [
+    "weaken/strengthen sb's resolve Successful people use setbacks as an opportunity to strengthen their resolve.",
+    "test sb's resolve The last three years have tested our resolve."
+   ]
+  }
+ ]
+}

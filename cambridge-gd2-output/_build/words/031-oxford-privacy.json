@@ -1,0 +1,63 @@
+{
+ "id": "oxford-privacy",
+ "lemma": "privacy",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/ˈprɪv.ə.si/",
+  "us": "/ˈpraɪ.və.si/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "someone's right to keep their personal matters and relationships secret:",
+   "ipa": {
+    "uk": "ˈprɪv.ə.si",
+    "us": "ˈpraɪ.və.si"
+   },
+   "examples": [
+    "The new law is designed to protect people's privacy."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "the state of being alone:",
+   "ipa": {
+    "uk": "ˈprɪv.ə.si",
+    "us": "ˈpraɪ.və.si"
+   },
+   "examples": [
+    "I hate sharing a bedroom - I never get any privacy."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the state of being alone, or the right to keep one’s personal matters and relationships secret:",
+   "ipa": null,
+   "examples": [
+    "A fence would give us more privacy in the backyard."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the right that someone has to keep their personal life or personal information secret or known only to a small group of people:",
+   "ipa": {
+    "uk": "ˈprɪvəsi",
+    "us": "ˈpraɪvəsi"
+   },
+   "examples": [
+    "Among the three industries studied, concerns about privacy and security of data were highest in the financial sector.",
+    "Security and privacy issues relating to online trading still represent the most significant barrier to e-commerce.",
+    "Despite recent lawsuits upholding rights to privacy, the media show little willingness to keep their distance."
+   ]
+  }
+ ]
+}

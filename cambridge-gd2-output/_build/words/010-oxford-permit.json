@@ -1,0 +1,109 @@
+{
+ "id": "oxford-permit",
+ "lemma": "permit",
+ "cefr": "B2",
+ "pos": "phrasal verb",
+ "ipa": {
+  "uk": "/pəˈmɪt/",
+  "us": "/pɚˈmɪt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B1",
+   "pos": "phrasal verb",
+   "senseEn": "to allow something:",
+   "ipa": {
+    "uk": "pəˈmɪt",
+    "us": "pɚˈmɪt"
+   },
+   "examples": [
+    "The regulations do not permit much flexibility.",
+    "[ + -ing verb ] The prison authorities permit visiting only once a month.",
+    "[ + obj + to infinitive ] The security system will not permit you to enter without the correct password."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "C1",
+   "pos": "phrasal verb",
+   "senseEn": "to make something possible:",
+   "ipa": {
+    "uk": "pəˈmɪt",
+    "us": "pɚˈmɪt"
+   },
+   "examples": [
+    "The Chancellor is looking to lower interest rates, when economic conditions permit.",
+    "We have arranged to play tennis on Saturday, weather permitting (= if the weather is good enough)."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C1",
+   "pos": "verb",
+   "senseEn": "an official document that allows you to do something or go somewhere:",
+   "ipa": {
+    "uk": "pəˈmɪt",
+    "us": "pɚˈmɪt"
+   },
+   "examples": [
+    "a work/travel/parking permit",
+    "She has managed to obtain a temporary residence permit.",
+    "[ + to infinitive ] Do you need a permit to park here?"
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to allow something, or make something possible:",
+   "ipa": null,
+   "examples": [
+    "Playing loud music is not permitted after 10 pm."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an official document that allows you to do something:",
+   "ipa": null,
+   "examples": [
+    "Do you have a permit to park here?"
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an official document that allows you to do something or go somewhere:",
+   "ipa": null,
+   "examples": [
+    "grant/apply for/issue a permit The agency declined to issue a permit.",
+    "permit for sth The permit for exploratory drilling is good for 30 days.",
+    "permit to do sth Retailers need a permit to sell fireworks."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to allow something:",
+   "ipa": null,
+   "examples": [
+    "It is entirely at the carriers' discretion to permit a factory to load features into the newest phones.",
+    "U.S. officials were not permitted to interview him."
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to make something possible:",
+   "ipa": null,
+   "examples": [
+    "Finally, the reports would permit the Commission to make information available to the public."
+   ]
+  }
+ ]
+}

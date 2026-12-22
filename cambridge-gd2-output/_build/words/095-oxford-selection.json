@@ -1,0 +1,109 @@
+{
+ "id": "oxford-selection",
+ "lemma": "selection",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/sɪˈlek.ʃən/",
+  "us": "/səˈlek.ʃən/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "the act of choosing someone or something:",
+   "ipa": {
+    "uk": "sɪˈlek.ʃən",
+    "us": "səˈlek.ʃən"
+   },
+   "examples": [
+    "the selection process",
+    "Success is achieved by the careful selection of projects.",
+    "The coach made her selection (= chose who she wanted) for the team."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "a choice or range of different types of something:",
+   "ipa": {
+    "uk": "sɪˈlek.ʃən",
+    "us": "səˈlek.ʃən"
+   },
+   "examples": [
+    "Most schools would have a good selection of these books in their libraries.",
+    "The larger stores are able to stock a wider selection of goods."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "a person or thing that has been or will be chosen:",
+   "ipa": {
+    "uk": "sɪˈlek.ʃən",
+    "us": "səˈlek.ʃən"
+   },
+   "examples": [
+    "Their music was a mix of old stuff and selections from the new album."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the act of choosing, or the person or thing chosen:",
+   "ipa": null,
+   "examples": [
+    "[ C ] They performed a mix of old hits and selections from their new CD."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "A selection can also be a range and variety of something from which to choose:",
+   "ipa": null,
+   "examples": [
+    "[ C ] That bookstore has a wide selection of mystery novels.",
+    "[ U ] Shop early for the best selection."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the process of choosing someone or something from a group of people or things after careful thought:",
+   "ipa": null,
+   "examples": [
+    "the selection of sth/sb It is alleged that he tried to improperly influence the selection of a particular firm for a state engineering contract.",
+    "The selection of Jobson as chairman has caused controversy amongst board members.",
+    "personnel/product/site selection"
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a choice or range of different types of something:",
+   "ipa": null,
+   "examples": [
+    "a selection of sth The new range features a selection of ceramics and tableware.",
+    "a good/large/wide selection"
+   ]
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person or thing which has been or will be chosen:",
+   "ipa": null,
+   "examples": [
+    "make a selection He made similar selections of securities for each fund.",
+    "Who would be your selection for the job?"
+   ]
+  }
+ ]
+}

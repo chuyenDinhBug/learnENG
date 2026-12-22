@@ -1,0 +1,149 @@
+{
+ "id": "oxford-resident",
+ "lemma": "resident",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/ˈrez.ɪ.dənt/",
+  "us": "/ˈrez.ə.dənt/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person who lives or has their home in a place:",
+   "ipa": {
+    "uk": "ˈrez.ɪ.dənt",
+    "us": "ˈrez.ə.dənt"
+   },
+   "examples": [
+    "She is a UK resident.",
+    "I'm a resident of Australia.",
+    "local resident The local residents were angry at the lack of parking spaces."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a resident doctor :",
+   "ipa": {
+    "uk": "ˈrez.ɪ.dənt",
+    "us": "ˈrez.ə.dənt"
+   },
+   "examples": [
+    "She's a first-year resident in oncology at Boston General Hospital."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "C1",
+   "pos": "phrasal verb",
+   "senseEn": "living or staying in a place:",
+   "ipa": {
+    "uk": "ˈrez.ɪ.dənt",
+    "us": "ˈrez.ə.dənt"
+   },
+   "examples": [
+    "resident in She's resident abroad/in Moscow."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "used to refer to someone who has a special skill or quality in a group or organization:",
+   "ipa": {
+    "uk": "ˈrez.ɪ.dənt",
+    "us": "ˈrez.ə.dənt"
+   },
+   "examples": [
+    "resident expert She is the university's resident expert on Italian literature.",
+    "humorous Tony is the company's resident clown."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "phrasal verb",
+   "senseEn": "used to refer to an artist, writer, dancer, or musician who is invited to work for a particular amount of time in an organization that provides them with space, money, and materials:",
+   "ipa": {
+    "uk": "ˈrez.ɪ.dənt",
+    "us": "ˈrez.ə.dənt"
+   },
+   "examples": [
+    "After the concert, we viewed paintings exhibited by two resident artists.",
+    "For two years, he was resident choreographer at the American Ballet Theater."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone who lives in a place:",
+   "ipa": null,
+   "examples": [
+    "The local residents were angry at the lack of parking spaces."
+   ]
+  },
+  {
+   "id": 7,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "A resident is also a doctor who is working, usually in a hospital, to get practical experience and training in a special area of medicine.",
+   "ipa": null,
+   "examples": []
+  },
+  {
+   "id": 8,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone who lives in a particular building or area:",
+   "ipa": null,
+   "examples": [
+    "The park is a popular meeting place for local residents."
+   ]
+  },
+  {
+   "id": 9,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone who stays in a hotel:",
+   "ipa": null,
+   "examples": [
+    "The hotel bar was only open to residents."
+   ]
+  },
+  {
+   "id": 10,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a person who has the legal right to live in a particular country that they were not born in:",
+   "ipa": null,
+   "examples": [
+    "You will be considered a US resident for tax purposes."
+   ]
+  },
+  {
+   "id": 11,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a doctor who is still training, and who works in a hospital:",
+   "ipa": null,
+   "examples": [
+    "She's a senior resident on the hospital's medicine ward."
+   ]
+  },
+  {
+   "id": 12,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "living or staying in a place:",
+   "ipa": null,
+   "examples": [
+    "resident in France/Michigan/London, etc. If you want to take a British driving test you must be resident in the UK."
+   ]
+  }
+ ]
+}

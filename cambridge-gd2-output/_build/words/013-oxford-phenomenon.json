@@ -1,0 +1,60 @@
+{
+ "id": "oxford-phenomenon",
+ "lemma": "phenomenon",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/fəˈnɒm.ɪ.nən/",
+  "us": "/fəˈnɑː.mə.nɑːn/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "C1",
+   "pos": "noun",
+   "senseEn": "something that exists and can be seen, felt, tasted, etc., especially something unusual or interesting:",
+   "ipa": {
+    "uk": "fəˈnɒm.ɪ.nən",
+    "us": "fəˈnɑː.mə.nɑːn"
+   },
+   "examples": [
+    "natural phenomenon Gravity is a natural phenomenon.",
+    "Do you believe in the paranormal and other psychic phenomena?",
+    "There's evidence to suggest that child abuse is not just a recent phenomenon."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone or something that is extremely successful, often because of special qualities or abilities:",
+   "ipa": {
+    "uk": "fəˈnɒm.ɪ.nən",
+    "us": "fəˈnɑː.mə.nɑːn"
+   },
+   "examples": [
+    "The Beatles were a phenomenon - nobody had heard anything like them before."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "anything that is or can be experienced or felt, esp. something that is noticed because it is unusual or new:",
+   "ipa": null,
+   "examples": [
+    "We discussed the ever-growing popularity of talk radio, and wondered how to explain this phenomenon."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "someone or something special, esp. because it is completely different or extremely unusual:",
+   "ipa": null,
+   "examples": [
+    "He was a kind of phenomenon, an actor running for president."
+   ]
+  }
+ ]
+}

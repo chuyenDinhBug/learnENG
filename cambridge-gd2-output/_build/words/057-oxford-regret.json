@@ -1,0 +1,78 @@
+{
+ "id": "oxford-regret",
+ "lemma": "regret",
+ "cefr": "B2",
+ "pos": "idiom",
+ "ipa": {
+  "uk": "/rɪˈɡret/",
+  "us": "/rɪˈɡret/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "idiom",
+   "senseEn": "a feeling of sadness about something sad or wrong or about a mistake that you have made, and a wish that it could have been different and better:",
+   "ipa": {
+    "uk": "rɪˈɡret",
+    "us": "rɪˈɡret"
+   },
+   "examples": [
+    "I left school at 16, but I've had a great life and I have no regrets.",
+    "The manager expressed deep regret at/for the number of staff reductions.",
+    "We think, much to our regret (= and we are very sorry about this), that we will not be able to visit you next year."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "to send a polite message that you cannot go to a party, etc.:",
+   "ipa": {
+    "uk": "rɪˈɡret",
+    "us": "rɪˈɡret"
+   },
+   "examples": [
+    "We did have an invitation, but we had to send Graham our regrets."
+   ]
+  },
+  {
+   "id": 3,
+   "cefr": "B1",
+   "pos": "idiom",
+   "senseEn": "to feel sorry about a situation, especially something sad or wrong or a mistake that you have made:",
+   "ipa": {
+    "uk": "rɪˈɡret",
+    "us": "rɪˈɡret"
+   },
+   "examples": [
+    "Is there anything you've done in your life that you regret?",
+    "[ + -ing verb ] I have always regretted not having studied harder at school.",
+    "[ + (that) ] formal The council regrets (that) the money to subsidize the youth club is no longer available."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "to feel sorry or unhappy about something you did or were unable to do:",
+   "ipa": null,
+   "examples": [
+    "[ T ] He regretted his decision to leave school.",
+    "[ + (that) clause ] I regret (that) I didn’t buy more when they were on sale.",
+    "[ T ] I’m going to regret eating all those nachos."
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "verb",
+   "senseEn": "fml Regret is also used to express in a polite way that you feel sorry about something:",
+   "ipa": null,
+   "examples": [
+    "[ + (that) clause ] My husband regrets (that) he couldn’t be here tonight.",
+    "[ + to infinitive ] The weather, I regret to say, is getting worse."
+   ]
+  }
+ ]
+}

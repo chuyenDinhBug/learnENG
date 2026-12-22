@@ -1,0 +1,88 @@
+{
+ "id": "oxford-reduction",
+ "lemma": "reduction",
+ "cefr": "B2",
+ "pos": "noun",
+ "ipa": {
+  "uk": "/rɪˈdʌk.ʃən/",
+  "us": "/rɪˈdʌk.ʃən/"
+ },
+ "entries": [
+  {
+   "id": 1,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the act of making something, or of something becoming, smaller in size, amount, degree, importance, etc.:",
+   "ipa": {
+    "uk": "rɪˈdʌk.ʃən",
+    "us": "rɪˈdʌk.ʃən"
+   },
+   "examples": [
+    "reduction in There has been a worrying reduction in the number of students taking science at university.",
+    "price reduction There is a huge price reduction of 40% on all sale items."
+   ]
+  },
+  {
+   "id": 2,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "a copy of a photograph, picture, etc. that is smaller than the original one",
+   "ipa": {
+    "uk": "rɪˈdʌk.ʃən",
+    "us": "rɪˈdʌk.ʃən"
+   },
+   "examples": []
+  },
+  {
+   "id": 3,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the addition of one or more electrons to a chemical element:",
+   "ipa": {
+    "uk": "rɪˈdʌk.ʃən",
+    "us": "rɪˈdʌk.ʃən"
+   },
+   "examples": [
+    "Oxidation, the loss of electrons, is always accompanied by reduction, the gain of the same electrons."
+   ]
+  },
+  {
+   "id": 4,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the act of putting a broken bone or another part of the body back into its correct position:",
+   "ipa": {
+    "uk": "rɪˈdʌk.ʃən",
+    "us": "rɪˈdʌk.ʃən"
+   },
+   "examples": [
+    "Reduction of the fracture corrects and maintains alignment.",
+    "The displaced fracture required open reduction and internal plate fixation, together with dental wire to stabilize the front teeth.",
+    "the reduction of a dislocated shoulder"
+   ]
+  },
+  {
+   "id": 5,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "the process of making something less in price, size, amount, etc., or the fact of it becoming less:",
+   "ipa": null,
+   "examples": [
+    "a reduction in sth The cutbacks have required a 10% reduction in staff numbers.",
+    "Policyholders will be preparing themselves for further reductions in bonuses on maturing policies.",
+    "a dramatic/significant/substantial reduction I was warned of a significant reduction in the projected payout."
+   ]
+  },
+  {
+   "id": 6,
+   "cefr": "B2",
+   "pos": "noun",
+   "senseEn": "an amount by which the price of something is reduced:",
+   "ipa": null,
+   "examples": [
+    "to get/make a reduction on sth I got a reduction on the skirt because there was a button missing.",
+    "big/massive reductions Stores are offering big reductions this weekend."
+   ]
+  }
+ ]
+}
