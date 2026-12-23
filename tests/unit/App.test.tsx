@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { App } from "../../src/App";
 import { defaultKeyBindings } from "../../src/domain/keybindings";
@@ -52,6 +52,7 @@ vi.mock("../../src/repositories/db", () => ({
   },
   ensureSeed: dbMocks.ensureSeed,
   OXFORD_DECK_ID: "oxford-3000",
+  OXFORD_5000_DECK_ID: "oxford-5000",
   LISTENING_DECK_ID: "listening-saved",
 }));
 
@@ -211,7 +212,8 @@ describe("App review keybindings", () => {
   it("opens snowball from the reading screen in browse mode without ratings", async () => {
     bindingMocks.load.mockReturnValue(defaultKeyBindings());
     render(<App />);
-    fireEvent.click(await screen.findByRole("button", { name: /Đọc/ }));
+    fireEvent.click(within(screen.getByRole("complementary")).getByRole("button", { name: /Đọc/ }));
+    fireEvent.click(await screen.findByRole("button", { name: /A Winter Morning in the Park/ }));
     fireEvent.click(await screen.findByRole("button", { name: "snowball" }));
     expect(await screen.findByRole("heading", { name: /snowball/ })).toBeInTheDocument();
     await screen.findByText(/Xem thẻ/);

@@ -24,6 +24,7 @@ class StudyDb extends Dexie {
 }
 export const db = new StudyDb();
 export const OXFORD_DECK_ID = 'oxford-3000';
+export const OXFORD_5000_DECK_ID = 'oxford-5000';
 export const LISTENING_DECK_ID = 'listening-saved';
 // Meaning/examples imported from Cambridge are reviewed by the user; bundled AI content must not overwrite them on startup.
 export function hasCambridgeSenses(word: Pick<Word, 'senses'>): boolean {
@@ -42,13 +43,47 @@ async function contentSignature(): Promise<string | null> {
     return `${CONTENT_MERGE_VERSION}|${JSON.stringify(await response.json())}`;
   } catch { return null; }
 }
-type OxfordRecord = { id: string; lemma: string; cefr: string; pos: string };
+type OxfordRecord = { id: string; lemma: string; cefr: string; pos: string; definition?: string };
 export async function ensureSeed(){
   if(await db.words.count() < 3002) {
     const response = await fetch('/data/oxford-3000.json');
     const catalogue = response.ok ? await response.json() as OxfordRecord[] : [];
     const imported = catalogue.map(item => ({ id:item.id, lemma:item.lemma, cefr:item.cefr, pos:item.pos, vi:'Chưa có nghĩa tiếng Việt', uk:'—', us:'—', example:'Nội dung học đang được bổ sung.', exampleVi:'', source:'Oxford 3000' }));
     await db.words.bulkPut(imported);
+  }
+  const existing5kCount = await db.deckMemberships.where('deckId').equals(OXFORD_5000_DECK_ID).count();
+  if (existing5kCount < 1994) {
+    try {
+      const response5k = await fetch('/data/oxford-5000.json');
+      if (response5k.ok) {
+        const catalogue5k = await response5k.json() as OxfordRecord[];
+        const existingIds = new Set(await db.words.where('id').startsWith('oxford5k-').primaryKeys());
+        const missing5k = catalogue5k
+          .filter((item) => !existingIds.has(item.id))
+          .map((item) => ({
+            id: item.id,
+            lemma: item.lemma,
+            cefr: item.cefr,
+            pos: item.pos,
+            vi: 'Chưa có nghĩa tiếng Việt',
+            ...(item.definition ? { definition: item.definition } : {}),
+            uk: '—',
+            us: '—',
+            example: 'Nội dung học đang được bổ sung.',
+            exampleVi: '',
+            source: 'Oxford 5000',
+          }));
+        if (missing5k.length) await db.words.bulkPut(missing5k);
+        await db.deckMemberships.bulkPut(
+          catalogue5k.map((item) => ({
+            id: `${OXFORD_5000_DECK_ID}:${item.id}`,
+            deckId: OXFORD_5000_DECK_ID,
+            wordId: item.id,
+            addedAt: 1,
+          })),
+        );
+      }
+    } catch { /* Oxford 5000 expansion is optional offline. */ }
   }
   const legacyReview = await db.reviews.get('snowball-n');
   if (legacyReview && !(await db.reviews.get('oxford-snowball'))) await db.reviews.put({ ...legacyReview, id: 'oxford-snowball', wordId: 'oxford-snowball' });
@@ -80,9 +115,10 @@ export async function ensureSeed(){
   const now = Date.now();
   await db.decks.bulkPut([
     { id: OXFORD_DECK_ID, name: 'Oxford 3000', kind: 'builtin', createdAt: 0 },
+    { id: OXFORD_5000_DECK_ID, name: 'Oxford 5000', kind: 'builtin', createdAt: 1 },
     { id: LISTENING_DECK_ID, name: 'Từ từ bài nghe', kind: 'personal', createdAt: now },
   ]);
-  const oxfordWords = await db.words.filter((word) => word.source === 'Oxford 3000' || word.id.startsWith('oxford-')).primaryKeys();
+  const oxfordWords = await db.words.filter((word) => word.source === 'Oxford 3000' || (word.id.startsWith('oxford-') && !word.id.startsWith('oxford5k-'))).primaryKeys();
   const existingOxfordMemberships = new Set(
     (await db.deckMemberships.where('deckId').equals(OXFORD_DECK_ID).toArray()).map((membership) => membership.wordId),
   );

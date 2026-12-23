@@ -20,6 +20,8 @@ describe('navigation persistence', () => {
     const storage = memoryStorage();
     saveCurrentScreen('listening', storage);
     expect(loadCurrentScreen(storage)).toBe('listening');
+    saveCurrentScreen('speaking', storage);
+    expect(loadCurrentScreen(storage)).toBe('speaking');
   });
 
   it('falls back safely when a stored screen is invalid', () => {

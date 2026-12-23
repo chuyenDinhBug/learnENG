@@ -3,6 +3,7 @@ import {
   db,
   ensureSeed,
   LISTENING_DECK_ID,
+  OXFORD_5000_DECK_ID,
   OXFORD_DECK_ID,
   type DeckMembership,
   type Review,
@@ -38,6 +39,9 @@ import {
 import { displayBinding, matchesBinding } from './domain/keybindings';
 import { loadKeyBindings, saveKeyBindings } from './repositories/keybindingRepository';
 import { KeyboardShortcutsPanel } from './features/settings/KeyboardShortcutsPanel';
+import { ReadingPractice } from './features/reading/ReadingPractice';
+import { SpeakingPractice } from './features/speaking/SpeakingPractice';
+import { HomeDashboard } from './features/home/HomeDashboard';
 
 type Screen = StudyScreen;
 type Detail = "visual" | null;
@@ -71,6 +75,7 @@ export function App() {
   const [dark, setDark] = useState(loadDark);
   const [loaded, setLoaded] = useState(false);
   const [streak, setStreak] = useState(0);
+  const [reviewedToday, setReviewedToday] = useState(0);
   const ratingInFlight = useRef(false);
   const [word, setWord] = useState<Word | null>(null);
   const [words, setWords] = useState<Word[]>([]);
@@ -101,7 +106,16 @@ export function App() {
   }, []);
 
   async function refreshStreak() {
-    try { setStreak(studyStreak(await reviewTimestamps())); } catch { setStreak(0); }
+    try {
+      const timestamps = await reviewTimestamps();
+      setStreak(studyStreak(timestamps));
+      const startOfDay = new Date();
+      startOfDay.setHours(0, 0, 0, 0);
+      setReviewedToday(timestamps.filter((ts) => ts >= startOfDay.getTime()).length);
+    } catch {
+      setStreak(0);
+      setReviewedToday(0);
+    }
   }
 
 
@@ -226,8 +240,6 @@ export function App() {
   const refreshWords = async () => {
     setWords(await db.words.orderBy("lemma").toArray());
   };
-  const availableReviews = reviews.filter((review) => reviewStatus(review) === 'due');
-  const nextReview = reviews.filter((review) => review.reps > 0 && review.dueAt > Date.now()).sort((a, b) => a.dueAt - b.dueAt)[0];
   if (session && word)
     return (
       <FlashcardSession
@@ -291,15 +303,17 @@ export function App() {
         ? "Học hôm nay"
         : screen === "reading"
           ? "Học theo ngữ cảnh"
-          : screen === "listening"
-            ? "Luyện nghe"
-            : "Cài đặt";
+          : screen === "speaking"
+            ? "Luyện nói"
+            : screen === "listening"
+              ? "Luyện nghe"
+              : "Cài đặt";
   return (
     <main className={dark ? "study-app dark" : "study-app"}>
       <aside className="rail">
         <b className="logo">E</b>
         {(
-          ["home", "catalogue", "reading", "listening", "settings"] as Screen[]
+          ["home", "catalogue", "reading", "speaking", "listening", "settings"] as Screen[]
         ).map((item) => (
           <button
             className={screen === item ? "rail-item active" : "rail-item"}
@@ -313,9 +327,11 @@ export function App() {
                   ? "▤"
                   : item === "reading"
                     ? "▧"
-                    : item === "listening"
-                      ? "◖"
-                      : "⚙"}
+                    : item === "speaking"
+                      ? "◉"
+                      : item === "listening"
+                        ? "◖"
+                        : "⚙"}
             </span>
             {item === "home"
               ? "Học"
@@ -323,9 +339,11 @@ export function App() {
                 ? "Kho từ"
                 : item === "reading"
                   ? "Đọc"
-                  : item === "listening"
-                    ? "Nghe"
-                    : "Cài đặt"}
+                  : item === "speaking"
+                    ? "Nói"
+                    : item === "listening"
+                      ? "Nghe"
+                      : "Cài đặt"}
           </button>
         ))}
       </aside>
@@ -367,36 +385,30 @@ export function App() {
           />
         )}
         {screen === "home" && (
-          <section className="home-grid">
-            <article className="card start-card">
-              <span className="eyebrow">ÔN NGAY</span>
-              <h2>{availableReviews.length ? `${availableReviews.length} từ sẵn sàng ôn` : "Chưa có từ cần ôn"}</h2>
-              <p>{nextReview ? `Từ tiếp theo đến hạn lúc ${new Date(nextReview.dueAt).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}.` : "Học một nhóm từ mới để bắt đầu lịch ôn FSRS."}</p>
-              <button
-                className="solid-button"
-                onClick={() => openReviewSession()}
-                disabled={!availableReviews.length}
-              >
-                Ôn ngay →
-              </button>
-            </article>
-            <article className="card mini-card">
-              <span className="eyebrow">TIẾN ĐỘ</span>
-              <b>{streak} ngày</b>
-              <p>{streak ? "Chuỗi ngày học liên tiếp" : "Ôn một thẻ hôm nay để bắt đầu chuỗi"}</p>
-            </article>
-          </section>
+          <HomeDashboard
+            words={words}
+            reviews={reviews}
+            streak={streak}
+            reviewedToday={reviewedToday}
+            onReviewNow={() => openReviewSession()}
+            onPracticeAllLearned={(wordIds) => {
+              const first = words.find((item) => wordIds.includes(item.id));
+              if (!first) return;
+              const shuffled = [...wordIds].sort(() => Math.random() - 0.5);
+              const firstShuffled = words.find((item) => item.id === shuffled[0]) ?? first;
+              setWord(firstShuffled);
+              setRevealed(false);
+              setDetail(null);
+              setSession(createReviewSession(shuffled, 'browse'));
+            }}
+            onOpenWord={openWord}
+          />
         )}
         {screen === "reading" && (
-          <article className="card reading-card">
-            <span className="pill pill-brand">A2 · BÀI ĐỌC NGẮN</span>
-            <h2>Một buổi sáng mùa đông</h2>
-            <p>
-              Mùa đông, chúng tôi đã có một{" "}
-              <button onClick={() => { const snowball = words.find((item) => item.lemma.toLowerCase() === "snowball"); if (snowball) openWord(snowball); }}>snowball</button>{" "}
-              fight trong công viên.
-            </p>
-          </article>
+          <ReadingPractice words={words} onOpenWord={openWord} />
+        )}
+        {screen === "speaking" && (
+          <SpeakingPractice words={words} onOpenWord={openWord} />
         )}
         {screen === "listening" && (
           <DictationLibrary
@@ -471,7 +483,12 @@ function FlashcardSession({
   }
   const intervals = previewIntervals(currentReview);
   const browsing = session.mode === 'browse';
-  const deckLabel = word.source === 'Oxford 3000' || word.id.startsWith('oxford-') ? 'Oxford 3000' : 'Từ bài nghe';
+  const deckLabel =
+    word.source === 'Oxford 5000' || word.id.startsWith('oxford5k-')
+      ? 'Oxford 5000'
+      : word.source === 'Oxford 3000' || word.id.startsWith('oxford-')
+        ? 'Oxford 3000'
+        : 'Từ bài nghe';
   const current = session.completed + 1;
   const progress = session.total ? Math.round((session.completed / session.total) * 100) : 0;
   return (
@@ -788,6 +805,13 @@ function Catalogue({
   const due = reviews.filter((review) => deckWordIds.has(review.wordId) && reviewStatus(review, now) === 'due').length;
   const newCount = deckWords.filter((word) => statusFor(word) === 'new' && (level === "All" || word.cefr === level)).length;
   const nextReview = reviews.filter((review) => deckWordIds.has(review.wordId) && review.reps > 0 && review.dueAt > now).sort((a, b) => a.dueAt - b.dueAt)[0];
+  const activeLevels = useMemo(
+    () =>
+      deckId === OXFORD_5000_DECK_ID
+        ? ["B1", "B2", "C1"]
+        : ["A1", "A2", "B1", "B2"],
+    [deckId],
+  );
   return (
     <>
       <section className="deck-switcher" aria-label="Bộ từ">
@@ -797,6 +821,13 @@ function Catalogue({
         >
           <span>Oxford 3000</span>
           <b>{deckMemberships.filter((membership) => membership.deckId === OXFORD_DECK_ID).length.toLocaleString("vi-VN")}</b>
+        </button>
+        <button
+          className={deckId === OXFORD_5000_DECK_ID ? "active" : ""}
+          onClick={() => { setDeckId(OXFORD_5000_DECK_ID); setLevel("All"); }}
+        >
+          <span>Oxford 5000</span>
+          <b>{deckMemberships.filter((membership) => membership.deckId === OXFORD_5000_DECK_ID).length.toLocaleString("vi-VN")}</b>
         </button>
         <button
           className={deckId === LISTENING_DECK_ID ? "active" : ""}
@@ -812,8 +843,20 @@ function Catalogue({
             {deckWords.length.toLocaleString("vi-VN")}
           </span>
           <div>
-            <b>{deckId === OXFORD_DECK_ID ? "mục từ Oxford 3000" : "từ đã lưu từ bài nghe"}</b>
-            <p>{deckId === OXFORD_DECK_ID ? "Danh mục chính thức · A1 đến B2 · lưu trên thiết bị" : "Bộ cá nhân · dùng chung dữ liệu từ với Oxford khi trùng"}</p>
+            <b>
+              {deckId === OXFORD_DECK_ID
+                ? "mục từ Oxford 3000"
+                : deckId === OXFORD_5000_DECK_ID
+                  ? "mục từ Oxford 5000 (mở rộng)"
+                  : "từ đã lưu từ bài nghe"}
+            </b>
+            <p>
+              {deckId === OXFORD_DECK_ID
+                ? "Danh mục chính thức · A1 đến B2 · lưu trên thiết bị"
+                : deckId === OXFORD_5000_DECK_ID
+                  ? "Danh mục mở rộng chính thức · B2 đến C1 · lưu trên thiết bị"
+                  : "Bộ cá nhân · dùng chung dữ liệu từ với Oxford khi trùng"}
+            </p>
           </div>
         </div>
       </section>
@@ -834,7 +877,7 @@ function Catalogue({
       <section className="cefr-overview card">
         <header><span className="eyebrow">TIẾN ĐỘ THEO CẤP ĐỘ</span><span>Chọn cấp độ để học mới hoặc tra cứu</span></header>
         <div>
-          {["A1", "A2", "B1", "B2"].map((cefr) => {
+          {activeLevels.map((cefr) => {
             const group = deckWords.filter((word) => word.cefr === cefr);
             const summary = group.reduce((acc, word) => ({ ...acc, [statusFor(word)]: acc[statusFor(word)] + 1 }), { new: 0, learning: 0, due: 0, scheduled: 0 });
             return <button className={level === cefr ? "cefr-summary active" : "cefr-summary"} key={cefr} onClick={() => setLevel(cefr)}><b>{cefr}</b><span>{summary.new} chưa học</span><small>{summary.learning + summary.scheduled} đang học · {summary.due} ôn ngay</small></button>;
@@ -851,7 +894,7 @@ function Catalogue({
           />
         </label>
         <div className="level-filters">
-          {["All", "A1", "A2", "B1", "B2"].map((item) => (
+          {["All", ...activeLevels].map((item) => (
             <button
               className={level === item ? "active" : ""}
               key={item}

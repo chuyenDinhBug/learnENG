@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "source": "Oxford official Oxford 5000 PDF",
+  "declaredHeadwordCount": 2000,
+  "sourceEntryCount": 1994,
+  "note": "Official additional 2,000 B2-C1 lexical entries from The_Oxford_5000.pdf (separate deck from Oxford 3000).",
+  "sha256": "120edb45005a27b909a412676c7ad23f96a6769c111abb4f0c352fcac042d783"
+}

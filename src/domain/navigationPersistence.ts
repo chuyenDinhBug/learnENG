@@ -1,10 +1,10 @@
 import { sanitizeLessonText, type DictationLesson } from './dictation';
 
-export type StudyScreen = 'home' | 'catalogue' | 'reading' | 'listening' | 'settings';
+export type StudyScreen = 'home' | 'catalogue' | 'reading' | 'speaking' | 'listening' | 'settings';
 
 const SCREEN_KEY = 'vocab-study:current-screen';
 const DICTATION_LESSON_KEY = 'vocab-study:active-dictation-lesson';
-const screens = new Set<StudyScreen>(['home', 'catalogue', 'reading', 'listening', 'settings']);
+const screens = new Set<StudyScreen>(['home', 'catalogue', 'reading', 'speaking', 'listening', 'settings']);
 
 export function loadCurrentScreen(storage: Pick<Storage, 'getItem'> = window.localStorage): StudyScreen {
   try {
