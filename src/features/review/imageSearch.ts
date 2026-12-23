@@ -1,3 +1,5 @@
+import { apiUrl } from '../../domain/apiBase';
+
 export type ImageResult = { url: string; sourceUrl: string; title: string; width?: number; height?: number };
 
 export function imageSearchResults(payload: unknown): ImageResult[] {
@@ -18,7 +20,7 @@ export function imageSearchResults(payload: unknown): ImageResult[] {
 }
 
 export async function searchWebImages(query: string): Promise<ImageResult[]> {
-  const response = await fetch(`/api/image-search?q=${encodeURIComponent(query)}`);
+  const response = await fetch(apiUrl(`/api/image-search?q=${encodeURIComponent(query)}`));
   if (!response.ok) throw new Error('Không thể tìm ảnh lúc này.');
   return imageSearchResults(await response.json());
 }

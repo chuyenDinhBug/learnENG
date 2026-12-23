@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: learneng-backend
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: CORS_ORIGIN
+        value: https://learn-eng-brown.vercel.app
+      - key: UNSPLASH_ACCESS_KEY
+        sync: false

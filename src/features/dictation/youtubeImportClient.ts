@@ -1,4 +1,5 @@
 import { type DictationLesson, validateLesson } from '../../domain/dictation';
+import { apiUrl } from '../../domain/apiBase';
 
 const fallbackMessage = 'Không thể lấy phụ đề video lúc này.';
 
@@ -39,7 +40,7 @@ function validatePreview(body: unknown): asserts body is YoutubeImportPreview {
 export async function requestYoutubeImport(url: string, signal?: AbortSignal): Promise<YoutubeImportPreview> {
   let response: Response;
   try {
-    response = await fetch('/api/youtube-import', {
+    response = await fetch(apiUrl('/api/youtube-import'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ url }),
